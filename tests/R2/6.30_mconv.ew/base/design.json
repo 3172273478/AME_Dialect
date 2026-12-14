@@ -1,0 +1,8 @@
+{
+  "instruction": "mconv.ew",
+  "section": "6.30",
+  "kind": "base",
+  "profile": "gem5-default",
+  "purpose": "Base: i32 to FP32 conversion of exactly representable small integers; IEEE-754 bits and flags.",
+  "reference_note": "Ztt v0.6 §6.30: i32 to FP32 conversion of exactly representable small integers; IEEE-754 bits and flags."
+}

@@ -1,0 +1,96 @@
+{
+  "instruction": "mss.st",
+  "section": "6.131",
+  "kind": "variation",
+  "profile": "gem5-default",
+  "purpose": "Change only byte stride from 32 to 24.",
+  "reference_note": "Ztt v0.6 §6.131: byte stride and row/column layout determine addresses: row-major offset+i*stride+j, column-major offset+j*stride+i. Check every matrix element and all 48 memory words.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "registers"
+  ],
+  "changed_input_paths": [
+    "registers.a1"
+  ],
+  "changed_output_indices": {
+    "m0": [],
+    "data": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      28,
+      29,
+      30,
+      31
+    ]
+  },
+  "unchanged_output_indices": {
+    "m0": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "data": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      26,
+      27,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ]
+  },
+  "changed_states": [
+    "a1"
+  ],
+  "unchanged_states": [
+    "amestatus"
+  ]
+}

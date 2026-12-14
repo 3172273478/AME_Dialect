@@ -1,0 +1,8 @@
+{
+  "instruction": "mconv.ew",
+  "section": "6.30",
+  "kind": "f32-to-i32-exact",
+  "profile": "gem5-default",
+  "purpose": "FP32 to i32 exact-integer control: existing DZ remains set and no NX is added.",
+  "reference_note": "Ztt v0.6 §6.30, §6.2.3: exact representable conversion adds no exception flags."
+}

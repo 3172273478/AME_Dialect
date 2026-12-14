@@ -1,0 +1,73 @@
+{
+  "instruction": "mmove8.m.x",
+  "section": "6.62",
+  "kind": "variation",
+  "profile": "gem5-default",
+  "purpose": "Change only index from 1 to capacity+2; check low index bits.",
+  "reference_note": "Ztt v0.6 §6.62: Select the low-bit index in the row-major physical register view; 8-bit raw slice, truncate on write or zero-extend on read. Prepare memory independently; check the full buffer by store for writes.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "registers"
+  ],
+  "changed_input_paths": [
+    "registers.a0"
+  ],
+  "changed_output_indices": {
+    "src": [],
+    "out": [
+      4
+    ]
+  },
+  "unchanged_output_indices": {
+    "src": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "out": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  },
+  "changed_states": [
+    "a0"
+  ],
+  "unchanged_states": [
+    "a2",
+    "amestatus"
+  ]
+}

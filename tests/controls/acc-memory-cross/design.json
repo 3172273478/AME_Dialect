@@ -1,0 +1,6 @@
+{
+  "instruction": "mmov.m.a",
+  "purpose": "Cross-check ACC transfer using memory load and sentinel-protected store.",
+  "scope": "Shared control",
+  "reference_note": "Load 16 src words to m2; copy through Acc into m3; output words 4..19 equal src and both guards remain 999. The input buffer stays unchanged."
+}

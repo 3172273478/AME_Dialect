@@ -1,0 +1,6 @@
+{
+  "instruction": "mgettyp",
+  "purpose": "FP32 descriptor, raw-bit memory cross-readback and floating state preservation.",
+  "scope": "Shared control",
+  "reference_note": "Ztt sections 2.4.3, 2.6, 3.2.5 and 6.38: descriptor 0x20300120, exact raw load/store and unchanged accrued flags."
+}

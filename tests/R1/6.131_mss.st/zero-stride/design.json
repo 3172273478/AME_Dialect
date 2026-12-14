@@ -1,0 +1,98 @@
+{
+  "instruction": "mss.st",
+  "section": "6.131",
+  "kind": "zero-stride",
+  "profile": "gem5-default",
+  "purpose": "Change only byte stride 32 to 0; check overwrite by later segments, all 48 memory words and source preservation.",
+  "reference_note": "Ztt v0.6 §2.6.2, §6.131: stage by ascending segment number; later segments overwrite. All 48 reference words independently calculated by hand.",
+  "variation_of": "base",
+  "research_hypothesis": "Adjacent overlapping semantics may be missing or regressed in AME_gem5 PR #4/#5 stride fixes; no confirmed defect.",
+  "novelty_review": "REVIEW_REQUIRED: PR #4/#5 and open issues inspected; complete upstream regression-test and closed-issue review remains pending.",
+  "changed_inputs": [
+    "registers"
+  ],
+  "changed_input_paths": [
+    "registers.a1"
+  ],
+  "changed_output_indices": {
+    "m0": [],
+    "data": [
+      4,
+      5,
+      6,
+      7,
+      12,
+      13,
+      14,
+      15,
+      20,
+      21,
+      22,
+      23,
+      28,
+      29,
+      30,
+      31
+    ]
+  },
+  "unchanged_output_indices": {
+    "m0": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "data": [
+      0,
+      1,
+      2,
+      3,
+      8,
+      9,
+      10,
+      11,
+      16,
+      17,
+      18,
+      19,
+      24,
+      25,
+      26,
+      27,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ]
+  },
+  "changed_states": [
+    "a1"
+  ],
+  "unchanged_states": [
+    "amestatus"
+  ]
+}

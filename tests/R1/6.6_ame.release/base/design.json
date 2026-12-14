@@ -1,0 +1,8 @@
+{
+  "instruction": "ame.release",
+  "section": "6.6",
+  "kind": "base",
+  "profile": "gem5-default",
+  "purpose": "Base: release in owned and unowned states; final OWNED=0. The current probe does not observe MS.",
+  "reference_note": "Ztt v0.6 §5.3.1–5.3.2: MS is prepared Dirty; a new grant or an owned release sets Initial. Rejected acquire or unowned release preserves MS. OWNED and scalar results remain independently checked."
+}

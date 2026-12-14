@@ -1,0 +1,116 @@
+{
+  "instruction": "mldexpacc.ew.x",
+  "fields": {
+    "md": 2,
+    "rs1": 10,
+    "ms2": 0
+  },
+  "types": {
+    "m0": "f32",
+    "m2": "f32"
+  },
+  "tiles": {
+    "m0": [
+      2143289344,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "m2": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "registers": {
+    "a0": 2147483648
+  },
+  "expect": {
+    "m0": [
+      2143289344,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "m2": [
+      2143289344,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a0": 2147483648,
+    "amestatus": 0,
+    "amefflags": 0,
+    "amefflags_before": 0,
+    "amexsat": 0,
+    "amexsat_before": 0,
+    "m0_type_before": 540016928,
+    "m0_type_after": 540016928,
+    "m2_type_before": 540016928,
+    "m2_type_after": 540016928,
+    "un_before": 0,
+    "un_after": 0,
+    "fflags_before": 8,
+    "fflags_after": 8
+  },
+  "csrs": {
+    "amefflags": 0,
+    "amexsat": 0
+  },
+  "state_probe": {
+    "descriptors": [
+      "m0",
+      "m2"
+    ],
+    "fflags": 8
+  }
+}

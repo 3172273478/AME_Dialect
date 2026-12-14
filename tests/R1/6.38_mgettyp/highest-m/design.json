@@ -1,0 +1,10 @@
+{
+  "instruction": "mgettyp",
+  "section": "6.38",
+  "kind": "highest-m",
+  "profile": "gem5-default",
+  "purpose": "Read back the descriptor of the highest legal M register.",
+  "reference_note": "Ztt v0.6 §6.38; The highest M register must not alias its differently typed neighbour.",
+  "research_hypothesis": "The highest M register must not alias its differently typed neighbour.",
+  "novelty_review": "Not established; compare with upstream issues, fixes and existing regressions before claiming novelty."
+}

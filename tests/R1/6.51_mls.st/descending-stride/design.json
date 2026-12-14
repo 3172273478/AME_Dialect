@@ -1,0 +1,8 @@
+{
+  "instruction": "mls.st",
+  "section": "6.51",
+  "kind": "descending-stride",
+  "profile": "gem5-default",
+  "purpose": "Same base as ascending control, XLEN stride 0xfffffffffffffff0; four segments descend by 16 bytes within the buffer.",
+  "reference_note": "Ztt v0.6 §2.6, §2.6.2, §6.51: naturally aligned base, byte stride and XLEN addresses; stores staged by ascending segment number, later segments overwrite earlier ones; independently predict all 48 words and the matrix."
+}

@@ -1,0 +1,5 @@
+{
+  "instruction": "mgettyp",
+  "purpose": "Row/column cross-memory access and type readback for four logical i8 squares; slots stored in ascending order.",
+  "reference_note": "Ztt §2.6: four 16-element i8 squares in ascending slot order; transpose each square for column-major; sentinel words unchanged."
+}

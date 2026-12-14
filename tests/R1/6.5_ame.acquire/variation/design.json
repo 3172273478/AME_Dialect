@@ -1,0 +1,27 @@
+{
+  "instruction": "ame.acquire",
+  "section": "6.5",
+  "kind": "variation",
+  "profile": "gem5-default",
+  "purpose": "Change only acquisition descriptor from 0 to 2.",
+  "reference_note": "Ztt v0.6 §5.3.1–5.3.2: MS is prepared Dirty; a new grant or an owned release sets Initial. Rejected acquire or unowned release preserves MS. OWNED and scalar results remain independently checked.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "registers"
+  ],
+  "changed_input_paths": [
+    "registers.a1"
+  ],
+  "changed_output_indices": {},
+  "unchanged_output_indices": {},
+  "changed_states": [
+    "a0",
+    "a1",
+    "ameown",
+    "ms_after"
+  ],
+  "unchanged_states": [
+    "ameown_before",
+    "ms_before"
+  ]
+}

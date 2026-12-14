@@ -1,0 +1,8 @@
+{
+  "instruction": "asettyp",
+  "section": "6.8",
+  "kind": "base",
+  "profile": "gem5-default",
+  "purpose": "Base: resetting nonzero old u32 ACC data to i32 clears it; after reads the new descriptor using agettyp and writes scratch; read data through M from ACC.",
+  "reference_note": "Ztt §6.8: resetting nonzero old u32 ACC data to i32 clears it; after reads the new descriptor using agettyp and writes scratch; read data through M from ACC."
+}

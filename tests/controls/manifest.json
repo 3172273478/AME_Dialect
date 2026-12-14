@@ -1,0 +1,200 @@
+[
+  {
+    "id": "controls/mls.rm",
+    "section": "6.50",
+    "instruction": "mls.rm",
+    "kind": "control",
+    "path": "tests/controls/mls.rm",
+    "purpose": "Cross-check memory and matrix elements.",
+    "ame": "native",
+    "controls": [],
+    "reference": "manual_control"
+  },
+  {
+    "id": "controls/mss.rm",
+    "section": "6.130",
+    "instruction": "mss.rm",
+    "kind": "control",
+    "path": "tests/controls/mss.rm",
+    "purpose": "Cross-check memory and matrix elements.",
+    "ame": "native",
+    "controls": [],
+    "reference": "manual_control"
+  },
+  {
+    "id": "controls/acc-roundtrip",
+    "section": "6.60",
+    "instruction": "mmov.a.m",
+    "kind": "control",
+    "path": "tests/controls/acc-roundtrip",
+    "purpose": "Round-trip M to ACC to M transfer.",
+    "ame": "native",
+    "controls": [],
+    "reference": "manual_control"
+  },
+  {
+    "id": "controls/acc-memory-cross",
+    "section": "6.59",
+    "instruction": "mmov.m.a",
+    "kind": "control",
+    "path": "tests/controls/acc-memory-cross",
+    "purpose": "Cross-check ACC transfer using memory load and sentinel-protected store.",
+    "ame": "native",
+    "controls": [],
+    "reference": "manual_control"
+  },
+  {
+    "id": "controls/move32-write-memory",
+    "section": "6.64",
+    "instruction": "mmove32.m.x",
+    "kind": "control",
+    "path": "tests/controls/move32-write-memory",
+    "purpose": "§6.64 independent memory-loaded initial state and store readback; check non-target elements and sentinels.",
+    "ame": "native",
+    "controls": [],
+    "reference": "manual_control"
+  },
+  {
+    "id": "controls/move32-read-scalar",
+    "section": "6.68",
+    "instruction": "mmove32.x.m",
+    "kind": "control",
+    "path": "tests/controls/move32-read-scalar",
+    "purpose": "Zero-extend the raw 32-bit representation of a negative number to XLEN.",
+    "ame": "native",
+    "controls": [],
+    "reference": "manual_control"
+  },
+  {
+    "id": "controls/type-status-i32",
+    "section": "6.38",
+    "instruction": "mgettyp",
+    "kind": "control",
+    "path": "tests/controls/type-status-i32",
+    "purpose": "Read the set i32 descriptor; check zero extension and SAT preservation.",
+    "ame": "native",
+    "controls": [],
+    "reference": "manual_control"
+  },
+  {
+    "id": "controls/f32-raw-memory",
+    "section": "6.38",
+    "instruction": "mgettyp",
+    "kind": "control",
+    "path": "tests/controls/f32-raw-memory",
+    "purpose": "FP32 descriptor, raw-bit memory cross-readback and floating state preservation.",
+    "ame": "not_applicable_control",
+    "controls": [],
+    "reference": "manual_control"
+  },
+  {
+    "id": "controls/packed-i8-rm-cm",
+    "section": "6.38",
+    "instruction": "mgettyp",
+    "kind": "control",
+    "path": "tests/controls/packed-i8-rm-cm",
+    "purpose": "Row/column cross-memory access and type readback for four logical i8 squares; slots stored in ascending order.",
+    "ame": "not_applicable_control",
+    "controls": [],
+    "reference": "manual_control"
+  },
+  {
+    "id": "controls/packed-i8-cm-rm",
+    "section": "6.38",
+    "instruction": "mgettyp",
+    "kind": "control",
+    "path": "tests/controls/packed-i8-cm-rm",
+    "purpose": "Row/column cross-memory access and type readback for four logical i8 squares; slots stored in ascending order.",
+    "ame": "not_applicable_control",
+    "controls": [],
+    "reference": "manual_control"
+  },
+  {
+    "id": "controls/acc-type-u32",
+    "section": "6.7",
+    "instruction": "agettyp",
+    "kind": "control",
+    "path": "tests/controls/acc-type-u32",
+    "purpose": "Read the u32 ACC descriptor and check nonzero data through verified transfer routes.",
+    "ame": "not_applicable_control",
+    "controls": [],
+    "reference": "manual_control"
+  },
+  {
+    "id": "controls/typed-memory-u32",
+    "section": "6.38",
+    "instruction": "mgettyp",
+    "kind": "control",
+    "path": "tests/controls/typed-memory-u32",
+    "purpose": "u32 descriptor, independent raw memory readback and sticky state preservation",
+    "ame": "not_applicable_control",
+    "controls": [],
+    "reference": "manual_control"
+  },
+  {
+    "id": "controls/typed-memory-i32-sat",
+    "section": "6.38",
+    "instruction": "mgettyp",
+    "kind": "control",
+    "path": "tests/controls/typed-memory-i32-sat",
+    "purpose": "i32-sat descriptor, independent raw memory readback and sticky state preservation",
+    "ame": "not_applicable_control",
+    "controls": [],
+    "reference": "manual_control"
+  },
+  {
+    "id": "controls/typed-memory-i32-rne",
+    "section": "6.38",
+    "instruction": "mgettyp",
+    "kind": "control",
+    "path": "tests/controls/typed-memory-i32-rne",
+    "purpose": "i32-rne descriptor, independent raw memory readback and sticky state preservation",
+    "ame": "not_applicable_control",
+    "controls": [],
+    "reference": "manual_control"
+  },
+  {
+    "id": "controls/typed-memory-i32-rdn",
+    "section": "6.38",
+    "instruction": "mgettyp",
+    "kind": "control",
+    "path": "tests/controls/typed-memory-i32-rdn",
+    "purpose": "i32-rdn descriptor, independent raw memory readback and sticky state preservation",
+    "ame": "not_applicable_control",
+    "controls": [],
+    "reference": "manual_control"
+  },
+  {
+    "id": "controls/typed-memory-i32-rod",
+    "section": "6.38",
+    "instruction": "mgettyp",
+    "kind": "control",
+    "path": "tests/controls/typed-memory-i32-rod",
+    "purpose": "i32-rod descriptor, independent raw memory readback and sticky state preservation",
+    "ame": "not_applicable_control",
+    "controls": [],
+    "reference": "manual_control"
+  },
+  {
+    "id": "controls/typed-memory-f32",
+    "section": "6.38",
+    "instruction": "mgettyp",
+    "kind": "control",
+    "path": "tests/controls/typed-memory-f32",
+    "purpose": "FP32 descriptor, raw memory readback and ordinary fflags preservation",
+    "ame": "not_applicable_control",
+    "controls": [],
+    "reference": "manual_control"
+  },
+  {
+    "id": "controls/acc-memory-cross-f32",
+    "section": "6.59",
+    "instruction": "mmov.m.a",
+    "kind": "control",
+    "path": "tests/controls/acc-memory-cross-f32",
+    "purpose": "FP32 Acc raw-word transfer and guarded memory readback",
+    "ame": "native",
+    "controls": [],
+    "reference": "manual_control"
+  }
+]

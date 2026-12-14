@@ -1,0 +1,83 @@
+{
+  "instruction": "asettyp",
+  "section": "6.8",
+  "kind": "variation",
+  "profile": "gem5-default",
+  "purpose": "Change only the high 32 bits of rs1; low 32 bits, clearing and descriptor results remain identical.",
+  "reference_note": "Ztt §6.8: resetting nonzero old u32 ACC data to i32 clears it; after reads the new descriptor using agettyp and writes scratch; read data through M from ACC.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "registers"
+  ],
+  "changed_input_paths": [
+    "registers.a0"
+  ],
+  "changed_output_indices": {
+    "m0": [],
+    "m1": [],
+    "m2": []
+  },
+  "unchanged_output_indices": {
+    "m0": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "m1": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "m2": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "changed_states": [
+    "a0"
+  ],
+  "unchanged_states": [
+    "a1",
+    "amestatus"
+  ]
+}

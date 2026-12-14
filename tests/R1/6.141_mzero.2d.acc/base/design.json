@@ -1,0 +1,8 @@
+{
+  "instruction": "mzero.2d.acc",
+  "section": "6.141",
+  "kind": "base",
+  "profile": "gem5-default",
+  "purpose": "Base: clear the selected ACC; observe both accumulators through the verified M/ACC transfer and preserve the other.",
+  "reference_note": "Ztt v0.6 §6.141: clear the selected ACC; observe both accumulators through the verified M/ACC transfer and preserve the other."
+}

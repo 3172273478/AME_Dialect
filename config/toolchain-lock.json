@@ -1,0 +1,156 @@
+{
+  "schema_version": 2,
+  "default_toolchain": "buddy-v0.1.9",
+  "specification": {
+    "version": "v0.6",
+    "commit": "8d27acd"
+  },
+  "acceptance_baseline": {
+    "controls": "252ebc307e255d266b88ec2da37418e13692acf4be21543f82b7e35a48040cda",
+    "R1": "33050c81bc330ab13b92aecc0c4aa24d87eab97c25910b3ff9b84ddc8e2d4cac",
+    "R2": "c3c1121d1d297d827d087b715bd735f60f8d71200ea029a75c498577122baea2",
+    "R3": "ff11b2571b35dd8017453889c05f3a328aca8a2f2004bfca43d33c8d87a015ec",
+    "R4": "c17a9f8eefcbdb70deb955903dcfaf9d356fc90c524a7932ec4f2d52b5666e04",
+    "R5": "d4d3e0e05b1410eaff6944faab0327f3ba91d0c86f613cb3d21146e5f224aca5",
+    "R6": "6462de8d39c3ae406053f924d65efa99eb7b785f8fd3ca3bb755bcfd6ecd6c11",
+    "R7": "cc5c844b59aa62ddb9c20da3169be92b0a50107de7ec8cdbe760155a58c028e6",
+    "shared": "91bb17d60fa51388ec05914341eeec7fbf00710240ebe20496d09cf9f5a3a032"
+  },
+  "components": {
+    "buddy": {
+      "v0.1.8": {
+        "commit": "b21513e8447f98ad2589cbde6e17134e9bf7244b",
+        "archive_name": "buddy-0.1.8-cp312-abi3-manylinux_2_28_x86_64.tar.zst",
+        "archive_sha256": "27c59f61aa587feccb7e86f946502a8230f123a66aee6ca6866a41ce02e29df1",
+        "source_dir": "buddy-mlir",
+        "bin_dir": "buddy-v0.1.8/bin"
+      },
+      "v0.1.9": {
+        "commit": "100cd561b3fd817044f33aa7d235dd7413d49f03",
+        "archive_name": "buddy-0.1.9-cp312-abi3-manylinux_2_28_x86_64.tar.zst",
+        "archive_sha256": "e90bcab4085edd5d83cc8f049ba664b7d5cd20195917d9ae2fef62dbbbcac713",
+        "source_dir": "buddy-mlir-v0.1.9",
+        "bin_dir": "buddy-v0.1.9/bin"
+      }
+    },
+    "ruyi": {
+      "163d6a7": {
+        "commit": "163d6a753b583aa6b216cd54da198e2769d249c6",
+        "cmake": {
+          "CMAKE_BUILD_TYPE": "Release",
+          "LLVM_ENABLE_PROJECTS": "clang;lld",
+          "LLVM_TARGETS_TO_BUILD": "RISCV",
+          "LLVM_INCLUDE_TESTS": "ON",
+          "LLVM_INCLUDE_EXAMPLES": "OFF",
+          "LLVM_INCLUDE_BENCHMARKS": "OFF",
+          "LLVM_ENABLE_ZSTD": "OFF",
+          "CLANG_ENABLE_STATIC_ANALYZER": "OFF",
+          "CLANG_ENABLE_ARCMT": "OFF"
+        },
+        "source_dir": "ruyi-llvm",
+        "clang": "ruyi-build/bin/clang"
+      }
+    },
+    "gem5": {
+      "6677b2c": {
+        "commit": "6677b2c8f6e76363050427009d47c5481f9e53bf",
+        "build_options": {
+          "ARMLMD_LICENSE_COUNT": "0",
+          "ARMLMD_LICENSE_FILE": "",
+          "BATCH": "False",
+          "BATCH_CMD": "",
+          "BUILD_GPU": "False",
+          "BUILD_ISA": "True",
+          "BUILD_TLM": "False",
+          "HAVE_CAPSTONE": "False",
+          "HAVE_DEPRECATED_NAMESPACE": "True",
+          "HAVE_FENV": "True",
+          "HAVE_HDF5": "False",
+          "HAVE_KVM": "True",
+          "HAVE_PERF_ATTR_EXCLUDE_HOST": "1",
+          "HAVE_PNG": "False",
+          "HAVE_POSIX_CLOCK": "True",
+          "HAVE_PROTOBUF": "True",
+          "HAVE_SYSTEMC": "True",
+          "HAVE_TUNTAP": "True",
+          "HAVE_VALGRIND": "False",
+          "KVM_ISA": "x86",
+          "M5_BUILD_CACHE": "",
+          "MAXCORE_HOME": "",
+          "NUMBER_BITS_PER_SET": "64",
+          "PROTOCOL": "MI_example",
+          "PVLIB_FLAVOR": "",
+          "PVLIB_HOME": "",
+          "RUBY": "True",
+          "RUBY_PROTOCOL_CHI": "False",
+          "RUBY_PROTOCOL_GPU_VIPER": "False",
+          "RUBY_PROTOCOL_MSI": "False",
+          "SIMGEN": "",
+          "SLICC_HTML": "False",
+          "TARGET_GPU_ISA": "",
+          "USE_ARM_FASTMODEL": "False",
+          "USE_ARM_ISA": "False",
+          "USE_CAPSTONE": "False",
+          "USE_EFENCE": "False",
+          "USE_KVM": "True",
+          "USE_MIPS_ISA": "False",
+          "USE_MULTIPLE_PROTOCOLS": "True",
+          "USE_POSIX_CLOCK": "False",
+          "USE_POWER_ISA": "False",
+          "USE_RISCV_ISA": "True",
+          "USE_SPARC_ISA": "False",
+          "USE_SYSTEMC": "True",
+          "USE_TEST_OBJECTS": "False",
+          "USE_X86_ISA": "False",
+          "VEGA_GPU_ISA": "False"
+        },
+        "source_dir": "AME_gem5",
+        "binary": "build/RISCV/gem5.opt"
+      }
+    },
+    "gnu": {
+      "15.2.0-1": {
+        "versions": {
+          "gcc": "15.2.0",
+          "xpack": "15.2.0-1",
+          "binutils": "2.45"
+        },
+        "bin_dir": "ame-ztt-v06/gnu-riscv/xpack-riscv-none-elf-gcc-15.2.0-1/bin",
+        "prefix": "riscv-none-elf-"
+      }
+    },
+    "conda": {
+      "ztt-v0.6": {
+        "ame-ztt-v06": "3.12.16",
+        "ame-gem5": "3.10.22"
+      }
+    }
+  },
+  "codegen": {
+    "ztt-v0.6": {
+      "mattr": "+m,+xame,+xame-gem5",
+      "abi": "lp64",
+      "triple": "riscv64"
+    }
+  },
+  "toolchains": {
+    "buddy-v0.1.8": {
+      "buddy": "v0.1.8",
+      "ruyi": "163d6a7",
+      "gem5": "6677b2c",
+      "gnu": "15.2.0-1",
+      "conda": "ztt-v0.6",
+      "codegen": "ztt-v0.6",
+      "approved_environment_sha256": []
+    },
+    "buddy-v0.1.9": {
+      "buddy": "v0.1.9",
+      "ruyi": "163d6a7",
+      "gem5": "6677b2c",
+      "gnu": "15.2.0-1",
+      "conda": "ztt-v0.6",
+      "codegen": "ztt-v0.6",
+      "approved_environment_sha256": []
+    }
+  }
+}

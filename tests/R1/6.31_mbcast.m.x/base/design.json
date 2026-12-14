@@ -1,0 +1,8 @@
+{
+  "instruction": "mbcast.m.x",
+  "section": "6.31",
+  "kind": "base",
+  "profile": "gem5-default",
+  "purpose": "Base: rs2 supplies the source i32 descriptor; convert the signed low 32-bit scalar to i32 and broadcast to all 16 elements.",
+  "reference_note": "Ztt v0.6 §6.31: rs2 supplies the source i32 descriptor; convert the signed low 32-bit scalar to i32 and broadcast to all 16 elements."
+}

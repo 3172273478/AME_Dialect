@@ -1,0 +1,8 @@
+{
+  "instruction": "mss.cm",
+  "section": "6.129",
+  "kind": "base",
+  "profile": "gem5-default",
+  "purpose": "Base: byte stride and row/column layout determine addresses: row-major offset+i*stride+j, column-major offset+j*stride+i. Check every matrix element and all 48 memory words.",
+  "reference_note": "Ztt v0.6 §6.129: byte stride and row/column layout determine addresses: row-major offset+i*stride+j, column-major offset+j*stride+i. Check every matrix element and all 48 memory words."
+}

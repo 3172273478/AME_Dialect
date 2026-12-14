@@ -1,0 +1,53 @@
+{
+  "instruction": "mcmpge.ew.x",
+  "section": "6.21",
+  "kind": "unsigned-mask",
+  "dtype": "u32",
+  "profile": "gem5-default",
+  "layout": "row-major",
+  "initial_status": 0,
+  "operands": {
+    "B": [
+      2,
+      1,
+      1,
+      0,
+      -1,
+      1,
+      -2,
+      -5,
+      7,
+      3,
+      -8,
+      6,
+      -9,
+      2,
+      -5,
+      12
+    ],
+    "D": [
+      101,
+      108,
+      115,
+      122,
+      129,
+      136,
+      143,
+      150,
+      157,
+      164,
+      171,
+      178,
+      185,
+      192,
+      199,
+      206
+    ],
+    "scalar": -7
+  },
+  "purpose": "Unsigned magnitude comparisons and all-one/all-zero masks.",
+  "reference_note": "Ztt v0.6 §6.21, §6.1.4, §6.2.2 and applicable scalar rules.",
+  "research_hypothesis": "A high-bit raw value is positive under unsigned interpretation; result is an integer bit mask.",
+  "novelty_review": "Not established; compare with upstream issues, fixes and existing regressions before claiming novelty.",
+  "observe_state": true
+}

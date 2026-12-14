@@ -1,0 +1,21 @@
+{
+  "instruction": "mgettyp",
+  "fields": {
+    "rd": 10,
+    "ms1": 0
+  },
+  "types": {
+    "m0": "i32"
+  },
+  "registers": {
+    "a0": 3735928559
+  },
+  "csrs": {
+    "amexsat": 1
+  },
+  "expect": {
+    "a0": 1073741856,
+    "amexsat": 1,
+    "amestatus": 0
+  }
+}

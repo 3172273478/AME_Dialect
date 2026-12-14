@@ -1,0 +1,6 @@
+{
+  "instruction": "mgettyp",
+  "purpose": "Read the set i32 descriptor; check zero extension and SAT preservation.",
+  "scope": "Shared control",
+  "reference_note": "Ztt sections 2.4.2, 3.2.6 and 6.38: i32 RNU descriptor is 0x40000020; mgettyp zero-extends it and does not modify sticky SAT."
+}

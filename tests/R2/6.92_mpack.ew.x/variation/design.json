@@ -1,0 +1,91 @@
+{
+  "instruction": "mpack.ew.x",
+  "section": "6.92",
+  "kind": "variation",
+  "profile": "gem5-default",
+  "purpose": "Change only index 1 to 6; actual slot 1 to 2, ignoring high bits.",
+  "reference_note": "Ztt §6.92: convert i32 to i8 within the exact range; insert into the low-two-bit slot and preserve the other three packed squares. Use the explicit logical memory layout of typed load/store under §2.6, not an assumed physical M layout. The locked implementation must accept the tuple.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "registers"
+  ],
+  "changed_input_paths": [
+    "registers.a0"
+  ],
+  "changed_output_indices": {
+    "packed": [],
+    "m0": [],
+    "out": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "unchanged_output_indices": {
+    "packed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "m0": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "out": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  },
+  "changed_states": [
+    "a0"
+  ],
+  "unchanged_states": [
+    "amestatus"
+  ]
+}

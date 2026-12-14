@@ -1,0 +1,25 @@
+{
+  "instruction": "ame.release",
+  "section": "6.6",
+  "kind": "variation",
+  "profile": "gem5-default",
+  "purpose": "Change only whether acquisition occurs first.",
+  "reference_note": "Ztt v0.6 §5.3.1–5.3.2: MS is prepared Dirty; a new grant or an owned release sets Initial. Rejected acquire or unowned release preserves MS. OWNED and scalar results remain independently checked.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "acquire"
+  ],
+  "changed_input_paths": [
+    "acquire"
+  ],
+  "changed_output_indices": {},
+  "unchanged_output_indices": {},
+  "changed_states": [
+    "ameown_before",
+    "ms_after"
+  ],
+  "unchanged_states": [
+    "ameown",
+    "ms_before"
+  ]
+}

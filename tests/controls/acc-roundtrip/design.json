@@ -1,0 +1,6 @@
+{
+  "instruction": "mmov.a.m",
+  "purpose": "Round-trip M to ACC to M transfer.",
+  "scope": "Shared control",
+  "reference_note": "Acc starts from m2; its copy to m3 must equal all 16 words of m2. The two moves are checked as a round trip."
+}

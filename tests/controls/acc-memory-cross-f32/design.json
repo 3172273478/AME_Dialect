@@ -1,0 +1,6 @@
+{
+  "instruction": "mmov.m.a",
+  "purpose": "FP32 Acc raw-word transfer and guarded memory readback",
+  "scope": "Shared control, FP32, one 4x4 square",
+  "reference_note": "The bitwise Acc transfer preserves all 16 src words; the source and both memory guards remain unchanged."
+}

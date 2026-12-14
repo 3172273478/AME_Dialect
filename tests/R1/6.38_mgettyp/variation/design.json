@@ -1,0 +1,23 @@
+{
+  "instruction": "mgettyp",
+  "section": "6.38",
+  "kind": "variation",
+  "profile": "gem5-default",
+  "purpose": "Change only the register index being read.",
+  "reference_note": "Ztt v0.6 §6.38: read type descriptors from different register indices and zero-extend to XLEN: i32=0x40000020, u32=0x20.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "fields"
+  ],
+  "changed_input_paths": [
+    "fields.ms1"
+  ],
+  "changed_output_indices": {},
+  "unchanged_output_indices": {},
+  "changed_states": [
+    "a0"
+  ],
+  "unchanged_states": [
+    "amestatus"
+  ]
+}

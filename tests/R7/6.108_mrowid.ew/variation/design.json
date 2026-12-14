@@ -1,0 +1,59 @@
+{
+  "instruction": "mrowid.ew",
+  "section": "6.108",
+  "kind": "variation",
+  "dtype": "i32",
+  "profile": "gem5-default",
+  "layout": "row-major",
+  "initial_status": 0,
+  "operands": {
+    "D": [
+      777,
+      -9,
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "purpose": "Change only first element of old destination; verify generated index result is independent of old destination.",
+  "reference_note": "Ztt v0.6 §6.108 and applicable common semantics.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "D"
+  ],
+  "changed_output_indices": [],
+  "unchanged_output_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "changed_states": [],
+  "unchanged_states": [
+    "amestatus",
+    "amexsat"
+  ]
+}

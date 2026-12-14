@@ -1,0 +1,8 @@
+{
+  "instruction": "madd.ew",
+  "section": "6.12",
+  "profile": "gem5-default",
+  "purpose": "Required zero datatype rejection; capture UN before/after, raw matrices, descriptors and accrued flags.",
+  "reference_note": "Ztt §6.1.1–6.1.3: zero required datatype is unsupported, UN=1, no destination register write or synchronous exception. Raw debug moves §6.64/6.68 are independent of Md.",
+  "kind": "unsupported-zero-type"
+}

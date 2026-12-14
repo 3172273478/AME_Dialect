@@ -1,0 +1,6 @@
+{
+  "instruction": "mls.rm",
+  "purpose": "Cross-check memory and matrix elements.",
+  "scope": "Shared control",
+  "reference_note": "Expected matrix is the 16 input words in row-major order; input memory and amestatus stay unchanged. Before loading, m0 is seeded with words 9001 through 9016; none equals the corresponding expected word."
+}

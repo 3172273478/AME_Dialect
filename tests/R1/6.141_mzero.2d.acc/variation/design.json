@@ -1,0 +1,99 @@
+{
+  "instruction": "mzero.2d.acc",
+  "section": "6.141",
+  "kind": "variation",
+  "profile": "gem5-default",
+  "purpose": "Change only destination ACC index from 0 to 1.",
+  "reference_note": "Ztt v0.6 §6.141: clear the selected ACC; observe both accumulators through the verified M/ACC transfer and preserve the other.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "fields"
+  ],
+  "changed_input_paths": [
+    "fields.acc"
+  ],
+  "changed_output_indices": {
+    "m0": [],
+    "m1": [],
+    "m2": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "m3": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "unchanged_output_indices": {
+    "m0": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "m1": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "m2": [],
+    "m3": []
+  },
+  "changed_states": [],
+  "unchanged_states": [
+    "amestatus"
+  ]
+}

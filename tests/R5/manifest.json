@@ -1,0 +1,932 @@
+[
+  {
+    "id": "R5/6.93_mprefixadd.col/base",
+    "section": "6.93",
+    "instruction": "mprefixadd.col",
+    "kind": "base",
+    "path": "tests/R5/6.93_mprefixadd.col/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R5/6.93_mprefixadd.col/variation",
+    "section": "6.93",
+    "instruction": "mprefixadd.col",
+    "kind": "variation",
+    "path": "tests/R5/6.93_mprefixadd.col/variation",
+    "purpose": "Change only first element of A; check actual affected range and unchanged positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R5/6.94_mprefixadd.row/base",
+    "section": "6.94",
+    "instruction": "mprefixadd.row",
+    "kind": "base",
+    "path": "tests/R5/6.94_mprefixadd.row/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R5/6.94_mprefixadd.row/variation",
+    "section": "6.94",
+    "instruction": "mprefixadd.row",
+    "kind": "variation",
+    "path": "tests/R5/6.94_mprefixadd.row/variation",
+    "purpose": "Change only first element of A; check actual affected range and unchanged positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R5/6.95_mprefixmax.col/base",
+    "section": "6.95",
+    "instruction": "mprefixmax.col",
+    "kind": "base",
+    "path": "tests/R5/6.95_mprefixmax.col/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R5/6.95_mprefixmax.col/variation",
+    "section": "6.95",
+    "instruction": "mprefixmax.col",
+    "kind": "variation",
+    "path": "tests/R5/6.95_mprefixmax.col/variation",
+    "purpose": "Change only first element of A; check actual affected range and unchanged positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R5/6.96_mprefixmax.row/base",
+    "section": "6.96",
+    "instruction": "mprefixmax.row",
+    "kind": "base",
+    "path": "tests/R5/6.96_mprefixmax.row/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R5/6.96_mprefixmax.row/variation",
+    "section": "6.96",
+    "instruction": "mprefixmax.row",
+    "kind": "variation",
+    "path": "tests/R5/6.96_mprefixmax.row/variation",
+    "purpose": "Change only first element of A; check actual affected range and unchanged positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R5/6.123_msqrt.ew/base",
+    "section": "6.123",
+    "instruction": "msqrt.ew",
+    "kind": "base",
+    "path": "tests/R5/6.123_msqrt.ew/base",
+    "purpose": "Base: perfect squares, inexact square roots, signed zero, infinity and quiet NaN.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_sqrt"
+  },
+  {
+    "id": "R5/6.123_msqrt.ew/variation",
+    "section": "6.123",
+    "instruction": "msqrt.ew",
+    "kind": "variation",
+    "path": "tests/R5/6.123_msqrt.ew/variation",
+    "purpose": "Change only first +4 to -4; check canonical NaN and NV, preserve other results.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_sqrt"
+  },
+  {
+    "id": "R5/6.41_mldexp.ew/base",
+    "section": "6.41",
+    "instruction": "mldexp.ew",
+    "kind": "base",
+    "path": "tests/R5/6.41_mldexp.ew/base",
+    "purpose": "Base: exact x times 2^k or x times 2^(-k) under the specification, adding old D for accumulation variants; choose divisible nonoverflowing i32 inputs.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R5/6.41_mldexp.ew/variation",
+    "section": "6.41",
+    "instruction": "mldexp.ew",
+    "kind": "variation",
+    "path": "tests/R5/6.41_mldexp.ew/variation",
+    "purpose": "Change only first exponent from 0 to 2.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R5/6.42_mldexp.ew.x/base",
+    "section": "6.42",
+    "instruction": "mldexp.ew.x",
+    "kind": "base",
+    "path": "tests/R5/6.42_mldexp.ew.x/base",
+    "purpose": "Base: exact x times 2^k or x times 2^(-k) under the specification, adding old D for accumulation variants; choose divisible nonoverflowing i32 inputs.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R5/6.42_mldexp.ew.x/variation",
+    "section": "6.42",
+    "instruction": "mldexp.ew.x",
+    "kind": "variation",
+    "path": "tests/R5/6.42_mldexp.ew.x/variation",
+    "purpose": "Change only exponent from 1 to 2.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R5/6.97_mrdexp.ew/base",
+    "section": "6.97",
+    "instruction": "mrdexp.ew",
+    "kind": "base",
+    "path": "tests/R5/6.97_mrdexp.ew/base",
+    "purpose": "Base: exact x times 2^k or x times 2^(-k) under the specification, adding old D for accumulation variants; choose divisible nonoverflowing i32 inputs.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R5/6.97_mrdexp.ew/variation",
+    "section": "6.97",
+    "instruction": "mrdexp.ew",
+    "kind": "variation",
+    "path": "tests/R5/6.97_mrdexp.ew/variation",
+    "purpose": "Change only first exponent from 0 to 2.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R5/6.98_mrdexpacc.ew/base",
+    "section": "6.98",
+    "instruction": "mrdexpacc.ew",
+    "kind": "base",
+    "path": "tests/R5/6.98_mrdexpacc.ew/base",
+    "purpose": "Base: exact x times 2^k or x times 2^(-k) under the specification, adding old D for accumulation variants; choose divisible nonoverflowing i32 inputs.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R5/6.98_mrdexpacc.ew/variation",
+    "section": "6.98",
+    "instruction": "mrdexpacc.ew",
+    "kind": "variation",
+    "path": "tests/R5/6.98_mrdexpacc.ew/variation",
+    "purpose": "Change only first exponent from 0 to 2.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R5/6.32_mcos.ew/base",
+    "section": "6.32",
+    "instruction": "mcos.ew",
+    "kind": "base",
+    "path": "tests/R5/6.32_mcos.ew/base",
+    "purpose": "Base: verify only specified zero, infinity and NaN special cases; ordinary finite approximation precision remains under review.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.32_mcos.ew/variation",
+    "section": "6.32",
+    "instruction": "mcos.ew",
+    "kind": "variation",
+    "path": "tests/R5/6.32_mcos.ew/variation",
+    "purpose": "Change only the first source element; check first result, remaining elements and accumulated floating flags.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.33_mexp2.ew/base",
+    "section": "6.33",
+    "instruction": "mexp2.ew",
+    "kind": "base",
+    "path": "tests/R5/6.33_mexp2.ew/base",
+    "purpose": "Base: verify only specified zero, infinity and NaN special cases; ordinary finite approximation precision remains under review.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.33_mexp2.ew/variation",
+    "section": "6.33",
+    "instruction": "mexp2.ew",
+    "kind": "variation",
+    "path": "tests/R5/6.33_mexp2.ew/variation",
+    "purpose": "Change only the first source element; check first result, remaining elements and accumulated floating flags.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.45_mlog2.ew/base",
+    "section": "6.45",
+    "instruction": "mlog2.ew",
+    "kind": "base",
+    "path": "tests/R5/6.45_mlog2.ew/base",
+    "purpose": "Base: verify only log2(1), zero pole, invalid negative inputs, infinity and NaN; ordinary finite approximation precision remains under review.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.45_mlog2.ew/variation",
+    "section": "6.45",
+    "instruction": "mlog2.ew",
+    "kind": "variation",
+    "path": "tests/R5/6.45_mlog2.ew/variation",
+    "purpose": "Change only the first source element; check first result, remaining elements and accumulated floating flags.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.46_mlog2sub.ew/base",
+    "section": "6.46",
+    "instruction": "mlog2sub.ew",
+    "kind": "base",
+    "path": "tests/R5/6.46_mlog2sub.ew/base",
+    "purpose": "Base: verify exact specified special cases of log2(1) after abs, zero pole, infinity and NaN; ULP/intermediate rounding for ordinary finite input remains under review.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.46_mlog2sub.ew/variation",
+    "section": "6.46",
+    "instruction": "mlog2sub.ew",
+    "kind": "variation",
+    "path": "tests/R5/6.46_mlog2sub.ew/variation",
+    "purpose": "Change only the first source element; check first result, remaining elements and accumulated floating flags.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.47_mlog2sub.ew.x/base",
+    "section": "6.47",
+    "instruction": "mlog2sub.ew.x",
+    "kind": "base",
+    "path": "tests/R5/6.47_mlog2sub.ew.x/base",
+    "purpose": "Base: verify exact specified special cases of log2(1) after abs, zero pole, infinity and NaN; ULP/intermediate rounding for ordinary finite input remains under review.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.47_mlog2sub.ew.x/variation",
+    "section": "6.47",
+    "instruction": "mlog2sub.ew.x",
+    "kind": "variation",
+    "path": "tests/R5/6.47_mlog2sub.ew.x/variation",
+    "purpose": "Change only the first source element; check first result, remaining elements and accumulated floating flags.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.99_mrec.ew/base",
+    "section": "6.99",
+    "instruction": "mrec.ew",
+    "kind": "base",
+    "path": "tests/R5/6.99_mrec.ew/base",
+    "purpose": "Base: verify only specified zero, infinity and NaN special cases; ordinary finite approximation precision remains under review.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.99_mrec.ew/variation",
+    "section": "6.99",
+    "instruction": "mrec.ew",
+    "kind": "variation",
+    "path": "tests/R5/6.99_mrec.ew/variation",
+    "purpose": "Change only the first source element; check first result, remaining elements and accumulated floating flags.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.112_mrsqrt.ew/base",
+    "section": "6.112",
+    "instruction": "mrsqrt.ew",
+    "kind": "base",
+    "path": "tests/R5/6.112_mrsqrt.ew/base",
+    "purpose": "Base: verify only specified zero, infinity and NaN special cases; ordinary finite approximation precision remains under review.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.112_mrsqrt.ew/variation",
+    "section": "6.112",
+    "instruction": "mrsqrt.ew",
+    "kind": "variation",
+    "path": "tests/R5/6.112_mrsqrt.ew/variation",
+    "purpose": "Change only the first source element; check first result, remaining elements and accumulated floating flags.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.120_msin.ew/base",
+    "section": "6.120",
+    "instruction": "msin.ew",
+    "kind": "base",
+    "path": "tests/R5/6.120_msin.ew/base",
+    "purpose": "Base: verify only specified zero, infinity and NaN special cases; ordinary finite approximation precision remains under review.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.120_msin.ew/variation",
+    "section": "6.120",
+    "instruction": "msin.ew",
+    "kind": "variation",
+    "path": "tests/R5/6.120_msin.ew/variation",
+    "purpose": "Change only the first source element; check first result, remaining elements and accumulated floating flags.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.135_msublog2.ew/base",
+    "section": "6.135",
+    "instruction": "msublog2.ew",
+    "kind": "base",
+    "path": "tests/R5/6.135_msublog2.ew/base",
+    "purpose": "Base: verify exact specified special cases of log2(1) after abs, zero pole, infinity and NaN; ULP/intermediate rounding for ordinary finite input remains under review.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.135_msublog2.ew/variation",
+    "section": "6.135",
+    "instruction": "msublog2.ew",
+    "kind": "variation",
+    "path": "tests/R5/6.135_msublog2.ew/variation",
+    "purpose": "Change only the first source element; check first result, remaining elements and accumulated floating flags.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.136_msublog2.ew.x/base",
+    "section": "6.136",
+    "instruction": "msublog2.ew.x",
+    "kind": "base",
+    "path": "tests/R5/6.136_msublog2.ew.x/base",
+    "purpose": "Base: verify exact specified special cases of log2(1) after abs, zero pole, infinity and NaN; ULP/intermediate rounding for ordinary finite input remains under review.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.136_msublog2.ew.x/variation",
+    "section": "6.136",
+    "instruction": "msublog2.ew.x",
+    "kind": "variation",
+    "path": "tests/R5/6.136_msublog2.ew.x/variation",
+    "purpose": "Change only the first source element; check first result, remaining elements and accumulated floating flags.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.137_mtanh.ew/base",
+    "section": "6.137",
+    "instruction": "mtanh.ew",
+    "kind": "base",
+    "path": "tests/R5/6.137_mtanh.ew/base",
+    "purpose": "Base: verify only specified zero, infinity and NaN special cases; ordinary finite approximation precision remains under review.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.137_mtanh.ew/variation",
+    "section": "6.137",
+    "instruction": "mtanh.ew",
+    "kind": "variation",
+    "path": "tests/R5/6.137_mtanh.ew/variation",
+    "purpose": "Change only the first source element; check first result, remaining elements and accumulated floating flags.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R5/6.32_mcos.ew/finite-measurement",
+    "section": "6.32",
+    "instruction": "mcos.ew",
+    "kind": "finite-measurement",
+    "path": "tests/R5/6.32_mcos.ew/finite-measurement",
+    "purpose": "Ordinary finite input measurement: independent mathematical reference, source/state guards; numeric compliance pending documented ULP bound.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_measurement"
+  },
+  {
+    "id": "R5/6.33_mexp2.ew/finite-measurement",
+    "section": "6.33",
+    "instruction": "mexp2.ew",
+    "kind": "finite-measurement",
+    "path": "tests/R5/6.33_mexp2.ew/finite-measurement",
+    "purpose": "Ordinary finite input measurement: independent mathematical reference, source/state guards; numeric compliance pending documented ULP bound.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_measurement"
+  },
+  {
+    "id": "R5/6.45_mlog2.ew/finite-measurement",
+    "section": "6.45",
+    "instruction": "mlog2.ew",
+    "kind": "finite-measurement",
+    "path": "tests/R5/6.45_mlog2.ew/finite-measurement",
+    "purpose": "Ordinary finite input measurement: independent mathematical reference, source/state guards; numeric compliance pending documented ULP bound.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_measurement"
+  },
+  {
+    "id": "R5/6.46_mlog2sub.ew/finite-measurement",
+    "section": "6.46",
+    "instruction": "mlog2sub.ew",
+    "kind": "finite-measurement",
+    "path": "tests/R5/6.46_mlog2sub.ew/finite-measurement",
+    "purpose": "Ordinary finite input measurement: independent mathematical reference, source/state guards; numeric compliance pending documented ULP bound.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_measurement"
+  },
+  {
+    "id": "R5/6.47_mlog2sub.ew.x/finite-measurement",
+    "section": "6.47",
+    "instruction": "mlog2sub.ew.x",
+    "kind": "finite-measurement",
+    "path": "tests/R5/6.47_mlog2sub.ew.x/finite-measurement",
+    "purpose": "Ordinary finite input measurement: independent mathematical reference, source/state guards; numeric compliance pending documented ULP bound.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_measurement"
+  },
+  {
+    "id": "R5/6.99_mrec.ew/finite-measurement",
+    "section": "6.99",
+    "instruction": "mrec.ew",
+    "kind": "finite-measurement",
+    "path": "tests/R5/6.99_mrec.ew/finite-measurement",
+    "purpose": "Ordinary finite input measurement: independent mathematical reference, source/state guards; numeric compliance pending documented ULP bound.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_measurement"
+  },
+  {
+    "id": "R5/6.112_mrsqrt.ew/finite-measurement",
+    "section": "6.112",
+    "instruction": "mrsqrt.ew",
+    "kind": "finite-measurement",
+    "path": "tests/R5/6.112_mrsqrt.ew/finite-measurement",
+    "purpose": "Ordinary finite input measurement: independent mathematical reference, source/state guards; numeric compliance pending documented ULP bound.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_measurement"
+  },
+  {
+    "id": "R5/6.120_msin.ew/finite-measurement",
+    "section": "6.120",
+    "instruction": "msin.ew",
+    "kind": "finite-measurement",
+    "path": "tests/R5/6.120_msin.ew/finite-measurement",
+    "purpose": "Ordinary finite input measurement: independent mathematical reference, source/state guards; numeric compliance pending documented ULP bound.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_measurement"
+  },
+  {
+    "id": "R5/6.135_msublog2.ew/finite-measurement",
+    "section": "6.135",
+    "instruction": "msublog2.ew",
+    "kind": "finite-measurement",
+    "path": "tests/R5/6.135_msublog2.ew/finite-measurement",
+    "purpose": "Ordinary finite input measurement: independent mathematical reference, source/state guards; numeric compliance pending documented ULP bound.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_measurement"
+  },
+  {
+    "id": "R5/6.136_msublog2.ew.x/finite-measurement",
+    "section": "6.136",
+    "instruction": "msublog2.ew.x",
+    "kind": "finite-measurement",
+    "path": "tests/R5/6.136_msublog2.ew.x/finite-measurement",
+    "purpose": "Ordinary finite input measurement: independent mathematical reference, source/state guards; numeric compliance pending documented ULP bound.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_measurement"
+  },
+  {
+    "id": "R5/6.137_mtanh.ew/finite-measurement",
+    "section": "6.137",
+    "instruction": "mtanh.ew",
+    "kind": "finite-measurement",
+    "path": "tests/R5/6.137_mtanh.ew/finite-measurement",
+    "purpose": "Ordinary finite input measurement: independent mathematical reference, source/state guards; numeric compliance pending documented ULP bound.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_measurement"
+  },
+  {
+    "id": "R5/6.96_mprefixmax.row/unsigned-order",
+    "section": "6.96",
+    "instruction": "mprefixmax.row",
+    "kind": "unsigned-order",
+    "path": "tests/R5/6.96_mprefixmax.row/unsigned-order",
+    "purpose": "Unsigned high-bit values, direction and non-target preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-u32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R5/6.95_mprefixmax.col/unsigned-order",
+    "section": "6.95",
+    "instruction": "mprefixmax.col",
+    "kind": "unsigned-order",
+    "path": "tests/R5/6.95_mprefixmax.col/unsigned-order",
+    "purpose": "Unsigned high-bit values, direction and non-target preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-u32"
+    ],
+    "reference": "integer_structural"
+  }
+]

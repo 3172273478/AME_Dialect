@@ -1,0 +1,75 @@
+{
+  "instruction": "mmove16.m.x",
+  "section": "6.63",
+  "kind": "last-subword",
+  "profile": "gem5-default",
+  "purpose": "Last legal subword in physical storage and untouched region.",
+  "reference_note": "Ztt v0.6 §6.63; Last valid subword must be updated without altering adjacent bytes or the surrounding guard.",
+  "research_hypothesis": "Last valid subword must be updated without altering adjacent bytes or the surrounding guard.",
+  "novelty_review": "Not established; compare with upstream issues, fixes and existing regressions before claiming novelty.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "registers"
+  ],
+  "changed_input_paths": [
+    "registers.a0"
+  ],
+  "changed_output_indices": {
+    "src": [],
+    "out": [
+      4,
+      19
+    ]
+  },
+  "unchanged_output_indices": {
+    "src": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "out": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23
+    ]
+  },
+  "changed_states": [
+    "a0"
+  ],
+  "unchanged_states": [
+    "a2",
+    "amestatus"
+  ]
+}

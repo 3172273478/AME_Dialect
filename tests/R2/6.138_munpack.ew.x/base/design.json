@@ -1,0 +1,8 @@
+{
+  "instruction": "munpack.ew.x",
+  "section": "6.138",
+  "kind": "base",
+  "profile": "gem5-default",
+  "purpose": "Base: select a slot using the low two bits and sign-extend i8 to i32; check the complete destination square. Use the explicit logical memory layout of typed load/store under §2.6 rather than assuming physical M layout. The locked implementation must accept the tuple.",
+  "reference_note": "Ztt §6.138: select a slot using the low two bits and sign-extend i8 to i32; check the complete destination square. Use the explicit logical memory layout of typed load/store under §2.6 rather than assuming physical M layout. The locked implementation must accept the tuple."
+}

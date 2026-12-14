@@ -1,0 +1,18 @@
+{
+  "instruction": "agettyp",
+  "fields": {
+    "rd": 10,
+    "ad": 1
+  },
+  "types": {
+    "acc0": "i32",
+    "acc1": "u32"
+  },
+  "registers": {
+    "a0": 3735928559
+  },
+  "expect": {
+    "a0": 32,
+    "amestatus": 0
+  }
+}

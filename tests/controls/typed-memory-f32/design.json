@@ -1,0 +1,6 @@
+{
+  "instruction": "mgettyp",
+  "purpose": "FP32 descriptor, raw memory readback and independent ordinary floating flags",
+  "scope": "Shared control",
+  "reference_note": "Ztt 2.4.2, 2.6, 6.38: exact descriptor, unchanged raw 32-bit words and accrued flags."
+}

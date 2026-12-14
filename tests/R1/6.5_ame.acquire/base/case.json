@@ -1,0 +1,22 @@
+{
+  "instruction": "ame.acquire",
+  "acquire": false,
+  "fields": {
+    "rd": 10,
+    "rs1": 11
+  },
+  "registers": {
+    "a1": 0
+  },
+  "expect": {
+    "a0": 1,
+    "a1": 0,
+    "ameown": 1,
+    "ms_before": 3,
+    "ms_after": 1,
+    "ameown_before": 0
+  },
+  "state_probe": {
+    "ms": 3
+  }
+}

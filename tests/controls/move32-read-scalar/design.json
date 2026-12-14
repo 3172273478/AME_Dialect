@@ -1,0 +1,6 @@
+{
+  "instruction": "mmove32.x.m",
+  "purpose": "Zero-extend the raw 32-bit representation of a negative number to XLEN.",
+  "scope": "Shared control",
+  "reference_note": "Load src via memory; slot 5 is -17, whose raw 32-bit word is 0xffffffef, zero-extended to the scalar destination. Source memory stays unchanged."
+}

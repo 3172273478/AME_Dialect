@@ -1,0 +1,8 @@
+{
+  "instruction": "asettyp",
+  "section": "6.8",
+  "kind": "same-descriptor-clear",
+  "profile": "gem5-default",
+  "purpose": "Reset exactly the same i32 descriptor; clear the nonzero destination and preserve other observed objects.",
+  "reference_note": "Ztt v0.6 §6.8: setting a type unconditionally clears physical storage even when the descriptor is unchanged."
+}

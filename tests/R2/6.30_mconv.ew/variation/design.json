@@ -1,0 +1,64 @@
+{
+  "instruction": "mconv.ew",
+  "section": "6.30",
+  "kind": "variation",
+  "profile": "gem5-default",
+  "purpose": "Change only the first integer from 1 to -11.",
+  "reference_note": "Ztt v0.6 §6.30: i32 to FP32 conversion of exactly representable small integers; IEEE-754 bits and flags.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "tiles"
+  ],
+  "changed_input_paths": [
+    "tiles.m0[0]"
+  ],
+  "changed_output_indices": {
+    "m0": [
+      0
+    ],
+    "m2": [
+      0
+    ]
+  },
+  "unchanged_output_indices": {
+    "m0": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "m2": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "changed_states": [],
+  "unchanged_states": [
+    "amefflags",
+    "amestatus"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "mmov.m.a",
+  "section": "6.59",
+  "kind": "base",
+  "profile": "gem5-default",
+  "purpose": "Base: initialize two ACCs separately, copy the selected ACC to M and observe raw M data.",
+  "reference_note": "Ztt v0.6 §6.59: initialize two ACCs separately, copy the selected ACC to M and observe raw M data."
+}

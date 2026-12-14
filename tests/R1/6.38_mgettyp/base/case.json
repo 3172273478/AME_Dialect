@@ -1,0 +1,18 @@
+{
+  "instruction": "mgettyp",
+  "fields": {
+    "rd": 10,
+    "ms1": 0
+  },
+  "types": {
+    "m0": "i32",
+    "m1": "u32"
+  },
+  "registers": {
+    "a0": 3735928559
+  },
+  "expect": {
+    "a0": 1073741856,
+    "amestatus": 0
+  }
+}

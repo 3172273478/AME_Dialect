@@ -1,0 +1,8 @@
+{
+  "instruction": "mcolbcast.ew.x",
+  "section": "6.24",
+  "kind": "base",
+  "profile": "gem5-default",
+  "purpose": "Base: broadcast a column or row using the fixed unsigned low 32-bit index; preserve other source data.",
+  "reference_note": "Ztt v0.6 §6.24: broadcast a column or row using the fixed unsigned low 32-bit index; preserve other source data."
+}

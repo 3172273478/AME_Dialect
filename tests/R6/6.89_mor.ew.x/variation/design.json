@@ -1,0 +1,82 @@
+{
+  "instruction": "mor.ew.x",
+  "section": "6.89",
+  "kind": "variation",
+  "dtype": "i32",
+  "profile": "gem5-default",
+  "layout": "row-major",
+  "initial_status": 0,
+  "operands": {
+    "B": [
+      2,
+      1,
+      1,
+      0,
+      -1,
+      1,
+      -2,
+      -5,
+      7,
+      3,
+      -8,
+      6,
+      -9,
+      2,
+      -5,
+      12
+    ],
+    "D": [
+      101,
+      108,
+      115,
+      122,
+      129,
+      136,
+      143,
+      150,
+      157,
+      164,
+      171,
+      178,
+      185,
+      192,
+      199,
+      206
+    ],
+    "scalar": 3
+  },
+  "purpose": "Change only scalar -7 to 3; check result and input preservation.",
+  "reference_note": "Ztt v0.6 §6.89, §6.1.4, §6.2.2 and applicable scalar rules.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "scalar"
+  ],
+  "changed_output_indices": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15
+  ],
+  "unchanged_output_indices": [
+    4,
+    6,
+    7,
+    14
+  ],
+  "changed_states": [
+    "a0"
+  ],
+  "unchanged_states": [
+    "amestatus",
+    "amestype",
+    "amexsat"
+  ]
+}

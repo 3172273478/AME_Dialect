@@ -1,0 +1,10 @@
+{
+  "instruction": "mzero.2d.m",
+  "section": "6.142",
+  "kind": "highest-m",
+  "profile": "gem5-default",
+  "purpose": "Clear the highest legal M register and preserve its neighbor.",
+  "reference_note": "Ztt v0.6 §6.142; The target is M31; M30 must retain its independent sentinel.",
+  "research_hypothesis": "The target is M31; M30 must retain its independent sentinel.",
+  "novelty_review": "Not established; compare with upstream issues, fixes and existing regressions before claiming novelty."
+}

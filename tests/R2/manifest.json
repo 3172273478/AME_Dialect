@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "R2/6.24_mcolbcast.ew.x/base",
+    "section": "6.24",
+    "instruction": "mcolbcast.ew.x",
+    "kind": "base",
+    "path": "tests/R2/6.24_mcolbcast.ew.x/base",
+    "purpose": "Base: broadcast a column or row using the fixed unsigned low 32-bit index; preserve other source data.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.24_mcolbcast.ew.x/variation",
+    "section": "6.24",
+    "instruction": "mcolbcast.ew.x",
+    "kind": "variation",
+    "path": "tests/R2/6.24_mcolbcast.ew.x/variation",
+    "purpose": "Change only index from 1 to 3.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.106_mrowbcast.ew.x/base",
+    "section": "6.106",
+    "instruction": "mrowbcast.ew.x",
+    "kind": "base",
+    "path": "tests/R2/6.106_mrowbcast.ew.x/base",
+    "purpose": "Base: broadcast a column or row using the fixed unsigned low 32-bit index; preserve other source data.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.106_mrowbcast.ew.x/variation",
+    "section": "6.106",
+    "instruction": "mrowbcast.ew.x",
+    "kind": "variation",
+    "path": "tests/R2/6.106_mrowbcast.ew.x/variation",
+    "purpose": "Change only index from 1 to 3.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.61_mmov.m.m/base",
+    "section": "6.61",
+    "instruction": "mmov.m.m",
+    "kind": "base",
+    "path": "tests/R2/6.61_mmov.m.m/base",
+    "purpose": "Base: copy one square of the same type; preserve the source and unselected destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.61_mmov.m.m/variation",
+    "section": "6.61",
+    "instruction": "mmov.m.m",
+    "kind": "variation",
+    "path": "tests/R2/6.61_mmov.m.m/variation",
+    "purpose": "Change only destination index from 1 to 2.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.59_mmov.m.a/base",
+    "section": "6.59",
+    "instruction": "mmov.m.a",
+    "kind": "base",
+    "path": "tests/R2/6.59_mmov.m.a/base",
+    "purpose": "Base: initialize two ACCs separately, copy the selected ACC to M and observe raw M data.",
+    "ame": "native",
+    "controls": [
+      "controls/acc-memory-cross",
+      "controls/acc-roundtrip",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.59_mmov.m.a/variation",
+    "section": "6.59",
+    "instruction": "mmov.m.a",
+    "kind": "variation",
+    "path": "tests/R2/6.59_mmov.m.a/variation",
+    "purpose": "Change only source ACC index from 0 to 1.",
+    "ame": "native",
+    "controls": [
+      "controls/acc-memory-cross",
+      "controls/acc-roundtrip",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.60_mmov.a.m/base",
+    "section": "6.60",
+    "instruction": "mmov.a.m",
+    "kind": "base",
+    "path": "tests/R2/6.60_mmov.a.m/base",
+    "purpose": "Base: copy selected M to ACC then read through the inverse path; preserve source M. The inverse path requires independent control evidence.",
+    "ame": "native",
+    "controls": [
+      "controls/acc-memory-cross",
+      "controls/acc-roundtrip",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.60_mmov.a.m/variation",
+    "section": "6.60",
+    "instruction": "mmov.a.m",
+    "kind": "variation",
+    "path": "tests/R2/6.60_mmov.a.m/variation",
+    "purpose": "Change only source M index from 0 to 1.",
+    "ame": "native",
+    "controls": [
+      "controls/acc-memory-cross",
+      "controls/acc-roundtrip",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.62_mmove8.m.x/base",
+    "section": "6.62",
+    "instruction": "mmove8.m.x",
+    "kind": "base",
+    "path": "tests/R2/6.62_mmove8.m.x/base",
+    "purpose": "Base: Select the low-bit index in the row-major physical register view; 8-bit raw slice, truncate on write or zero-extend on read. Prepare memory independently; check the full buffer by store for writes.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.62_mmove8.m.x/variation",
+    "section": "6.62",
+    "instruction": "mmove8.m.x",
+    "kind": "variation",
+    "path": "tests/R2/6.62_mmove8.m.x/variation",
+    "purpose": "Change only index from 1 to capacity+2; check low index bits.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.66_mmove8.x.m/base",
+    "section": "6.66",
+    "instruction": "mmove8.x.m",
+    "kind": "base",
+    "path": "tests/R2/6.66_mmove8.x.m/base",
+    "purpose": "Base: Select the low-bit index in the row-major physical register view; 8-bit raw slice, truncate on write or zero-extend on read. Prepare memory independently; check the full buffer by store for writes.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.66_mmove8.x.m/variation",
+    "section": "6.66",
+    "instruction": "mmove8.x.m",
+    "kind": "variation",
+    "path": "tests/R2/6.66_mmove8.x.m/variation",
+    "purpose": "Change only index from 1 to capacity+2; check low index bits.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.63_mmove16.m.x/base",
+    "section": "6.63",
+    "instruction": "mmove16.m.x",
+    "kind": "base",
+    "path": "tests/R2/6.63_mmove16.m.x/base",
+    "purpose": "Base: Select the low-bit index in the row-major physical register view; 16-bit raw slice, truncate on write or zero-extend on read. Prepare memory independently; check the full buffer by store for writes.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.63_mmove16.m.x/variation",
+    "section": "6.63",
+    "instruction": "mmove16.m.x",
+    "kind": "variation",
+    "path": "tests/R2/6.63_mmove16.m.x/variation",
+    "purpose": "Change only index from 1 to capacity+2; check low index bits.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.67_mmove16.x.m/base",
+    "section": "6.67",
+    "instruction": "mmove16.x.m",
+    "kind": "base",
+    "path": "tests/R2/6.67_mmove16.x.m/base",
+    "purpose": "Base: Select the low-bit index in the row-major physical register view; 16-bit raw slice, truncate on write or zero-extend on read. Prepare memory independently; check the full buffer by store for writes.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.67_mmove16.x.m/variation",
+    "section": "6.67",
+    "instruction": "mmove16.x.m",
+    "kind": "variation",
+    "path": "tests/R2/6.67_mmove16.x.m/variation",
+    "purpose": "Change only index from 1 to capacity+2; check low index bits.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.64_mmove32.m.x/base",
+    "section": "6.64",
+    "instruction": "mmove32.m.x",
+    "kind": "base",
+    "path": "tests/R2/6.64_mmove32.m.x/base",
+    "purpose": "Base: Select the low-bit index in the row-major physical register view; 32-bit raw slice, truncate on write or zero-extend on read. Prepare memory independently; check the full buffer by store for writes.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.64_mmove32.m.x/variation",
+    "section": "6.64",
+    "instruction": "mmove32.m.x",
+    "kind": "variation",
+    "path": "tests/R2/6.64_mmove32.m.x/variation",
+    "purpose": "Change only index from 1 to capacity+2; check low index bits.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.68_mmove32.x.m/base",
+    "section": "6.68",
+    "instruction": "mmove32.x.m",
+    "kind": "base",
+    "path": "tests/R2/6.68_mmove32.x.m/base",
+    "purpose": "Base: Select the low-bit index in the row-major physical register view; 32-bit raw slice, truncate on write or zero-extend on read. Prepare memory independently; check the full buffer by store for writes.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.68_mmove32.x.m/variation",
+    "section": "6.68",
+    "instruction": "mmove32.x.m",
+    "kind": "variation",
+    "path": "tests/R2/6.68_mmove32.x.m/variation",
+    "purpose": "Change only index from 1 to capacity+2; check low index bits.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.65_mmove64.m.x/base",
+    "section": "6.65",
+    "instruction": "mmove64.m.x",
+    "kind": "base",
+    "path": "tests/R2/6.65_mmove64.m.x/base",
+    "purpose": "Base: Select the low-bit index in the row-major physical register view; 64-bit raw slice, truncate on write or zero-extend on read. Prepare memory independently; check the full buffer by store for writes.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.65_mmove64.m.x/variation",
+    "section": "6.65",
+    "instruction": "mmove64.m.x",
+    "kind": "variation",
+    "path": "tests/R2/6.65_mmove64.m.x/variation",
+    "purpose": "Change only index from 1 to capacity+2; check low index bits.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.69_mmove64.x.m/base",
+    "section": "6.69",
+    "instruction": "mmove64.x.m",
+    "kind": "base",
+    "path": "tests/R2/6.69_mmove64.x.m/base",
+    "purpose": "Base: Select the low-bit index in the row-major physical register view; 64-bit raw slice, truncate on write or zero-extend on read. Prepare memory independently; check the full buffer by store for writes.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.69_mmove64.x.m/variation",
+    "section": "6.69",
+    "instruction": "mmove64.x.m",
+    "kind": "variation",
+    "path": "tests/R2/6.69_mmove64.x.m/variation",
+    "purpose": "Change only index from 1 to capacity+2; check low index bits.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.30_mconv.ew/base",
+    "section": "6.30",
+    "instruction": "mconv.ew",
+    "kind": "base",
+    "path": "tests/R2/6.30_mconv.ew/base",
+    "purpose": "Base: i32 to FP32 conversion of exactly representable small integers; IEEE-754 bits and flags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.30_mconv.ew/variation",
+    "section": "6.30",
+    "instruction": "mconv.ew",
+    "kind": "variation",
+    "path": "tests/R2/6.30_mconv.ew/variation",
+    "purpose": "Change only the first integer from 1 to -11.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.34_mfrintm.ew/base",
+    "section": "6.34",
+    "instruction": "mfrintm.ew",
+    "kind": "base",
+    "path": "tests/R2/6.34_mfrintm.ew/base",
+    "purpose": "Base: floating integral rounding direction, positive/negative half-integers, zero, infinity and NaN; representable mathematical integer results are exact.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.34_mfrintm.ew/variation",
+    "section": "6.34",
+    "instruction": "mfrintm.ew",
+    "kind": "variation",
+    "path": "tests/R2/6.34_mfrintm.ew/variation",
+    "purpose": "Change only the first source element; check first result, remaining elements and accumulated floating flags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.35_mfrintn.ew/base",
+    "section": "6.35",
+    "instruction": "mfrintn.ew",
+    "kind": "base",
+    "path": "tests/R2/6.35_mfrintn.ew/base",
+    "purpose": "Base: floating integral rounding direction, positive/negative half-integers, zero, infinity and NaN; representable mathematical integer results are exact.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.35_mfrintn.ew/variation",
+    "section": "6.35",
+    "instruction": "mfrintn.ew",
+    "kind": "variation",
+    "path": "tests/R2/6.35_mfrintn.ew/variation",
+    "purpose": "Change only the first source element; check first result, remaining elements and accumulated floating flags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.36_mfrintp.ew/base",
+    "section": "6.36",
+    "instruction": "mfrintp.ew",
+    "kind": "base",
+    "path": "tests/R2/6.36_mfrintp.ew/base",
+    "purpose": "Base: floating integral rounding direction, positive/negative half-integers, zero, infinity and NaN; representable mathematical integer results are exact.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.36_mfrintp.ew/variation",
+    "section": "6.36",
+    "instruction": "mfrintp.ew",
+    "kind": "variation",
+    "path": "tests/R2/6.36_mfrintp.ew/variation",
+    "purpose": "Change only the first source element; check first result, remaining elements and accumulated floating flags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.37_mfrintz.ew/base",
+    "section": "6.37",
+    "instruction": "mfrintz.ew",
+    "kind": "base",
+    "path": "tests/R2/6.37_mfrintz.ew/base",
+    "purpose": "Base: floating integral rounding direction, positive/negative half-integers, zero, infinity and NaN; representable mathematical integer results are exact.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.37_mfrintz.ew/variation",
+    "section": "6.37",
+    "instruction": "mfrintz.ew",
+    "kind": "variation",
+    "path": "tests/R2/6.37_mfrintz.ew/variation",
+    "purpose": "Change only the first source element; check first result, remaining elements and accumulated floating flags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.92_mpack.ew.x/base",
+    "section": "6.92",
+    "instruction": "mpack.ew.x",
+    "kind": "base",
+    "path": "tests/R2/6.92_mpack.ew.x/base",
+    "purpose": "Base: convert i32 to i8 within the exact range; insert into the low-two-bit slot and preserve the other three packed squares. Use the explicit logical memory layout of typed load/store under §2.6, not an assumed physical M layout. The locked implementation must accept the tuple.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/packed-i8-cm-rm",
+      "controls/packed-i8-rm-cm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.92_mpack.ew.x/variation",
+    "section": "6.92",
+    "instruction": "mpack.ew.x",
+    "kind": "variation",
+    "path": "tests/R2/6.92_mpack.ew.x/variation",
+    "purpose": "Change only index 1 to 6; actual slot 1 to 2, ignoring high bits.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/packed-i8-cm-rm",
+      "controls/packed-i8-rm-cm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.138_munpack.ew.x/base",
+    "section": "6.138",
+    "instruction": "munpack.ew.x",
+    "kind": "base",
+    "path": "tests/R2/6.138_munpack.ew.x/base",
+    "purpose": "Base: select a slot using the low two bits and sign-extend i8 to i32; check the complete destination square. Use the explicit logical memory layout of typed load/store under §2.6 rather than assuming physical M layout. The locked implementation must accept the tuple.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/packed-i8-cm-rm",
+      "controls/packed-i8-rm-cm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.138_munpack.ew.x/variation",
+    "section": "6.138",
+    "instruction": "munpack.ew.x",
+    "kind": "variation",
+    "path": "tests/R2/6.138_munpack.ew.x/variation",
+    "purpose": "Change only index 1 to 6; actual slot 1 to 2, ignoring high bits.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/packed-i8-cm-rm",
+      "controls/packed-i8-rm-cm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.30_mconv.ew/rounding-boundary",
+    "section": "6.30",
+    "instruction": "mconv.ew",
+    "kind": "rounding-boundary",
+    "path": "tests/R2/6.30_mconv.ew/rounding-boundary",
+    "purpose": "i32→FP32 RNE rounding at 2^24, signed i32 limits and ties; ordinary fflags preserved.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.34_mfrintm.ew/finite-fraction",
+    "section": "6.34",
+    "instruction": "mfrintm.ew",
+    "kind": "finite-fraction",
+    "path": "tests/R2/6.34_mfrintm.ew/finite-fraction",
+    "purpose": "Finite fractional inputs only; representable integral results are exact, no new NX.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.34_mfrintm.ew/integral",
+    "section": "6.34",
+    "instruction": "mfrintm.ew",
+    "kind": "integral",
+    "path": "tests/R2/6.34_mfrintm.ew/integral",
+    "purpose": "Finite integral inputs only; preserve values and do not raise FP flags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.34_mfrintm.ew/signaling-nan",
+    "section": "6.34",
+    "instruction": "mfrintm.ew",
+    "kind": "signaling-nan",
+    "path": "tests/R2/6.34_mfrintm.ew/signaling-nan",
+    "purpose": "Signaling NaN alone; canonical NaN with NV, no NX.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.34_mfrintm.ew/sticky-flags",
+    "section": "6.34",
+    "instruction": "mfrintm.ew",
+    "kind": "sticky-flags",
+    "path": "tests/R2/6.34_mfrintm.ew/sticky-flags",
+    "purpose": "Finite fractional inputs with pre-existing DZ; preserve accrued AME flags and ordinary fflags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.35_mfrintn.ew/finite-fraction",
+    "section": "6.35",
+    "instruction": "mfrintn.ew",
+    "kind": "finite-fraction",
+    "path": "tests/R2/6.35_mfrintn.ew/finite-fraction",
+    "purpose": "Finite fractional inputs only; representable integral results are exact, no new NX.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.35_mfrintn.ew/integral",
+    "section": "6.35",
+    "instruction": "mfrintn.ew",
+    "kind": "integral",
+    "path": "tests/R2/6.35_mfrintn.ew/integral",
+    "purpose": "Finite integral inputs only; preserve values and do not raise FP flags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.35_mfrintn.ew/signaling-nan",
+    "section": "6.35",
+    "instruction": "mfrintn.ew",
+    "kind": "signaling-nan",
+    "path": "tests/R2/6.35_mfrintn.ew/signaling-nan",
+    "purpose": "Signaling NaN alone; canonical NaN with NV, no NX.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.35_mfrintn.ew/sticky-flags",
+    "section": "6.35",
+    "instruction": "mfrintn.ew",
+    "kind": "sticky-flags",
+    "path": "tests/R2/6.35_mfrintn.ew/sticky-flags",
+    "purpose": "Finite fractional inputs with pre-existing DZ; preserve accrued AME flags and ordinary fflags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.36_mfrintp.ew/finite-fraction",
+    "section": "6.36",
+    "instruction": "mfrintp.ew",
+    "kind": "finite-fraction",
+    "path": "tests/R2/6.36_mfrintp.ew/finite-fraction",
+    "purpose": "Finite fractional inputs only; representable integral results are exact, no new NX.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.36_mfrintp.ew/integral",
+    "section": "6.36",
+    "instruction": "mfrintp.ew",
+    "kind": "integral",
+    "path": "tests/R2/6.36_mfrintp.ew/integral",
+    "purpose": "Finite integral inputs only; preserve values and do not raise FP flags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.36_mfrintp.ew/signaling-nan",
+    "section": "6.36",
+    "instruction": "mfrintp.ew",
+    "kind": "signaling-nan",
+    "path": "tests/R2/6.36_mfrintp.ew/signaling-nan",
+    "purpose": "Signaling NaN alone; canonical NaN with NV, no NX.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.36_mfrintp.ew/sticky-flags",
+    "section": "6.36",
+    "instruction": "mfrintp.ew",
+    "kind": "sticky-flags",
+    "path": "tests/R2/6.36_mfrintp.ew/sticky-flags",
+    "purpose": "Finite fractional inputs with pre-existing DZ; preserve accrued AME flags and ordinary fflags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.37_mfrintz.ew/finite-fraction",
+    "section": "6.37",
+    "instruction": "mfrintz.ew",
+    "kind": "finite-fraction",
+    "path": "tests/R2/6.37_mfrintz.ew/finite-fraction",
+    "purpose": "Finite fractional inputs only; representable integral results are exact, no new NX.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.37_mfrintz.ew/integral",
+    "section": "6.37",
+    "instruction": "mfrintz.ew",
+    "kind": "integral",
+    "path": "tests/R2/6.37_mfrintz.ew/integral",
+    "purpose": "Finite integral inputs only; preserve values and do not raise FP flags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.37_mfrintz.ew/signaling-nan",
+    "section": "6.37",
+    "instruction": "mfrintz.ew",
+    "kind": "signaling-nan",
+    "path": "tests/R2/6.37_mfrintz.ew/signaling-nan",
+    "purpose": "Signaling NaN alone; canonical NaN with NV, no NX.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.37_mfrintz.ew/sticky-flags",
+    "section": "6.37",
+    "instruction": "mfrintz.ew",
+    "kind": "sticky-flags",
+    "path": "tests/R2/6.37_mfrintz.ew/sticky-flags",
+    "purpose": "Finite fractional inputs with pre-existing DZ; preserve accrued AME flags and ordinary fflags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "f32_exact"
+  },
+  {
+    "id": "R2/6.62_mmove8.m.x/last-subword",
+    "section": "6.62",
+    "instruction": "mmove8.m.x",
+    "kind": "last-subword",
+    "path": "tests/R2/6.62_mmove8.m.x/last-subword",
+    "purpose": "Last legal subword in physical storage and untouched region.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.63_mmove16.m.x/last-subword",
+    "section": "6.63",
+    "instruction": "mmove16.m.x",
+    "kind": "last-subword",
+    "path": "tests/R2/6.63_mmove16.m.x/last-subword",
+    "purpose": "Last legal subword in physical storage and untouched region.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.65_mmove64.m.x/last-subword",
+    "section": "6.65",
+    "instruction": "mmove64.m.x",
+    "kind": "last-subword",
+    "path": "tests/R2/6.65_mmove64.m.x/last-subword",
+    "purpose": "Last legal subword in physical storage and untouched region.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.30_mconv.ew/f32-to-i32-rnu",
+    "section": "6.30",
+    "instruction": "mconv.ew",
+    "kind": "f32-to-i32-rnu",
+    "path": "tests/R2/6.30_mconv.ew/f32-to-i32-rnu",
+    "purpose": "FP32 to i32 RNU: positive/negative ties, non-ties and exactly representable signed boundaries; check NX and sticky flags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32",
+      "controls/type-status-i32"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.30_mconv.ew/f32-to-i32-rne",
+    "section": "6.30",
+    "instruction": "mconv.ew",
+    "kind": "f32-to-i32-rne",
+    "path": "tests/R2/6.30_mconv.ew/f32-to-i32-rne",
+    "purpose": "FP32 to i32 RNE: positive/negative ties, non-ties and exactly representable signed boundaries; check NX and sticky flags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32",
+      "controls/typed-memory-i32-rne"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.30_mconv.ew/f32-to-i32-rdn",
+    "section": "6.30",
+    "instruction": "mconv.ew",
+    "kind": "f32-to-i32-rdn",
+    "path": "tests/R2/6.30_mconv.ew/f32-to-i32-rdn",
+    "purpose": "FP32 to i32 RDN: positive/negative ties, non-ties and exactly representable signed boundaries; check NX and sticky flags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32",
+      "controls/typed-memory-i32-rdn"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.30_mconv.ew/f32-to-i32-rod",
+    "section": "6.30",
+    "instruction": "mconv.ew",
+    "kind": "f32-to-i32-rod",
+    "path": "tests/R2/6.30_mconv.ew/f32-to-i32-rod",
+    "purpose": "FP32 to i32 ROD: positive/negative ties, non-ties and exactly representable signed boundaries; check NX and sticky flags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32",
+      "controls/typed-memory-i32-rod"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.30_mconv.ew/f32-tiny-to-i32-rdn",
+    "section": "6.30",
+    "instruction": "mconv.ew",
+    "kind": "f32-tiny-to-i32-rdn",
+    "path": "tests/R2/6.30_mconv.ew/f32-tiny-to-i32-rdn",
+    "purpose": "FP32 to i32 RDN: test tiny positive/negative nonzero values and zero separately so NX from ordinary fractions cannot mask tiny-value flags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32",
+      "controls/typed-memory-i32-rdn"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.30_mconv.ew/f32-tiny-to-i32-rod",
+    "section": "6.30",
+    "instruction": "mconv.ew",
+    "kind": "f32-tiny-to-i32-rod",
+    "path": "tests/R2/6.30_mconv.ew/f32-tiny-to-i32-rod",
+    "purpose": "FP32 to i32 ROD: test tiny positive/negative nonzero values and zero separately so NX from ordinary fractions cannot mask tiny-value flags.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32",
+      "controls/typed-memory-i32-rod"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R2/6.30_mconv.ew/f32-to-i32-exact",
+    "section": "6.30",
+    "instruction": "mconv.ew",
+    "kind": "f32-to-i32-exact",
+    "path": "tests/R2/6.30_mconv.ew/f32-to-i32-exact",
+    "purpose": "FP32 to i32 exact-integer control: existing DZ remains set and no NX is added.",
+    "ame": "native",
+    "controls": [
+      "controls/f32-raw-memory",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/typed-memory-f32",
+      "controls/type-status-i32"
+    ],
+    "reference": "manual"
+  }
+]

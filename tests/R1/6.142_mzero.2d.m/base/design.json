@@ -1,0 +1,8 @@
+{
+  "instruction": "mzero.2d.m",
+  "section": "6.142",
+  "kind": "base",
+  "profile": "gem5-default",
+  "purpose": "Base: clear the selected i32 logical square and preserve other M registers.",
+  "reference_note": "Ztt v0.6 §6.142: clear the selected i32 logical square and preserve other M registers."
+}

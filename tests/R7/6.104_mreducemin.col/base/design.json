@@ -1,0 +1,49 @@
+{
+  "instruction": "mreducemin.col",
+  "section": "6.104",
+  "kind": "base",
+  "dtype": "i32",
+  "profile": "gem5-default",
+  "layout": "row-major",
+  "initial_status": 0,
+  "operands": {
+    "A": [
+      20,
+      -7,
+      2,
+      3,
+      -4,
+      8,
+      -2,
+      0,
+      11,
+      1,
+      -5,
+      9,
+      -6,
+      4,
+      7,
+      -3
+    ],
+    "D": [
+      -10,
+      -9,
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+  "reference_note": "Ztt v0.6 §6.104 and applicable common semantics."
+}

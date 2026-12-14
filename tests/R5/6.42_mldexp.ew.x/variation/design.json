@@ -1,0 +1,63 @@
+{
+  "instruction": "mldexp.ew.x",
+  "section": "6.42",
+  "kind": "variation",
+  "profile": "gem5-default",
+  "purpose": "Change only exponent from 1 to 2.",
+  "reference_note": "Ztt v0.6 §6.42: exact x times 2^k or x times 2^(-k) under the specification, adding old D for accumulation variants; choose divisible nonoverflowing i32 inputs.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "registers"
+  ],
+  "changed_input_paths": [
+    "registers.a0"
+  ],
+  "changed_output_indices": {
+    "m0": [],
+    "m2": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "unchanged_output_indices": {
+    "m0": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "m2": []
+  },
+  "changed_states": [
+    "a0"
+  ],
+  "unchanged_states": [
+    "amestatus"
+  ]
+}

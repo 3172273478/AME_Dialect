@@ -1,0 +1,982 @@
+[
+  {
+    "id": "R1/6.5_ame.acquire/base",
+    "section": "6.5",
+    "instruction": "ame.acquire",
+    "kind": "base",
+    "path": "tests/R1/6.5_ame.acquire/base",
+    "purpose": "Base: successful TRY returns GRANTED=1; WAIT_MODE=2 is reserved, BAD_DESC=8 and ownership remains zero. Observe only return value and OWNED.",
+    "ame": "native",
+    "controls": [],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.5_ame.acquire/variation",
+    "section": "6.5",
+    "instruction": "ame.acquire",
+    "kind": "variation",
+    "path": "tests/R1/6.5_ame.acquire/variation",
+    "purpose": "Change only acquisition descriptor from 0 to 2.",
+    "ame": "native",
+    "controls": [],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.6_ame.release/base",
+    "section": "6.6",
+    "instruction": "ame.release",
+    "kind": "base",
+    "path": "tests/R1/6.6_ame.release/base",
+    "purpose": "Base: release in owned and unowned states; final OWNED=0. The current probe does not observe MS.",
+    "ame": "native",
+    "controls": [],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.6_ame.release/variation",
+    "section": "6.6",
+    "instruction": "ame.release",
+    "kind": "variation",
+    "path": "tests/R1/6.6_ame.release/variation",
+    "purpose": "Change only whether acquisition occurs first.",
+    "ame": "native",
+    "controls": [],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.38_mgettyp/base",
+    "section": "6.38",
+    "instruction": "mgettyp",
+    "kind": "base",
+    "path": "tests/R1/6.38_mgettyp/base",
+    "purpose": "Base: read type descriptors from different register indices and zero-extend to XLEN: i32=0x40000020, u32=0x20.",
+    "ame": "native",
+    "controls": [
+      "controls/type-status-i32"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.38_mgettyp/variation",
+    "section": "6.38",
+    "instruction": "mgettyp",
+    "kind": "variation",
+    "path": "tests/R1/6.38_mgettyp/variation",
+    "purpose": "Change only the register index being read.",
+    "ame": "native",
+    "controls": [
+      "controls/type-status-i32"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.7_agettyp/base",
+    "section": "6.7",
+    "instruction": "agettyp",
+    "kind": "base",
+    "path": "tests/R1/6.7_agettyp/base",
+    "purpose": "Base: read type descriptors from different register indices and zero-extend to XLEN: i32=0x40000020, u32=0x20.",
+    "ame": "native",
+    "controls": [
+      "controls/acc-memory-cross",
+      "controls/acc-roundtrip",
+      "controls/acc-type-u32"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.7_agettyp/variation",
+    "section": "6.7",
+    "instruction": "agettyp",
+    "kind": "variation",
+    "path": "tests/R1/6.7_agettyp/variation",
+    "purpose": "Change only the register index being read.",
+    "ame": "native",
+    "controls": [
+      "controls/acc-memory-cross",
+      "controls/acc-roundtrip",
+      "controls/acc-type-u32"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.31_mbcast.m.x/base",
+    "section": "6.31",
+    "instruction": "mbcast.m.x",
+    "kind": "base",
+    "path": "tests/R1/6.31_mbcast.m.x/base",
+    "purpose": "Base: rs2 supplies the source i32 descriptor; convert the signed low 32-bit scalar to i32 and broadcast to all 16 elements.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.31_mbcast.m.x/variation",
+    "section": "6.31",
+    "instruction": "mbcast.m.x",
+    "kind": "variation",
+    "path": "tests/R1/6.31_mbcast.m.x/variation",
+    "purpose": "Change only scalar -7 to 9.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.48_mls.1r/base",
+    "section": "6.48",
+    "instruction": "mls.1r",
+    "kind": "base",
+    "path": "tests/R1/6.48_mls.1r/base",
+    "purpose": "Base: byte stride and row/column layout determine addresses: row-major offset+i*stride+j, column-major offset+j*stride+i. Check every matrix element and all 48 memory words.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.48_mls.1r/variation",
+    "section": "6.48",
+    "instruction": "mls.1r",
+    "kind": "variation",
+    "path": "tests/R1/6.48_mls.1r/variation",
+    "purpose": "Change only the buffer starting word offset from 4 to 8.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.49_mls.cm/base",
+    "section": "6.49",
+    "instruction": "mls.cm",
+    "kind": "base",
+    "path": "tests/R1/6.49_mls.cm/base",
+    "purpose": "Base: byte stride and row/column layout determine addresses: row-major offset+i*stride+j, column-major offset+j*stride+i. Check every matrix element and all 48 memory words.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.49_mls.cm/variation",
+    "section": "6.49",
+    "instruction": "mls.cm",
+    "kind": "variation",
+    "path": "tests/R1/6.49_mls.cm/variation",
+    "purpose": "Change only the buffer starting word offset from 4 to 8.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.50_mls.rm/base",
+    "section": "6.50",
+    "instruction": "mls.rm",
+    "kind": "base",
+    "path": "tests/R1/6.50_mls.rm/base",
+    "purpose": "Base: byte stride and row/column layout determine addresses: row-major offset+i*stride+j, column-major offset+j*stride+i. Check every matrix element and all 48 memory words.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.50_mls.rm/variation",
+    "section": "6.50",
+    "instruction": "mls.rm",
+    "kind": "variation",
+    "path": "tests/R1/6.50_mls.rm/variation",
+    "purpose": "Change only the buffer starting word offset from 4 to 8.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.51_mls.st/base",
+    "section": "6.51",
+    "instruction": "mls.st",
+    "kind": "base",
+    "path": "tests/R1/6.51_mls.st/base",
+    "purpose": "Base: byte stride and row/column layout determine addresses: row-major offset+i*stride+j, column-major offset+j*stride+i. Check every matrix element and all 48 memory words.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.51_mls.st/variation",
+    "section": "6.51",
+    "instruction": "mls.st",
+    "kind": "variation",
+    "path": "tests/R1/6.51_mls.st/variation",
+    "purpose": "Change only byte stride from 32 to 24.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.52_mls.tst/base",
+    "section": "6.52",
+    "instruction": "mls.tst",
+    "kind": "base",
+    "path": "tests/R1/6.52_mls.tst/base",
+    "purpose": "Base: byte stride and row/column layout determine addresses: row-major offset+i*stride+j, column-major offset+j*stride+i. Check every matrix element and all 48 memory words.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.52_mls.tst/variation",
+    "section": "6.52",
+    "instruction": "mls.tst",
+    "kind": "variation",
+    "path": "tests/R1/6.52_mls.tst/variation",
+    "purpose": "Change only byte stride from 32 to 24.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.128_mss.1r/base",
+    "section": "6.128",
+    "instruction": "mss.1r",
+    "kind": "base",
+    "path": "tests/R1/6.128_mss.1r/base",
+    "purpose": "Base: byte stride and row/column layout determine addresses: row-major offset+i*stride+j, column-major offset+j*stride+i. Check every matrix element and all 48 memory words.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.128_mss.1r/variation",
+    "section": "6.128",
+    "instruction": "mss.1r",
+    "kind": "variation",
+    "path": "tests/R1/6.128_mss.1r/variation",
+    "purpose": "Change only the buffer starting word offset from 4 to 8.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.129_mss.cm/base",
+    "section": "6.129",
+    "instruction": "mss.cm",
+    "kind": "base",
+    "path": "tests/R1/6.129_mss.cm/base",
+    "purpose": "Base: byte stride and row/column layout determine addresses: row-major offset+i*stride+j, column-major offset+j*stride+i. Check every matrix element and all 48 memory words.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.129_mss.cm/variation",
+    "section": "6.129",
+    "instruction": "mss.cm",
+    "kind": "variation",
+    "path": "tests/R1/6.129_mss.cm/variation",
+    "purpose": "Change only the buffer starting word offset from 4 to 8.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.130_mss.rm/base",
+    "section": "6.130",
+    "instruction": "mss.rm",
+    "kind": "base",
+    "path": "tests/R1/6.130_mss.rm/base",
+    "purpose": "Base: byte stride and row/column layout determine addresses: row-major offset+i*stride+j, column-major offset+j*stride+i. Check every matrix element and all 48 memory words.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.130_mss.rm/variation",
+    "section": "6.130",
+    "instruction": "mss.rm",
+    "kind": "variation",
+    "path": "tests/R1/6.130_mss.rm/variation",
+    "purpose": "Change only the buffer starting word offset from 4 to 8.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.131_mss.st/base",
+    "section": "6.131",
+    "instruction": "mss.st",
+    "kind": "base",
+    "path": "tests/R1/6.131_mss.st/base",
+    "purpose": "Base: byte stride and row/column layout determine addresses: row-major offset+i*stride+j, column-major offset+j*stride+i. Check every matrix element and all 48 memory words.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.131_mss.st/variation",
+    "section": "6.131",
+    "instruction": "mss.st",
+    "kind": "variation",
+    "path": "tests/R1/6.131_mss.st/variation",
+    "purpose": "Change only byte stride from 32 to 24.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.132_mss.tst/base",
+    "section": "6.132",
+    "instruction": "mss.tst",
+    "kind": "base",
+    "path": "tests/R1/6.132_mss.tst/base",
+    "purpose": "Base: byte stride and row/column layout determine addresses: row-major offset+i*stride+j, column-major offset+j*stride+i. Check every matrix element and all 48 memory words.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.132_mss.tst/variation",
+    "section": "6.132",
+    "instruction": "mss.tst",
+    "kind": "variation",
+    "path": "tests/R1/6.132_mss.tst/variation",
+    "purpose": "Change only byte stride from 32 to 24.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.142_mzero.2d.m/base",
+    "section": "6.142",
+    "instruction": "mzero.2d.m",
+    "kind": "base",
+    "path": "tests/R1/6.142_mzero.2d.m/base",
+    "purpose": "Base: clear the selected i32 logical square and preserve other M registers.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.142_mzero.2d.m/variation",
+    "section": "6.142",
+    "instruction": "mzero.2d.m",
+    "kind": "variation",
+    "path": "tests/R1/6.142_mzero.2d.m/variation",
+    "purpose": "Change only destination M index from 0 to 1.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.141_mzero.2d.acc/base",
+    "section": "6.141",
+    "instruction": "mzero.2d.acc",
+    "kind": "base",
+    "path": "tests/R1/6.141_mzero.2d.acc/base",
+    "purpose": "Base: clear the selected ACC; observe both accumulators through the verified M/ACC transfer and preserve the other.",
+    "ame": "native",
+    "controls": [
+      "controls/acc-memory-cross",
+      "controls/acc-roundtrip",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.141_mzero.2d.acc/variation",
+    "section": "6.141",
+    "instruction": "mzero.2d.acc",
+    "kind": "variation",
+    "path": "tests/R1/6.141_mzero.2d.acc/variation",
+    "purpose": "Change only destination ACC index from 0 to 1.",
+    "ame": "native",
+    "controls": [
+      "controls/acc-memory-cross",
+      "controls/acc-roundtrip",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.119_msettyp/base",
+    "section": "6.119",
+    "instruction": "msettyp",
+    "kind": "base",
+    "path": "tests/R1/6.119_msettyp/base",
+    "purpose": "Base: resetting nonzero old u32 data to i32 clears it; after reads the new descriptor with mgettyp, writes it to the first element of independent scratch M and reads every element. Preserve another M and all other scratch elements.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/type-status-i32"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.119_msettyp/variation",
+    "section": "6.119",
+    "instruction": "msettyp",
+    "kind": "variation",
+    "path": "tests/R1/6.119_msettyp/variation",
+    "purpose": "Change only the high 32 bits of rs1; low 32 bits, clearing and descriptor results remain identical.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/type-status-i32"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.8_asettyp/base",
+    "section": "6.8",
+    "instruction": "asettyp",
+    "kind": "base",
+    "path": "tests/R1/6.8_asettyp/base",
+    "purpose": "Base: resetting nonzero old u32 ACC data to i32 clears it; after reads the new descriptor using agettyp and writes scratch; read data through M from ACC.",
+    "ame": "native",
+    "controls": [
+      "controls/acc-memory-cross",
+      "controls/acc-roundtrip",
+      "controls/acc-type-u32",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.8_asettyp/variation",
+    "section": "6.8",
+    "instruction": "asettyp",
+    "kind": "variation",
+    "path": "tests/R1/6.8_asettyp/variation",
+    "purpose": "Change only the high 32 bits of rs1; low 32 bits, clearing and descriptor results remain identical.",
+    "ame": "native",
+    "controls": [
+      "controls/acc-memory-cross",
+      "controls/acc-roundtrip",
+      "controls/acc-type-u32",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.142_mzero.2d.m/highest-m",
+    "section": "6.142",
+    "instruction": "mzero.2d.m",
+    "kind": "highest-m",
+    "path": "tests/R1/6.142_mzero.2d.m/highest-m",
+    "purpose": "Clear the highest legal M register and preserve its neighbor.",
+    "ame": "review_required",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "manual",
+    "mapping_limitation": "The ordinary AME SSA interface does not specify a physical M31 allocation. Keep this fixed-register assertion in Direct ISA; do not substitute another register."
+  },
+  {
+    "id": "R1/6.38_mgettyp/highest-m",
+    "section": "6.38",
+    "instruction": "mgettyp",
+    "kind": "highest-m",
+    "path": "tests/R1/6.38_mgettyp/highest-m",
+    "purpose": "Read back the descriptor of the highest legal M register.",
+    "ame": "review_required",
+    "controls": [
+      "controls/type-status-i32"
+    ],
+    "reference": "manual",
+    "mapping_limitation": "The ordinary AME SSA interface does not specify a physical M31 allocation. Keep this fixed-register assertion in Direct ISA; do not substitute another register."
+  },
+  {
+    "id": "R1/6.131_mss.st/overlap-stride",
+    "section": "6.131",
+    "instruction": "mss.st",
+    "kind": "overlap-stride",
+    "path": "tests/R1/6.131_mss.st/overlap-stride",
+    "purpose": "Change only byte stride 32 to 12; check overwrite by later segments, all 48 memory words and source preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.131_mss.st/zero-stride",
+    "section": "6.131",
+    "instruction": "mss.st",
+    "kind": "zero-stride",
+    "path": "tests/R1/6.131_mss.st/zero-stride",
+    "purpose": "Change only byte stride 32 to 0; check overwrite by later segments, all 48 memory words and source preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.132_mss.tst/overlap-stride",
+    "section": "6.132",
+    "instruction": "mss.tst",
+    "kind": "overlap-stride",
+    "path": "tests/R1/6.132_mss.tst/overlap-stride",
+    "purpose": "Change only byte stride 32 to 12; check overwrite by later segments, all 48 memory words and source preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.132_mss.tst/zero-stride",
+    "section": "6.132",
+    "instruction": "mss.tst",
+    "kind": "zero-stride",
+    "path": "tests/R1/6.132_mss.tst/zero-stride",
+    "purpose": "Change only byte stride 32 to 0; check overwrite by later segments, all 48 memory words and source preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.51_mls.st/byte-gap-stride",
+    "section": "6.51",
+    "instruction": "mls.st",
+    "kind": "byte-gap-stride",
+    "path": "tests/R1/6.51_mls.st/byte-gap-stride",
+    "purpose": "17-byte stride: a one-byte gap between segments; check complete memory and matrix.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.51_mls.st/byte-overlap-stride",
+    "section": "6.51",
+    "instruction": "mls.st",
+    "kind": "byte-overlap-stride",
+    "path": "tests/R1/6.51_mls.st/byte-overlap-stride",
+    "purpose": "15-byte stride: adjacent segments overlap by one byte; check final memory or readback in segment order.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.51_mls.st/ascending-stride-control",
+    "section": "6.51",
+    "instruction": "mls.st",
+    "kind": "ascending-stride-control",
+    "path": "tests/R1/6.51_mls.st/ascending-stride-control",
+    "purpose": "Base at word 16 in the buffer, ascending stride of 16 bytes, paired control for descending addresses.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.51_mls.st/descending-stride",
+    "section": "6.51",
+    "instruction": "mls.st",
+    "kind": "descending-stride",
+    "path": "tests/R1/6.51_mls.st/descending-stride",
+    "purpose": "Same base as ascending control, XLEN stride 0xfffffffffffffff0; four segments descend by 16 bytes within the buffer.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.52_mls.tst/byte-gap-stride",
+    "section": "6.52",
+    "instruction": "mls.tst",
+    "kind": "byte-gap-stride",
+    "path": "tests/R1/6.52_mls.tst/byte-gap-stride",
+    "purpose": "17-byte stride: a one-byte gap between segments; check complete memory and matrix.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.52_mls.tst/byte-overlap-stride",
+    "section": "6.52",
+    "instruction": "mls.tst",
+    "kind": "byte-overlap-stride",
+    "path": "tests/R1/6.52_mls.tst/byte-overlap-stride",
+    "purpose": "15-byte stride: adjacent segments overlap by one byte; check final memory or readback in segment order.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.52_mls.tst/ascending-stride-control",
+    "section": "6.52",
+    "instruction": "mls.tst",
+    "kind": "ascending-stride-control",
+    "path": "tests/R1/6.52_mls.tst/ascending-stride-control",
+    "purpose": "Base at word 16 in the buffer, ascending stride of 16 bytes, paired control for descending addresses.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.52_mls.tst/descending-stride",
+    "section": "6.52",
+    "instruction": "mls.tst",
+    "kind": "descending-stride",
+    "path": "tests/R1/6.52_mls.tst/descending-stride",
+    "purpose": "Same base as ascending control, XLEN stride 0xfffffffffffffff0; four segments descend by 16 bytes within the buffer.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.131_mss.st/byte-gap-stride",
+    "section": "6.131",
+    "instruction": "mss.st",
+    "kind": "byte-gap-stride",
+    "path": "tests/R1/6.131_mss.st/byte-gap-stride",
+    "purpose": "17-byte stride: a one-byte gap between segments; check complete memory and matrix.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.131_mss.st/byte-overlap-stride",
+    "section": "6.131",
+    "instruction": "mss.st",
+    "kind": "byte-overlap-stride",
+    "path": "tests/R1/6.131_mss.st/byte-overlap-stride",
+    "purpose": "15-byte stride: adjacent segments overlap by one byte; check final memory or readback in segment order.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.131_mss.st/ascending-stride-control",
+    "section": "6.131",
+    "instruction": "mss.st",
+    "kind": "ascending-stride-control",
+    "path": "tests/R1/6.131_mss.st/ascending-stride-control",
+    "purpose": "Base at word 16 in the buffer, ascending stride of 16 bytes, paired control for descending addresses.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.131_mss.st/descending-stride",
+    "section": "6.131",
+    "instruction": "mss.st",
+    "kind": "descending-stride",
+    "path": "tests/R1/6.131_mss.st/descending-stride",
+    "purpose": "Same base as ascending control, XLEN stride 0xfffffffffffffff0; four segments descend by 16 bytes within the buffer.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.132_mss.tst/byte-gap-stride",
+    "section": "6.132",
+    "instruction": "mss.tst",
+    "kind": "byte-gap-stride",
+    "path": "tests/R1/6.132_mss.tst/byte-gap-stride",
+    "purpose": "17-byte stride: a one-byte gap between segments; check complete memory and matrix.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.132_mss.tst/byte-overlap-stride",
+    "section": "6.132",
+    "instruction": "mss.tst",
+    "kind": "byte-overlap-stride",
+    "path": "tests/R1/6.132_mss.tst/byte-overlap-stride",
+    "purpose": "15-byte stride: adjacent segments overlap by one byte; check final memory or readback in segment order.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.132_mss.tst/ascending-stride-control",
+    "section": "6.132",
+    "instruction": "mss.tst",
+    "kind": "ascending-stride-control",
+    "path": "tests/R1/6.132_mss.tst/ascending-stride-control",
+    "purpose": "Base at word 16 in the buffer, ascending stride of 16 bytes, paired control for descending addresses.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.132_mss.tst/descending-stride",
+    "section": "6.132",
+    "instruction": "mss.tst",
+    "kind": "descending-stride",
+    "path": "tests/R1/6.132_mss.tst/descending-stride",
+    "purpose": "Same base as ascending control, XLEN stride 0xfffffffffffffff0; four segments descend by 16 bytes within the buffer.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.119_msettyp/same-descriptor-clear",
+    "section": "6.119",
+    "instruction": "msettyp",
+    "kind": "same-descriptor-clear",
+    "path": "tests/R1/6.119_msettyp/same-descriptor-clear",
+    "purpose": "Reset exactly the same i32 descriptor; clear the nonzero destination and preserve other observed objects.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/type-status-i32"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R1/6.8_asettyp/same-descriptor-clear",
+    "section": "6.8",
+    "instruction": "asettyp",
+    "kind": "same-descriptor-clear",
+    "path": "tests/R1/6.8_asettyp/same-descriptor-clear",
+    "purpose": "Reset exactly the same i32 descriptor; clear the nonzero destination and preserve other observed objects.",
+    "ame": "native",
+    "controls": [
+      "controls/acc-memory-cross",
+      "controls/acc-roundtrip",
+      "controls/acc-type-u32",
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/type-status-i32"
+    ],
+    "reference": "manual"
+  }
+]

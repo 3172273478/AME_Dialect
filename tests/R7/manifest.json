@@ -1,0 +1,790 @@
+[
+  {
+    "id": "R7/6.25_mcolgather.ew/base",
+    "section": "6.25",
+    "instruction": "mcolgather.ew",
+    "kind": "base",
+    "path": "tests/R7/6.25_mcolgather.ew/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.25_mcolgather.ew/variation",
+    "section": "6.25",
+    "instruction": "mcolgather.ew",
+    "kind": "variation",
+    "path": "tests/R7/6.25_mcolgather.ew/variation",
+    "purpose": "Change only first effective index from 1 to 2; check index truncation and read/write positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.26_mcolid.ew/base",
+    "section": "6.26",
+    "instruction": "mcolid.ew",
+    "kind": "base",
+    "path": "tests/R7/6.26_mcolid.ew/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.26_mcolid.ew/variation",
+    "section": "6.26",
+    "instruction": "mcolid.ew",
+    "kind": "variation",
+    "path": "tests/R7/6.26_mcolid.ew/variation",
+    "purpose": "Change only first element of old destination; verify generated index result is independent of old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.27_mcolshift.ew.x/base",
+    "section": "6.27",
+    "instruction": "mcolshift.ew.x",
+    "kind": "base",
+    "path": "tests/R7/6.27_mcolshift.ew.x/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.27_mcolshift.ew.x/variation",
+    "section": "6.27",
+    "instruction": "mcolshift.ew.x",
+    "kind": "variation",
+    "path": "tests/R7/6.27_mcolshift.ew.x/variation",
+    "purpose": "Change only signed low-32-bit offset from +1 to -1; check direction and zero fill at boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.28_mcolunzip.ew/base",
+    "section": "6.28",
+    "instruction": "mcolunzip.ew",
+    "kind": "base",
+    "path": "tests/R7/6.28_mcolunzip.ew/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.28_mcolunzip.ew/variation",
+    "section": "6.28",
+    "instruction": "mcolunzip.ew",
+    "kind": "variation",
+    "path": "tests/R7/6.28_mcolunzip.ew/variation",
+    "purpose": "Change only first element of A; check actual affected range and unchanged positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.29_mcolzip.ew/base",
+    "section": "6.29",
+    "instruction": "mcolzip.ew",
+    "kind": "base",
+    "path": "tests/R7/6.29_mcolzip.ew/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.29_mcolzip.ew/variation",
+    "section": "6.29",
+    "instruction": "mcolzip.ew",
+    "kind": "variation",
+    "path": "tests/R7/6.29_mcolzip.ew/variation",
+    "purpose": "Change only first element of A; check actual affected range and unchanged positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.100_mreduceadd.col/base",
+    "section": "6.100",
+    "instruction": "mreduceadd.col",
+    "kind": "base",
+    "path": "tests/R7/6.100_mreduceadd.col/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.100_mreduceadd.col/variation",
+    "section": "6.100",
+    "instruction": "mreduceadd.col",
+    "kind": "variation",
+    "path": "tests/R7/6.100_mreduceadd.col/variation",
+    "purpose": "Change only first element of A; check actual affected range and unchanged positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.101_mreduceadd.row/base",
+    "section": "6.101",
+    "instruction": "mreduceadd.row",
+    "kind": "base",
+    "path": "tests/R7/6.101_mreduceadd.row/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.101_mreduceadd.row/variation",
+    "section": "6.101",
+    "instruction": "mreduceadd.row",
+    "kind": "variation",
+    "path": "tests/R7/6.101_mreduceadd.row/variation",
+    "purpose": "Change only first element of A; check actual affected range and unchanged positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.102_mreducemax.col/base",
+    "section": "6.102",
+    "instruction": "mreducemax.col",
+    "kind": "base",
+    "path": "tests/R7/6.102_mreducemax.col/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.102_mreducemax.col/variation",
+    "section": "6.102",
+    "instruction": "mreducemax.col",
+    "kind": "variation",
+    "path": "tests/R7/6.102_mreducemax.col/variation",
+    "purpose": "Change only first element of A; check actual affected range and unchanged positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.103_mreducemax.row/base",
+    "section": "6.103",
+    "instruction": "mreducemax.row",
+    "kind": "base",
+    "path": "tests/R7/6.103_mreducemax.row/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.103_mreducemax.row/variation",
+    "section": "6.103",
+    "instruction": "mreducemax.row",
+    "kind": "variation",
+    "path": "tests/R7/6.103_mreducemax.row/variation",
+    "purpose": "Change only first element of A; check actual affected range and unchanged positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.104_mreducemin.col/base",
+    "section": "6.104",
+    "instruction": "mreducemin.col",
+    "kind": "base",
+    "path": "tests/R7/6.104_mreducemin.col/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.104_mreducemin.col/variation",
+    "section": "6.104",
+    "instruction": "mreducemin.col",
+    "kind": "variation",
+    "path": "tests/R7/6.104_mreducemin.col/variation",
+    "purpose": "Change only first element of A; check actual affected range and unchanged positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.105_mreducemin.row/base",
+    "section": "6.105",
+    "instruction": "mreducemin.row",
+    "kind": "base",
+    "path": "tests/R7/6.105_mreducemin.row/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.105_mreducemin.row/variation",
+    "section": "6.105",
+    "instruction": "mreducemin.row",
+    "kind": "variation",
+    "path": "tests/R7/6.105_mreducemin.row/variation",
+    "purpose": "Change only first element of A; check actual affected range and unchanged positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.107_mrowgather.ew/base",
+    "section": "6.107",
+    "instruction": "mrowgather.ew",
+    "kind": "base",
+    "path": "tests/R7/6.107_mrowgather.ew/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.107_mrowgather.ew/variation",
+    "section": "6.107",
+    "instruction": "mrowgather.ew",
+    "kind": "variation",
+    "path": "tests/R7/6.107_mrowgather.ew/variation",
+    "purpose": "Change only first effective index from 1 to 2; check index truncation and read/write positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.108_mrowid.ew/base",
+    "section": "6.108",
+    "instruction": "mrowid.ew",
+    "kind": "base",
+    "path": "tests/R7/6.108_mrowid.ew/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.108_mrowid.ew/variation",
+    "section": "6.108",
+    "instruction": "mrowid.ew",
+    "kind": "variation",
+    "path": "tests/R7/6.108_mrowid.ew/variation",
+    "purpose": "Change only first element of old destination; verify generated index result is independent of old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.109_mrowshift.ew.x/base",
+    "section": "6.109",
+    "instruction": "mrowshift.ew.x",
+    "kind": "base",
+    "path": "tests/R7/6.109_mrowshift.ew.x/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.109_mrowshift.ew.x/variation",
+    "section": "6.109",
+    "instruction": "mrowshift.ew.x",
+    "kind": "variation",
+    "path": "tests/R7/6.109_mrowshift.ew.x/variation",
+    "purpose": "Change only signed low-32-bit offset from +1 to -1; check direction and zero fill at boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.110_mrowunzip.ew/base",
+    "section": "6.110",
+    "instruction": "mrowunzip.ew",
+    "kind": "base",
+    "path": "tests/R7/6.110_mrowunzip.ew/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.110_mrowunzip.ew/variation",
+    "section": "6.110",
+    "instruction": "mrowunzip.ew",
+    "kind": "variation",
+    "path": "tests/R7/6.110_mrowunzip.ew/variation",
+    "purpose": "Change only first element of A; check actual affected range and unchanged positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.111_mrowzip.ew/base",
+    "section": "6.111",
+    "instruction": "mrowzip.ew",
+    "kind": "base",
+    "path": "tests/R7/6.111_mrowzip.ew/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.111_mrowzip.ew/variation",
+    "section": "6.111",
+    "instruction": "mrowzip.ew",
+    "kind": "variation",
+    "path": "tests/R7/6.111_mrowzip.ew/variation",
+    "purpose": "Change only first element of A; check actual affected range and unchanged positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/move32-read-scalar",
+      "controls/move32-write-memory",
+      "controls/mss.rm",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.113_mrowscatadd.ew/base",
+    "section": "6.113",
+    "instruction": "mrowscatadd.ew",
+    "kind": "base",
+    "path": "tests/R7/6.113_mrowscatadd.ew/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.113_mrowscatadd.ew/variation",
+    "section": "6.113",
+    "instruction": "mrowscatadd.ew",
+    "kind": "variation",
+    "path": "tests/R7/6.113_mrowscatadd.ew/variation",
+    "purpose": "Change only first effective index from 1 to 2; check index truncation and read/write positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.114_mcolscatadd.ew/base",
+    "section": "6.114",
+    "instruction": "mcolscatadd.ew",
+    "kind": "base",
+    "path": "tests/R7/6.114_mcolscatadd.ew/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.114_mcolscatadd.ew/variation",
+    "section": "6.114",
+    "instruction": "mcolscatadd.ew",
+    "kind": "variation",
+    "path": "tests/R7/6.114_mcolscatadd.ew/variation",
+    "purpose": "Change only first effective index from 1 to 2; check index truncation and read/write positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.115_mrowscatmax.ew/base",
+    "section": "6.115",
+    "instruction": "mrowscatmax.ew",
+    "kind": "base",
+    "path": "tests/R7/6.115_mrowscatmax.ew/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.115_mrowscatmax.ew/variation",
+    "section": "6.115",
+    "instruction": "mrowscatmax.ew",
+    "kind": "variation",
+    "path": "tests/R7/6.115_mrowscatmax.ew/variation",
+    "purpose": "Change only first element of A; check actual affected range and unchanged positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.116_mcolscatmax.ew/base",
+    "section": "6.116",
+    "instruction": "mcolscatmax.ew",
+    "kind": "base",
+    "path": "tests/R7/6.116_mcolscatmax.ew/base",
+    "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.116_mcolscatmax.ew/variation",
+    "section": "6.116",
+    "instruction": "mcolscatmax.ew",
+    "kind": "variation",
+    "path": "tests/R7/6.116_mcolscatmax.ew/variation",
+    "purpose": "Change only first element of A; check actual affected range and unchanged positions.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.103_mreducemax.row/unsigned-order",
+    "section": "6.103",
+    "instruction": "mreducemax.row",
+    "kind": "unsigned-order",
+    "path": "tests/R7/6.103_mreducemax.row/unsigned-order",
+    "purpose": "Unsigned high-bit values, direction and non-target preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-u32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.102_mreducemax.col/unsigned-order",
+    "section": "6.102",
+    "instruction": "mreducemax.col",
+    "kind": "unsigned-order",
+    "path": "tests/R7/6.102_mreducemax.col/unsigned-order",
+    "purpose": "Unsigned high-bit values, direction and non-target preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-u32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.105_mreducemin.row/unsigned-order",
+    "section": "6.105",
+    "instruction": "mreducemin.row",
+    "kind": "unsigned-order",
+    "path": "tests/R7/6.105_mreducemin.row/unsigned-order",
+    "purpose": "Unsigned high-bit values, direction and non-target preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-u32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.104_mreducemin.col/unsigned-order",
+    "section": "6.104",
+    "instruction": "mreducemin.col",
+    "kind": "unsigned-order",
+    "path": "tests/R7/6.104_mreducemin.col/unsigned-order",
+    "purpose": "Unsigned high-bit values, direction and non-target preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-u32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.115_mrowscatmax.ew/unsigned-order",
+    "section": "6.115",
+    "instruction": "mrowscatmax.ew",
+    "kind": "unsigned-order",
+    "path": "tests/R7/6.115_mrowscatmax.ew/unsigned-order",
+    "purpose": "Unsigned high-bit values, direction and non-target preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-u32"
+    ],
+    "reference": "integer_structural"
+  },
+  {
+    "id": "R7/6.116_mcolscatmax.ew/unsigned-order",
+    "section": "6.116",
+    "instruction": "mcolscatmax.ew",
+    "kind": "unsigned-order",
+    "path": "tests/R7/6.116_mcolscatmax.ew/unsigned-order",
+    "purpose": "Unsigned high-bit values, direction and non-target preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-u32"
+    ],
+    "reference": "integer_structural"
+  }
+]

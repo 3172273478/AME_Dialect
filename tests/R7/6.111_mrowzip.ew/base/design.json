@@ -1,0 +1,49 @@
+{
+  "instruction": "mrowzip.ew",
+  "section": "6.111",
+  "kind": "base",
+  "dtype": "i32",
+  "profile": "gem5-default",
+  "layout": "row-major",
+  "initial_status": 0,
+  "operands": {
+    "A": [
+      20,
+      -7,
+      2,
+      3,
+      -4,
+      8,
+      -2,
+      0,
+      11,
+      1,
+      -5,
+      9,
+      -6,
+      4,
+      7,
+      -3
+    ],
+    "B": [
+      31,
+      2,
+      4,
+      6,
+      -8,
+      12,
+      9,
+      11,
+      -3,
+      14,
+      5,
+      -1,
+      15,
+      19,
+      0,
+      13
+    ]
+  },
+  "purpose": "Base: asymmetric data, nonzero old destination and applicable index boundaries.",
+  "reference_note": "Ztt v0.6 §6.111 and applicable common semantics."
+}

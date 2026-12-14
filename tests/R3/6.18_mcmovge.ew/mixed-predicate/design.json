@@ -1,0 +1,8 @@
+{
+  "instruction": "mcmovge.ew",
+  "section": "6.18",
+  "kind": "mixed-predicate",
+  "profile": "gem5-default",
+  "purpose": "FP32 numeric predicate, i32 source and destination; distinguish signed zero, signed subnormals, infinity, qNaN and old-destination preservation/zero fill.",
+  "reference_note": "Ztt v0.6 §6.18, §6.2.3: ordered numeric comparison; NaN predicate is false. Assert only specified data, ordinary fflags isolation and SAT preservation; do not presume AME flags for NaN comparisons."
+}

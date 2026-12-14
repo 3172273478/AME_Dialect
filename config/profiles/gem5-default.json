@@ -1,0 +1,10 @@
+{
+  "name": "gem5-default",
+  "amenlen": 4,
+  "ameudsz": 32,
+  "cpu": "minor",
+  "memory": "128MiB",
+  "base_isa": "rv64gc",
+  "ruyi_profile": "clang-runtime-u32-m32-a4",
+  "scope": "Official fixed profile. Other profiles require an independently verified backend."
+}

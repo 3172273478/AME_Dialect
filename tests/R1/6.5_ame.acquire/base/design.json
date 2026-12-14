@@ -1,0 +1,8 @@
+{
+  "instruction": "ame.acquire",
+  "section": "6.5",
+  "kind": "base",
+  "profile": "gem5-default",
+  "purpose": "Base: successful TRY returns GRANTED=1; WAIT_MODE=2 is reserved, BAD_DESC=8 and ownership remains zero. Observe only return value and OWNED.",
+  "reference_note": "Ztt v0.6 §5.3.1–5.3.2: MS is prepared Dirty; a new grant or an owned release sets Initial. Rejected acquire or unowned release preserves MS. OWNED and scalar results remain independently checked."
+}

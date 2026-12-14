@@ -1,0 +1,8 @@
+{
+  "instruction": "mconv.ew",
+  "section": "6.30",
+  "kind": "rounding-boundary",
+  "profile": "gem5-default",
+  "purpose": "i32→FP32 RNE rounding at 2^24, signed i32 limits and ties; ordinary fflags preserved.",
+  "reference_note": "Ztt §6.30, §6.2.3 and §2.4.3: FP32 RNE; signed i32 inputs are exact in binary64, independently packed to FP32; NX iff any conversion changes its value."
+}

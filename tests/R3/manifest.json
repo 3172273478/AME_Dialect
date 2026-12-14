@@ -1,0 +1,1366 @@
+[
+  {
+    "id": "R3/6.9_mabs.ew/base",
+    "section": "6.9",
+    "instruction": "mabs.ew",
+    "kind": "base",
+    "path": "tests/R3/6.9_mabs.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.9_mabs.ew/variation",
+    "section": "6.9",
+    "instruction": "mabs.ew",
+    "kind": "variation",
+    "path": "tests/R3/6.9_mabs.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.10_mabsdiff.ew/base",
+    "section": "6.10",
+    "instruction": "mabsdiff.ew",
+    "kind": "base",
+    "path": "tests/R3/6.10_mabsdiff.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.10_mabsdiff.ew/variation",
+    "section": "6.10",
+    "instruction": "mabsdiff.ew",
+    "kind": "variation",
+    "path": "tests/R3/6.10_mabsdiff.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.11_mabsdiff.ew.x/base",
+    "section": "6.11",
+    "instruction": "mabsdiff.ew.x",
+    "kind": "base",
+    "path": "tests/R3/6.11_mabsdiff.ew.x/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.11_mabsdiff.ew.x/variation",
+    "section": "6.11",
+    "instruction": "mabsdiff.ew.x",
+    "kind": "variation",
+    "path": "tests/R3/6.11_mabsdiff.ew.x/variation",
+    "purpose": "Change only scalar -7 to 3; check result and input preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.12_madd.ew/base",
+    "section": "6.12",
+    "instruction": "madd.ew",
+    "kind": "base",
+    "path": "tests/R3/6.12_madd.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.12_madd.ew/variation",
+    "section": "6.12",
+    "instruction": "madd.ew",
+    "kind": "variation",
+    "path": "tests/R3/6.12_madd.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.13_madd.ew.x/base",
+    "section": "6.13",
+    "instruction": "madd.ew.x",
+    "kind": "base",
+    "path": "tests/R3/6.13_madd.ew.x/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.13_madd.ew.x/variation",
+    "section": "6.13",
+    "instruction": "madd.ew.x",
+    "kind": "variation",
+    "path": "tests/R3/6.13_madd.ew.x/variation",
+    "purpose": "Change only scalar -7 to 3; check result and input preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.18_mcmovge.ew/base",
+    "section": "6.18",
+    "instruction": "mcmovge.ew",
+    "kind": "base",
+    "path": "tests/R3/6.18_mcmovge.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.18_mcmovge.ew/variation",
+    "section": "6.18",
+    "instruction": "mcmovge.ew",
+    "kind": "variation",
+    "path": "tests/R3/6.18_mcmovge.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.19_mcmovlt.ew/base",
+    "section": "6.19",
+    "instruction": "mcmovlt.ew",
+    "kind": "base",
+    "path": "tests/R3/6.19_mcmovlt.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.19_mcmovlt.ew/variation",
+    "section": "6.19",
+    "instruction": "mcmovlt.ew",
+    "kind": "variation",
+    "path": "tests/R3/6.19_mcmovlt.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.39_mhdiff.ew/base",
+    "section": "6.39",
+    "instruction": "mhdiff.ew",
+    "kind": "base",
+    "path": "tests/R3/6.39_mhdiff.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.39_mhdiff.ew/variation",
+    "section": "6.39",
+    "instruction": "mhdiff.ew",
+    "kind": "variation",
+    "path": "tests/R3/6.39_mhdiff.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.40_mhdiff.ew.x/base",
+    "section": "6.40",
+    "instruction": "mhdiff.ew.x",
+    "kind": "base",
+    "path": "tests/R3/6.40_mhdiff.ew.x/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.40_mhdiff.ew.x/variation",
+    "section": "6.40",
+    "instruction": "mhdiff.ew.x",
+    "kind": "variation",
+    "path": "tests/R3/6.40_mhdiff.ew.x/variation",
+    "purpose": "Change only scalar -7 to 3; check result and input preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.53_mmax.ew/base",
+    "section": "6.53",
+    "instruction": "mmax.ew",
+    "kind": "base",
+    "path": "tests/R3/6.53_mmax.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.53_mmax.ew/variation",
+    "section": "6.53",
+    "instruction": "mmax.ew",
+    "kind": "variation",
+    "path": "tests/R3/6.53_mmax.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.54_mmax.ew.x/base",
+    "section": "6.54",
+    "instruction": "mmax.ew.x",
+    "kind": "base",
+    "path": "tests/R3/6.54_mmax.ew.x/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.54_mmax.ew.x/variation",
+    "section": "6.54",
+    "instruction": "mmax.ew.x",
+    "kind": "variation",
+    "path": "tests/R3/6.54_mmax.ew.x/variation",
+    "purpose": "Change only scalar -7 to 3; check result and input preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.55_mmean.ew/base",
+    "section": "6.55",
+    "instruction": "mmean.ew",
+    "kind": "base",
+    "path": "tests/R3/6.55_mmean.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.55_mmean.ew/variation",
+    "section": "6.55",
+    "instruction": "mmean.ew",
+    "kind": "variation",
+    "path": "tests/R3/6.55_mmean.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.56_mmean.ew.x/base",
+    "section": "6.56",
+    "instruction": "mmean.ew.x",
+    "kind": "base",
+    "path": "tests/R3/6.56_mmean.ew.x/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.56_mmean.ew.x/variation",
+    "section": "6.56",
+    "instruction": "mmean.ew.x",
+    "kind": "variation",
+    "path": "tests/R3/6.56_mmean.ew.x/variation",
+    "purpose": "Change only scalar -7 to 3; check result and input preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.57_mmin.ew/base",
+    "section": "6.57",
+    "instruction": "mmin.ew",
+    "kind": "base",
+    "path": "tests/R3/6.57_mmin.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.57_mmin.ew/variation",
+    "section": "6.57",
+    "instruction": "mmin.ew",
+    "kind": "variation",
+    "path": "tests/R3/6.57_mmin.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.58_mmin.ew.x/base",
+    "section": "6.58",
+    "instruction": "mmin.ew.x",
+    "kind": "base",
+    "path": "tests/R3/6.58_mmin.ew.x/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.58_mmin.ew.x/variation",
+    "section": "6.58",
+    "instruction": "mmin.ew.x",
+    "kind": "variation",
+    "path": "tests/R3/6.58_mmin.ew.x/variation",
+    "purpose": "Change only scalar -7 to 3; check result and input preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.117_mselge.ew/base",
+    "section": "6.117",
+    "instruction": "mselge.ew",
+    "kind": "base",
+    "path": "tests/R3/6.117_mselge.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.117_mselge.ew/variation",
+    "section": "6.117",
+    "instruction": "mselge.ew",
+    "kind": "variation",
+    "path": "tests/R3/6.117_mselge.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.118_msellt.ew/base",
+    "section": "6.118",
+    "instruction": "msellt.ew",
+    "kind": "base",
+    "path": "tests/R3/6.118_msellt.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.118_msellt.ew/variation",
+    "section": "6.118",
+    "instruction": "msellt.ew",
+    "kind": "variation",
+    "path": "tests/R3/6.118_msellt.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.133_msub.ew/base",
+    "section": "6.133",
+    "instruction": "msub.ew",
+    "kind": "base",
+    "path": "tests/R3/6.133_msub.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.133_msub.ew/variation",
+    "section": "6.133",
+    "instruction": "msub.ew",
+    "kind": "variation",
+    "path": "tests/R3/6.133_msub.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.134_msub.ew.x/base",
+    "section": "6.134",
+    "instruction": "msub.ew.x",
+    "kind": "base",
+    "path": "tests/R3/6.134_msub.ew.x/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.134_msub.ew.x/variation",
+    "section": "6.134",
+    "instruction": "msub.ew.x",
+    "kind": "variation",
+    "path": "tests/R3/6.134_msub.ew.x/variation",
+    "purpose": "Change only scalar -7 to 3; check result and input preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.12_madd.ew/unsupported-zero-type",
+    "section": "6.12",
+    "instruction": "madd.ew",
+    "kind": "unsupported-zero-type",
+    "path": "tests/R3/6.12_madd.ew/unsupported-zero-type",
+    "purpose": "Required zero datatype rejection; capture UN before/after, raw matrices, descriptors and accrued flags.",
+    "ame": "review_required",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "manual",
+    "mapping_limitation": "AME.td requires runtime descriptors to agree with static matrix types. The zero descriptor is not a legal typed matrix element type in LLVM Type.cpp. Keep the architectural rejection test in Direct ISA."
+  },
+  {
+    "id": "R3/6.12_madd.ew/ownership-trap",
+    "section": "6.12",
+    "instruction": "madd.ew",
+    "kind": "ownership-trap",
+    "path": "tests/R3/6.12_madd.ew/ownership-trap",
+    "purpose": "Execute the official no-ownership trap example; observe cause and PC without claiming post-trap preservation.",
+    "ame": "review_required",
+    "controls": [],
+    "reference": "manual",
+    "mapping_limitation": "AME.td requires the caller to own AME for madd.ew; a non-owning execution violates the ordinary operation precondition. Keep the architectural trap test in Direct ISA."
+  },
+  {
+    "id": "R3/6.55_mmean.ew/rne-ties",
+    "section": "6.55",
+    "instruction": "mmean.ew",
+    "kind": "rne-ties",
+    "path": "tests/R3/6.55_mmean.ew/rne-ties",
+    "purpose": "RNE rounding: positive/negative ties and even/odd boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rne"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.55_mmean.ew/rdn-ties",
+    "section": "6.55",
+    "instruction": "mmean.ew",
+    "kind": "rdn-ties",
+    "path": "tests/R3/6.55_mmean.ew/rdn-ties",
+    "purpose": "RDN rounding: positive/negative ties and even/odd boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rdn"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.55_mmean.ew/rod-ties",
+    "section": "6.55",
+    "instruction": "mmean.ew",
+    "kind": "rod-ties",
+    "path": "tests/R3/6.55_mmean.ew/rod-ties",
+    "purpose": "ROD rounding: positive/negative ties and even/odd boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rod"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.56_mmean.ew.x/rne-ties",
+    "section": "6.56",
+    "instruction": "mmean.ew.x",
+    "kind": "rne-ties",
+    "path": "tests/R3/6.56_mmean.ew.x/rne-ties",
+    "purpose": "RNE rounding: positive/negative ties and even/odd boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rne"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.56_mmean.ew.x/rdn-ties",
+    "section": "6.56",
+    "instruction": "mmean.ew.x",
+    "kind": "rdn-ties",
+    "path": "tests/R3/6.56_mmean.ew.x/rdn-ties",
+    "purpose": "RDN rounding: positive/negative ties and even/odd boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rdn"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.56_mmean.ew.x/rod-ties",
+    "section": "6.56",
+    "instruction": "mmean.ew.x",
+    "kind": "rod-ties",
+    "path": "tests/R3/6.56_mmean.ew.x/rod-ties",
+    "purpose": "ROD rounding: positive/negative ties and even/odd boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rod"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.39_mhdiff.ew/rne-ties",
+    "section": "6.39",
+    "instruction": "mhdiff.ew",
+    "kind": "rne-ties",
+    "path": "tests/R3/6.39_mhdiff.ew/rne-ties",
+    "purpose": "RNE rounding: positive/negative ties and even/odd boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rne"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.39_mhdiff.ew/rdn-ties",
+    "section": "6.39",
+    "instruction": "mhdiff.ew",
+    "kind": "rdn-ties",
+    "path": "tests/R3/6.39_mhdiff.ew/rdn-ties",
+    "purpose": "RDN rounding: positive/negative ties and even/odd boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rdn"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.39_mhdiff.ew/rod-ties",
+    "section": "6.39",
+    "instruction": "mhdiff.ew",
+    "kind": "rod-ties",
+    "path": "tests/R3/6.39_mhdiff.ew/rod-ties",
+    "purpose": "ROD rounding: positive/negative ties and even/odd boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rod"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.40_mhdiff.ew.x/rne-ties",
+    "section": "6.40",
+    "instruction": "mhdiff.ew.x",
+    "kind": "rne-ties",
+    "path": "tests/R3/6.40_mhdiff.ew.x/rne-ties",
+    "purpose": "RNE rounding: positive/negative ties and even/odd boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rne"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.40_mhdiff.ew.x/rdn-ties",
+    "section": "6.40",
+    "instruction": "mhdiff.ew.x",
+    "kind": "rdn-ties",
+    "path": "tests/R3/6.40_mhdiff.ew.x/rdn-ties",
+    "purpose": "RDN rounding: positive/negative ties and even/odd boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rdn"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.40_mhdiff.ew.x/rod-ties",
+    "section": "6.40",
+    "instruction": "mhdiff.ew.x",
+    "kind": "rod-ties",
+    "path": "tests/R3/6.40_mhdiff.ew.x/rod-ties",
+    "purpose": "ROD rounding: positive/negative ties and even/odd boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rod"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.9_mabs.ew/saturation-boundary",
+    "section": "6.9",
+    "instruction": "mabs.ew",
+    "kind": "saturation-boundary",
+    "path": "tests/R3/6.9_mabs.ew/saturation-boundary",
+    "purpose": "Saturating integer descriptor, existing extreme inputs and SAT.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.12_madd.ew/saturation-boundary",
+    "section": "6.12",
+    "instruction": "madd.ew",
+    "kind": "saturation-boundary",
+    "path": "tests/R3/6.12_madd.ew/saturation-boundary",
+    "purpose": "Saturating integer descriptor, existing extreme inputs and SAT.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.133_msub.ew/saturation-boundary",
+    "section": "6.133",
+    "instruction": "msub.ew",
+    "kind": "saturation-boundary",
+    "path": "tests/R3/6.133_msub.ew/saturation-boundary",
+    "purpose": "Saturating integer descriptor, existing extreme inputs and SAT.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.10_mabsdiff.ew/saturation-boundary",
+    "section": "6.10",
+    "instruction": "mabsdiff.ew",
+    "kind": "saturation-boundary",
+    "path": "tests/R3/6.10_mabsdiff.ew/saturation-boundary",
+    "purpose": "Saturating integer descriptor, existing extreme inputs and SAT.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.13_madd.ew.x/saturation-boundary",
+    "section": "6.13",
+    "instruction": "madd.ew.x",
+    "kind": "saturation-boundary",
+    "path": "tests/R3/6.13_madd.ew.x/saturation-boundary",
+    "purpose": "Saturating integer descriptor, existing extreme inputs and SAT.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.134_msub.ew.x/saturation-boundary",
+    "section": "6.134",
+    "instruction": "msub.ew.x",
+    "kind": "saturation-boundary",
+    "path": "tests/R3/6.134_msub.ew.x/saturation-boundary",
+    "purpose": "Saturating integer descriptor, existing extreme inputs and SAT.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.53_mmax.ew/unsigned-compare",
+    "section": "6.53",
+    "instruction": "mmax.ew",
+    "kind": "unsigned-compare",
+    "path": "tests/R3/6.53_mmax.ew/unsigned-compare",
+    "purpose": "Unsigned magnitude ordering of identical bit patterns.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-u32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.57_mmin.ew/unsigned-compare",
+    "section": "6.57",
+    "instruction": "mmin.ew",
+    "kind": "unsigned-compare",
+    "path": "tests/R3/6.57_mmin.ew/unsigned-compare",
+    "purpose": "Unsigned magnitude ordering of identical bit patterns.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-u32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.54_mmax.ew.x/unsigned-compare",
+    "section": "6.54",
+    "instruction": "mmax.ew.x",
+    "kind": "unsigned-compare",
+    "path": "tests/R3/6.54_mmax.ew.x/unsigned-compare",
+    "purpose": "Unsigned magnitude ordering of identical bit patterns.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-u32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.58_mmin.ew.x/unsigned-compare",
+    "section": "6.58",
+    "instruction": "mmin.ew.x",
+    "kind": "unsigned-compare",
+    "path": "tests/R3/6.58_mmin.ew.x/unsigned-compare",
+    "purpose": "Unsigned magnitude ordering of identical bit patterns.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-u32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.18_mcmovge.ew/mixed-predicate",
+    "section": "6.18",
+    "instruction": "mcmovge.ew",
+    "kind": "mixed-predicate",
+    "path": "tests/R3/6.18_mcmovge.ew/mixed-predicate",
+    "purpose": "FP32 numeric predicate, i32 source and destination; distinguish signed zero, signed subnormals, infinity, qNaN and old-destination preservation/zero fill.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R3/6.19_mcmovlt.ew/mixed-predicate",
+    "section": "6.19",
+    "instruction": "mcmovlt.ew",
+    "kind": "mixed-predicate",
+    "path": "tests/R3/6.19_mcmovlt.ew/mixed-predicate",
+    "purpose": "FP32 numeric predicate, i32 source and destination; distinguish signed zero, signed subnormals, infinity, qNaN and old-destination preservation/zero fill.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R3/6.117_mselge.ew/mixed-predicate",
+    "section": "6.117",
+    "instruction": "mselge.ew",
+    "kind": "mixed-predicate",
+    "path": "tests/R3/6.117_mselge.ew/mixed-predicate",
+    "purpose": "FP32 numeric predicate, i32 source and destination; distinguish signed zero, signed subnormals, infinity, qNaN and old-destination preservation/zero fill.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R3/6.118_msellt.ew/mixed-predicate",
+    "section": "6.118",
+    "instruction": "msellt.ew",
+    "kind": "mixed-predicate",
+    "path": "tests/R3/6.118_msellt.ew/mixed-predicate",
+    "purpose": "FP32 numeric predicate, i32 source and destination; distinguish signed zero, signed subnormals, infinity, qNaN and old-destination preservation/zero fill.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/f32-raw-memory",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "manual"
+  },
+  {
+    "id": "R3/6.55_mmean.ew/rne-ties-nonsymmetric-source",
+    "section": "6.55",
+    "instruction": "mmean.ew",
+    "kind": "rne-ties-nonsymmetric-source",
+    "path": "tests/R3/6.55_mmean.ew/rne-ties-nonsymmetric-source",
+    "purpose": "Asymmetric A distinguishes source-transpose fault at the registered rounding mode.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rne"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.55_mmean.ew/rdn-ties-nonsymmetric-source",
+    "section": "6.55",
+    "instruction": "mmean.ew",
+    "kind": "rdn-ties-nonsymmetric-source",
+    "path": "tests/R3/6.55_mmean.ew/rdn-ties-nonsymmetric-source",
+    "purpose": "Asymmetric A distinguishes source-transpose fault at the registered rounding mode.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rdn"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.55_mmean.ew/rod-ties-nonsymmetric-source",
+    "section": "6.55",
+    "instruction": "mmean.ew",
+    "kind": "rod-ties-nonsymmetric-source",
+    "path": "tests/R3/6.55_mmean.ew/rod-ties-nonsymmetric-source",
+    "purpose": "Asymmetric A distinguishes source-transpose fault at the registered rounding mode.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rod"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.56_mmean.ew.x/rne-ties-nonzero-scalar",
+    "section": "6.56",
+    "instruction": "mmean.ew.x",
+    "kind": "rne-ties-nonzero-scalar",
+    "path": "tests/R3/6.56_mmean.ew.x/rne-ties-nonzero-scalar",
+    "purpose": "Nonzero scalar distinguishes scalar-zero fault at the registered rounding mode.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rne"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.56_mmean.ew.x/rdn-ties-nonzero-scalar",
+    "section": "6.56",
+    "instruction": "mmean.ew.x",
+    "kind": "rdn-ties-nonzero-scalar",
+    "path": "tests/R3/6.56_mmean.ew.x/rdn-ties-nonzero-scalar",
+    "purpose": "Nonzero scalar distinguishes scalar-zero fault at the registered rounding mode.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rdn"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.56_mmean.ew.x/rod-ties-nonzero-scalar",
+    "section": "6.56",
+    "instruction": "mmean.ew.x",
+    "kind": "rod-ties-nonzero-scalar",
+    "path": "tests/R3/6.56_mmean.ew.x/rod-ties-nonzero-scalar",
+    "purpose": "Nonzero scalar distinguishes scalar-zero fault at the registered rounding mode.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rod"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.39_mhdiff.ew/rne-ties-nonsymmetric-source",
+    "section": "6.39",
+    "instruction": "mhdiff.ew",
+    "kind": "rne-ties-nonsymmetric-source",
+    "path": "tests/R3/6.39_mhdiff.ew/rne-ties-nonsymmetric-source",
+    "purpose": "Asymmetric A distinguishes source-transpose fault at the registered rounding mode.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rne"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.39_mhdiff.ew/rdn-ties-nonsymmetric-source",
+    "section": "6.39",
+    "instruction": "mhdiff.ew",
+    "kind": "rdn-ties-nonsymmetric-source",
+    "path": "tests/R3/6.39_mhdiff.ew/rdn-ties-nonsymmetric-source",
+    "purpose": "Asymmetric A distinguishes source-transpose fault at the registered rounding mode.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rdn"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.39_mhdiff.ew/rod-ties-nonsymmetric-source",
+    "section": "6.39",
+    "instruction": "mhdiff.ew",
+    "kind": "rod-ties-nonsymmetric-source",
+    "path": "tests/R3/6.39_mhdiff.ew/rod-ties-nonsymmetric-source",
+    "purpose": "Asymmetric A distinguishes source-transpose fault at the registered rounding mode.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rod"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.40_mhdiff.ew.x/rne-ties-nonzero-scalar",
+    "section": "6.40",
+    "instruction": "mhdiff.ew.x",
+    "kind": "rne-ties-nonzero-scalar",
+    "path": "tests/R3/6.40_mhdiff.ew.x/rne-ties-nonzero-scalar",
+    "purpose": "Nonzero scalar distinguishes scalar-zero fault at the registered rounding mode.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rne"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.40_mhdiff.ew.x/rdn-ties-nonzero-scalar",
+    "section": "6.40",
+    "instruction": "mhdiff.ew.x",
+    "kind": "rdn-ties-nonzero-scalar",
+    "path": "tests/R3/6.40_mhdiff.ew.x/rdn-ties-nonzero-scalar",
+    "purpose": "Nonzero scalar distinguishes scalar-zero fault at the registered rounding mode.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rdn"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R3/6.40_mhdiff.ew.x/rod-ties-nonzero-scalar",
+    "section": "6.40",
+    "instruction": "mhdiff.ew.x",
+    "kind": "rod-ties-nonzero-scalar",
+    "path": "tests/R3/6.40_mhdiff.ew.x/rod-ties-nonzero-scalar",
+    "purpose": "Nonzero scalar distinguishes scalar-zero fault at the registered rounding mode.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-i32-rod"
+    ],
+    "reference": "integer_elementwise"
+  }
+]

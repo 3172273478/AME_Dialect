@@ -1,0 +1,5 @@
+{
+  "instruction": "agettyp",
+  "purpose": "Read the u32 ACC descriptor and check nonzero data through verified transfer routes.",
+  "reference_note": "Ztt §6.7, §6.59–6.60: zero-extended descriptor 0x20 and exact data transfer."
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "mconv.ew",
+  "section": "6.30",
+  "kind": "f32-to-i32-rod",
+  "profile": "gem5-default",
+  "purpose": "FP32 to i32 ROD: positive/negative ties, non-ties and exactly representable signed boundaries; check NX and sticky flags.",
+  "reference_note": "Ztt v0.6 §6.30, §6.1.4, §6.2.3: test only accepted finite tuples with representable results; do not assume numeric results for invalid conversion."
+}

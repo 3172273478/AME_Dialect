@@ -1,0 +1,8 @@
+{
+  "instruction": "madd.ew",
+  "section": "6.12",
+  "profile": "gem5-default",
+  "purpose": "Execute the official no-ownership trap example; observe cause and PC without claiming post-trap preservation.",
+  "reference_note": "Ztt §5.2, §6.1.1–6.1.2: no ownership raises Illegal Instruction; official trap exits, so cause/PC alone remains TRAP_OBSERVED.",
+  "kind": "ownership-trap"
+}

@@ -1,0 +1,82 @@
+{
+  "instruction": "mrdexp.ew",
+  "section": "6.97",
+  "kind": "variation",
+  "profile": "gem5-default",
+  "purpose": "Change only first exponent from 0 to 2.",
+  "reference_note": "Ztt v0.6 §6.97: exact x times 2^k or x times 2^(-k) under the specification, adding old D for accumulation variants; choose divisible nonoverflowing i32 inputs.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "tiles"
+  ],
+  "changed_input_paths": [
+    "tiles.m1[0]"
+  ],
+  "changed_output_indices": {
+    "m0": [],
+    "m2": [
+      0
+    ],
+    "m1": [
+      0
+    ]
+  },
+  "unchanged_output_indices": {
+    "m0": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "m2": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "m1": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "changed_states": [],
+  "unchanged_states": [
+    "amestatus"
+  ]
+}

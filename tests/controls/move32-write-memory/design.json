@@ -1,0 +1,6 @@
+{
+  "instruction": "mmove32.m.x",
+  "purpose": "§6.64 independent memory-loaded initial state and store readback; check non-target elements and sentinels.",
+  "scope": "Shared control",
+  "reference_note": "Start by loading src via memory; replace zero-based slot 5 with 12345; store all 16 words, preserving the 4-word guards and source array."
+}

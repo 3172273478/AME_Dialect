@@ -1,0 +1,85 @@
+{
+  "instruction": "msqrt.ew",
+  "section": "6.123",
+  "kind": "variation",
+  "dtype": "f32",
+  "profile": "gem5-default",
+  "layout": "row-major",
+  "initial_status": 0,
+  "operands": {
+    "A": [
+      3229614080,
+      1073741824,
+      0,
+      2147483648,
+      2139095040,
+      2143294004,
+      1065353216,
+      1091567616,
+      1098907648,
+      1056964608,
+      1,
+      8388608,
+      2139095039,
+      1115684864,
+      1048576000,
+      1084227584
+    ],
+    "D": [
+      1120403456,
+      1120403457,
+      1120403458,
+      1120403459,
+      1120403460,
+      1120403461,
+      1120403462,
+      1120403463,
+      1120403464,
+      1120403465,
+      1120403466,
+      1120403467,
+      1120403468,
+      1120403469,
+      1120403470,
+      1120403471
+    ]
+  },
+  "purpose": "Change only first +4 to -4; check canonical NaN and NV, preserve other results.",
+  "reference_note": "Ztt v0.6 §6.123 and applicable common semantics.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "A"
+  ],
+  "changed_output_indices": [
+    0
+  ],
+  "unchanged_output_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "changed_states": [
+    "amefflags"
+  ],
+  "unchanged_states": [
+    "amefflags_before",
+    "amestatus",
+    "fflags_after",
+    "fflags_before"
+  ],
+  "state_probe": {
+    "fflags": 8
+  }
+}

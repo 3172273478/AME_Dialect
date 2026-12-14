@@ -1,0 +1,80 @@
+{
+  "instruction": "mcolshift.ew.x",
+  "section": "6.27",
+  "kind": "variation",
+  "dtype": "i32",
+  "profile": "gem5-default",
+  "layout": "row-major",
+  "initial_status": 0,
+  "operands": {
+    "B": [
+      20,
+      -7,
+      2,
+      3,
+      -4,
+      8,
+      -2,
+      0,
+      11,
+      1,
+      -5,
+      9,
+      -6,
+      4,
+      7,
+      -3
+    ],
+    "D": [
+      -10,
+      -9,
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "scalar": -1
+  },
+  "purpose": "Change only signed low-32-bit offset from +1 to -1; check direction and zero fill at boundaries.",
+  "reference_note": "Ztt v0.6 §6.27 and applicable common semantics.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "scalar"
+  ],
+  "changed_output_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "unchanged_output_indices": [],
+  "changed_states": [
+    "a0"
+  ],
+  "unchanged_states": [
+    "amestatus",
+    "amexsat"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "mmov.a.m",
+  "section": "6.60",
+  "kind": "base",
+  "profile": "gem5-default",
+  "purpose": "Base: copy selected M to ACC then read through the inverse path; preserve source M. The inverse path requires independent control evidence.",
+  "reference_note": "Ztt v0.6 §6.60: copy selected M to ACC then read through the inverse path; preserve source M. The inverse path requires independent control evidence."
+}

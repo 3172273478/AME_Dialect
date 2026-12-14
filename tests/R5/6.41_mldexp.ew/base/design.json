@@ -1,0 +1,8 @@
+{
+  "instruction": "mldexp.ew",
+  "section": "6.41",
+  "kind": "base",
+  "profile": "gem5-default",
+  "purpose": "Base: exact x times 2^k or x times 2^(-k) under the specification, adding old D for accumulation variants; choose divisible nonoverflowing i32 inputs.",
+  "reference_note": "Ztt v0.6 §6.41: exact x times 2^k or x times 2^(-k) under the specification, adding old D for accumulation variants; choose divisible nonoverflowing i32 inputs."
+}

@@ -1,0 +1,6 @@
+{
+  "instruction": "mgettyp",
+  "purpose": "u32 descriptor, independent raw memory readback and sticky state preservation",
+  "scope": "Shared control",
+  "reference_note": "Ztt 2.4.2, 2.6, 6.38: exact descriptor, unchanged 32-bit words and accrued flags."
+}

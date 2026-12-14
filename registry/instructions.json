@@ -1,0 +1,2247 @@
+[
+  {
+    "instruction": "ame.acquire",
+    "section": "6.5",
+    "group": "R1",
+    "semantic_family": "state",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Unowned-to-acquire transition, legal modes/reacquisition and reserved encodings; return value, MS/owner and non-target preservation.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "ame.release",
+    "section": "6.6",
+    "group": "R1",
+    "semantic_family": "state",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Owned/unowned states, repeated release and reacquisition; observe MS, owner and subsequent legal computation under the contract.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "agettyp",
+    "section": "6.7",
+    "group": "R1",
+    "semantic_family": "state",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "First and last legal ACC, high descriptor bits and different types; XLEN readback and non-target state.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "asettyp",
+    "section": "6.8",
+    "group": "R1",
+    "semantic_family": "state",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "same-descriptor-clear"
+    ],
+    "research": {
+      "boundary_obligations": "Reset the same descriptor, switch types, illegal descriptors and immediate operation; clearing and preservation of other ACCs.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mabs.ew",
+    "section": "6.9",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "saturation-boundary"
+    ],
+    "research": {
+      "boundary_obligations": "Minimum signed integer, saturation/final conversion, negative zero and legal floating-point special cases.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mabsdiff.ew",
+    "section": "6.10",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "saturation-boundary"
+    ],
+    "research": {
+      "boundary_obligations": "Out-of-range extreme difference, swapping, equality/adjacency; independent absolute difference and SAT.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mabsdiff.ew.x",
+    "section": "6.11",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Negative scalars, high bits, extreme differences and broadcast; legal equivalent matrix variants.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "madd.ew",
+    "section": "6.12",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "unsupported-zero-type",
+      "ownership-trap",
+      "saturation-boundary"
+    ],
+    "research": {
+      "boundary_obligations": "Positive/negative overflow, cancellation, sticky SAT, zero-type rejection and ownership trap; independent cases.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "madd.ew.x",
+    "section": "6.13",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "saturation-boundary"
+    ],
+    "research": {
+      "boundary_obligations": "High scalar bits/sign, extrema, saturation, broadcast and matrix forms.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mand.ew",
+    "section": "6.14",
+    "group": "R6",
+    "semantic_family": "bitwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "All-zero/all-one, alternating patterns, walking-one/zero and idempotence.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mand.ew.x",
+    "section": "6.15",
+    "group": "R6",
+    "semantic_family": "bitwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Scalar mask, high-bit variation, legal widths and broadcast.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mandnot.ew",
+    "section": "6.16",
+    "group": "R6",
+    "semantic_family": "bitwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Asymmetric operands, complemented operand and all-zero/all-one patterns.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mandnot.ew.x",
+    "section": "6.17",
+    "group": "R6",
+    "semantic_family": "bitwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Scalar complement, width truncation, high bits and direction.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mcmovge.ew",
+    "section": "6.18",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "mixed-predicate"
+    ],
+    "research": {
+      "boundary_obligations": "Negative/zero/positive predicates, legal floating predicates including signed zero/NaN; old D preservation and NV review.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mcmovlt.ew",
+    "section": "6.19",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "mixed-predicate"
+    ],
+    "research": {
+      "boundary_obligations": "Negative/zero thresholds, mixed predicates and unmodified lanes; qNaN contract.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mcmpge.ew",
+    "section": "6.20",
+    "group": "R6",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "unsigned-mask"
+    ],
+    "research": {
+      "boundary_obligations": "Greater/equal/less, signed/unsigned and full-bit mask contract.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mcmpge.ew.x",
+    "section": "6.21",
+    "group": "R6",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "unsigned-mask"
+    ],
+    "research": {
+      "boundary_obligations": "Adjacent/equal scalar thresholds, high bits and full mask.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mcmplt.ew",
+    "section": "6.22",
+    "group": "R6",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "unsigned-mask"
+    ],
+    "research": {
+      "boundary_obligations": "Exact integer complementary relation, sign extrema and legal predicates.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mcmplt.ew.x",
+    "section": "6.23",
+    "group": "R6",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "unsigned-mask"
+    ],
+    "research": {
+      "boundary_obligations": "Adjacent scalar values, sign/width and output mask.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mcolbcast.ew.x",
+    "section": "6.24",
+    "group": "R2",
+    "semantic_family": "movement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "First/last column, identical low bits with different high bits, repeated values; full-column broadcast mapping.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mcolgather.ew",
+    "section": "6.25",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "First/last column, repeated indices, effective low bits and independent lanes.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mcolid.ew",
+    "section": "6.26",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Arbitrary old D, column index direction and legal destination types.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mcolshift.ew.x",
+    "section": "6.27",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Candidate offsets 0/±1/±3/±4 and extremes; fill values and source snapshot.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mcolunzip.ew",
+    "section": "6.28",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Inverse column interleave, independent observation of both results and legal alignment/overlap.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mcolzip.ew",
+    "section": "6.29",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Two independent inputs, column interleave, consumption of both results and group constraints.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mconv.ew",
+    "section": "6.30",
+    "group": "R2",
+    "semantic_family": "movement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "rounding-boundary",
+      "f32-to-i32-rnu",
+      "f32-to-i32-rne",
+      "f32-to-i32-rdn",
+      "f32-to-i32-rod",
+      "f32-tiny-to-i32-rdn",
+      "f32-tiny-to-i32-rod",
+      "f32-to-i32-exact"
+    ],
+    "research": {
+      "boundary_obligations": "Legal source/destination pairs, subnormals, NaN/Inf, out-of-range fractions, ties and sticky flags; cover seven existing cases before narrower FP.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mbcast.m.x",
+    "section": "6.31",
+    "group": "R1",
+    "semantic_family": "movement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Zero/negative/high-bit scalar, legal types and narrow IR; broadcast every element, truncation/extension and state.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mcos.ew",
+    "section": "6.32",
+    "group": "R5",
+    "semantic_family": "floating",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "finite-measurement"
+    ],
+    "research": {
+      "boundary_obligations": "Near zero, period/large arguments and even symmetry of cosine; measure only without a precision contract.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mexp2.ew",
+    "section": "6.33",
+    "group": "R5",
+    "semantic_family": "floating",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "finite-measurement"
+    ],
+    "research": {
+      "boundary_obligations": "Integer exponents, normal/subnormal values, overflow/underflow, signed infinities and NaN.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mfrintm.ew",
+    "section": "6.34",
+    "group": "R2",
+    "semantic_family": "floating",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "finite-fraction",
+      "integral",
+      "signaling-nan",
+      "sticky-flags"
+    ],
+    "research": {
+      "boundary_obligations": "Negative/positive fractions, negative zero, subnormals, rounding toward negative infinity and historical NX regression.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mfrintn.ew",
+    "section": "6.35",
+    "group": "R2",
+    "semantic_family": "floating",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "finite-fraction",
+      "integral",
+      "signaling-nan",
+      "sticky-flags"
+    ],
+    "research": {
+      "boundary_obligations": "±0.5/1.5/2.5 and even/odd ties; rounded value and NX without duplicating a known root cause.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mfrintp.ew",
+    "section": "6.36",
+    "group": "R2",
+    "semantic_family": "floating",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "finite-fraction",
+      "integral",
+      "signaling-nan",
+      "sticky-flags"
+    ],
+    "research": {
+      "boundary_obligations": "Tiny positive/negative nonintegers, rounding toward positive infinity, signed zero, NaN and flags.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mfrintz.ew",
+    "section": "6.37",
+    "group": "R2",
+    "semantic_family": "floating",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "finite-fraction",
+      "integral",
+      "signaling-nan",
+      "sticky-flags"
+    ],
+    "research": {
+      "boundary_obligations": "Negative fractional truncation, signed zero, noninteger/integer and sticky flags.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mgettyp",
+    "section": "6.38",
+    "group": "R1",
+    "semantic_family": "state",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "highest-m"
+    ],
+    "research": {
+      "boundary_obligations": "First/last M, physical M31 constraints and high effective bits; full descriptor and preservation of other M registers.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mhdiff.ew",
+    "section": "6.39",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "rne-ties",
+      "rdn-ties",
+      "rod-ties",
+      "rne-ties-nonsymmetric-source",
+      "rdn-ties-nonsymmetric-source",
+      "rod-ties-nonsymmetric-source"
+    ],
+    "research": {
+      "boundary_obligations": "Negative odd differences, direction, legal integer rounding modes and intermediate width.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mhdiff.ew.x",
+    "section": "6.40",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "rne-ties",
+      "rdn-ties",
+      "rod-ties",
+      "rne-ties-nonzero-scalar",
+      "rdn-ties-nonzero-scalar",
+      "rod-ties-nonzero-scalar"
+    ],
+    "research": {
+      "boundary_obligations": "Scalar extrema, negative odd/even differences, high bits and different rounding modes.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mldexp.ew",
+    "section": "6.41",
+    "group": "R5",
+    "semantic_family": "special_math",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Per-element exponents, scaling extremes and special values; deduplicate Issue #17-like paths by root cause.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mldexp.ew.x",
+    "section": "6.42",
+    "group": "R5",
+    "semantic_family": "special_math",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Legal XLEN exponents, high bits/negative exponents/special values and scalar interpretation.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mldexpacc.ew",
+    "section": "6.43",
+    "group": "R4",
+    "semantic_family": "special_math",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "scale-boundary",
+      "scale-single-conversion"
+    ],
+    "research": {
+      "boundary_obligations": "Per-element exponents, legal negative exponents, scaling bounds, old D and final conversion.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mldexpacc.ew.x",
+    "section": "6.44",
+    "group": "R4",
+    "semantic_family": "special_math",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "scale-boundary",
+      "extreme-exponent-qnan",
+      "scale-intmax-qnan",
+      "scale-intmax-plus-one-snan",
+      "scale-infinite-addend",
+      "scale-finite-cancellation",
+      "scale-ties-sticky"
+    ],
+    "research": {
+      "boundary_obligations": "XLEN exponents/negative values/legal high bits; retain both Issue #17 cases, add distinct root causes and scalar interpretation.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mlog2.ew",
+    "section": "6.45",
+    "group": "R5",
+    "semantic_family": "floating",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "finite-measurement"
+    ],
+    "research": {
+      "boundary_obligations": "Zero, powers of two including one, negatives, subnormals and flags; separate precision domain.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mlog2sub.ew",
+    "section": "6.46",
+    "group": "R5",
+    "semantic_family": "floating",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "finite-measurement"
+    ],
+    "research": {
+      "boundary_obligations": "Zero/adjacent differences, difference sign and special values according to the specific formula.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mlog2sub.ew.x",
+    "section": "6.47",
+    "group": "R5",
+    "semantic_family": "floating",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "finite-measurement"
+    ],
+    "research": {
+      "boundary_obligations": "Scalar conversion, adjacent floating differences, cancellation and logarithm input.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mls.1r",
+    "section": "6.48",
+    "group": "R1",
+    "semantic_family": "memory",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "First/last reachable elements, legal addresses/group span and nonrepeating bytes; independent memory-to-register mapping.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mls.cm",
+    "section": "6.49",
+    "group": "R1",
+    "semantic_family": "memory",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Asymmetric matrix, column-major order, legal types/spans; byte mapping and non-target state.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mls.rm",
+    "section": "6.50",
+    "group": "R1",
+    "semantic_family": "memory",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Row-major order, corners and legal narrow/wide layouts; independent byte mapping.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mls.st",
+    "section": "6.51",
+    "group": "R1",
+    "semantic_family": "memory",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "byte-gap-stride",
+      "byte-overlap-stride",
+      "ascending-stride-control",
+      "descending-stride"
+    ],
+    "research": {
+      "boundary_obligations": "Zero/positive/negative strides and legal non-element-aligned strides; first audit existing cases, repeated loads and address units.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mls.tst",
+    "section": "6.52",
+    "group": "R1",
+    "semantic_family": "memory",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "byte-gap-stride",
+      "byte-overlap-stride",
+      "ascending-stride-control",
+      "descending-stride"
+    ],
+    "research": {
+      "boundary_obligations": "Transpose with descending/overlapping/byte strides; actual row/column mapping and addresses.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmax.ew",
+    "section": "6.53",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "unsigned-compare"
+    ],
+    "research": {
+      "boundary_obligations": "Signed/unsigned ordering of identical raw bits, equality and legal NaN/zero cases.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmax.ew.x",
+    "section": "6.54",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "unsigned-compare"
+    ],
+    "research": {
+      "boundary_obligations": "Thresholds, adjacent thresholds and high scalar bits; comparison semantics and raw output.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmean.ew",
+    "section": "6.55",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "rne-ties",
+      "rdn-ties",
+      "rod-ties",
+      "rne-ties-nonsymmetric-source",
+      "rdn-ties-nonsymmetric-source",
+      "rod-ties-nonsymmetric-source"
+    ],
+    "research": {
+      "boundary_obligations": "Mean and intermediate overflow, ±1.5, ±2.5 and legal RNU/RNE/RDN/ROD.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmean.ew.x",
+    "section": "6.56",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "rne-ties",
+      "rdn-ties",
+      "rod-ties",
+      "rne-ties-nonzero-scalar",
+      "rdn-ties-nonzero-scalar",
+      "rod-ties-nonzero-scalar"
+    ],
+    "research": {
+      "boundary_obligations": "Scalar extrema, even/odd ties and sign extension; representable/unrepresentable intermediate sum.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmin.ew",
+    "section": "6.57",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "unsigned-compare"
+    ],
+    "research": {
+      "boundary_obligations": "Signed ordering, equality, legal floating specials and relation to max on the exact domain.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmin.ew.x",
+    "section": "6.58",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "unsigned-compare"
+    ],
+    "research": {
+      "boundary_obligations": "Adjacent thresholds, high scalar bits and negatives, extreme outputs.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmov.m.a",
+    "section": "6.59",
+    "group": "R2",
+    "semantic_family": "movement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Different ACC-to-M transfers, raw bits, legal spans, old M and neighboring groups.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmov.a.m",
+    "section": "6.60",
+    "group": "R2",
+    "semantic_family": "movement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Different M-to-ACC transfers, nonzero old ACC and independent store observation.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmov.m.m",
+    "section": "6.61",
+    "group": "R2",
+    "semantic_family": "movement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Same/different legal registers, legal overlap and source snapshot; raw bits and non-target state.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmove8.m.x",
+    "section": "6.62",
+    "group": "R2",
+    "semantic_family": "movement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "last-subword"
+    ],
+    "research": {
+      "boundary_obligations": "First/last byte slot, 0xff, high XLEN bits and legal index truncation; preserve other bytes.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmove16.m.x",
+    "section": "6.63",
+    "group": "R2",
+    "semantic_family": "movement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "last-subword"
+    ],
+    "research": {
+      "boundary_obligations": "First/last halfword slot, 0x8000/ffff and natural-boundary crossing; high-bit truncation.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmove32.m.x",
+    "section": "6.64",
+    "group": "R2",
+    "semantic_family": "movement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Top bit of a 32-bit word, high XLEN-bit mutation, first/last element and independent store.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmove64.m.x",
+    "section": "6.65",
+    "group": "R2",
+    "semantic_family": "movement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "last-subword"
+    ],
+    "research": {
+      "boundary_obligations": "Different high/low 32-bit halves, legal cross-word positions; byte order and neighboring slots.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmove8.x.m",
+    "section": "6.66",
+    "group": "R2",
+    "semantic_family": "movement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "0x80/ff, last slot and XLEN extension contract; preserve the entire source M.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmove16.x.m",
+    "section": "6.67",
+    "group": "R2",
+    "semantic_family": "movement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "0x8000/ffff, first/last slots; sign/zero extension and source preservation.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmove32.x.m",
+    "section": "6.68",
+    "group": "R2",
+    "semantic_family": "movement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "0x80000000/ffffffff, first/last slots and XLEN readback; independently store entire source.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmove64.x.m",
+    "section": "6.69",
+    "group": "R2",
+    "semantic_family": "movement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Distinct halfwords/high-low 32-bit patterns; 64-bit concatenation and source preservation.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmul.ew",
+    "section": "6.70",
+    "group": "R4",
+    "semantic_family": "elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "wrap-boundary",
+      "saturation-boundary",
+      "negative-wrap",
+      "negative-wrap-nonzero",
+      "negative-saturation",
+      "sticky-sat"
+    ],
+    "research": {
+      "boundary_obligations": "Sign, legal unsigned/narrow products, zero times infinity, overflow/underflow and final conversion.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmul.ew.x",
+    "section": "6.71",
+    "group": "R4",
+    "semantic_family": "elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "wrap-boundary"
+    ],
+    "research": {
+      "boundary_obligations": "Scalar broadcast, narrow IR, raw bits and product rounding.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmulacc.2d",
+    "section": "6.72",
+    "group": "R4",
+    "semantic_family": "matmul",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "swap",
+      "exact-cancellation",
+      "f32-exact-2d"
+    ],
+    "research": {
+      "boundary_obligations": "Retain official example and exact FP32 cases; one-hot, nonzero ACC, legal wide/mixed accumulation and partial sums.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmulacc.ew",
+    "section": "6.73",
+    "group": "R4",
+    "semantic_family": "elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "wrap-boundary",
+      "saturation-boundary",
+      "single-conversion",
+      "sticky-sat",
+      "unsigned-boundary",
+      "fused-rounding",
+      "fused-inexact",
+      "qnan-alone",
+      "qnan-invalid-product",
+      "subnormal-exact",
+      "subnormal-tie"
+    ],
+    "research": {
+      "boundary_obligations": "Existing fused/single-conversion/NaN/subnormal cases; add legal multiple types, old D and state interaction.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmulacc.ew.x",
+    "section": "6.74",
+    "group": "R4",
+    "semantic_family": "elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "wrap-boundary",
+      "saturation-boundary"
+    ],
+    "research": {
+      "boundary_obligations": "Scalar fusion, conversion, tied old-D operand and legal narrow scalar.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmulaccneg.2d",
+    "section": "6.75",
+    "group": "R4",
+    "semantic_family": "matmul",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "exact-cancellation",
+      "f32-exact-2d"
+    ],
+    "research": {
+      "boundary_obligations": "D minus AB, negative results/cancellation, asymmetric matrices and wide/mixed ACC candidates.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmulaccneg.ew",
+    "section": "6.76",
+    "group": "R4",
+    "semantic_family": "elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "wrap-boundary",
+      "saturation-boundary",
+      "fused-rounding"
+    ],
+    "research": {
+      "boundary_obligations": "Timing of product negation, minimum negative value, fusion and negative zero.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmulaccneg.ew.x",
+    "section": "6.77",
+    "group": "R4",
+    "semantic_family": "elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "wrap-boundary"
+    ],
+    "research": {
+      "boundary_obligations": "Minimum negative scalar, sign extension and subtract-product conversion.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmuladd.ew",
+    "section": "6.78",
+    "group": "R4",
+    "semantic_family": "elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "wrap-boundary",
+      "saturation-boundary",
+      "fused-rounding"
+    ],
+    "research": {
+      "boundary_obligations": "Old D as multiplicand, asymmetric A/B, final conversion and tied operand.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmuladd.ew.x",
+    "section": "6.79",
+    "group": "R4",
+    "semantic_family": "elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "wrap-boundary"
+    ],
+    "research": {
+      "boundary_obligations": "Role of scalar addend, old D as multiplicand, actual extension and dependencies.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmulatacc.2d",
+    "section": "6.80",
+    "group": "R4",
+    "semantic_family": "matmul",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "exact-cancellation",
+      "f32-exact-2d"
+    ],
+    "research": {
+      "boundary_obligations": "Transpose A, asymmetric/one-hot input, affected output rows and old ACC.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmulataccneg.2d",
+    "section": "6.81",
+    "group": "R4",
+    "semantic_family": "matmul",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "exact-cancellation",
+      "f32-exact-2d"
+    ],
+    "research": {
+      "boundary_obligations": "Transpose A with negative product, exact cancellation, negative boundaries and legal wide accumulation.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmulbtacc.2d",
+    "section": "6.82",
+    "group": "R4",
+    "semantic_family": "matmul",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "exact-cancellation",
+      "f32-exact-2d"
+    ],
+    "research": {
+      "boundary_obligations": "Transpose B, noncommuting matrices, correct column dependencies and group boundaries.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmulbtaccneg.2d",
+    "section": "6.83",
+    "group": "R4",
+    "semantic_family": "matmul",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "exact-cancellation",
+      "f32-exact-2d"
+    ],
+    "research": {
+      "boundary_obligations": "Transpose B with negative product, nonzero initial value, negative results and partial sums.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmulneg.ew",
+    "section": "6.84",
+    "group": "R4",
+    "semantic_family": "elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "wrap-boundary",
+      "saturation-boundary"
+    ],
+    "research": {
+      "boundary_obligations": "Product negation and conversion order, minimum integer, negative zero and extrema.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmulneg.ew.x",
+    "section": "6.85",
+    "group": "R4",
+    "semantic_family": "elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "wrap-boundary"
+    ],
+    "research": {
+      "boundary_obligations": "Scalar sign/width and extreme negated products.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmulsub.ew",
+    "section": "6.86",
+    "group": "R4",
+    "semantic_family": "elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "wrap-boundary",
+      "saturation-boundary",
+      "fused-rounding"
+    ],
+    "research": {
+      "boundary_obligations": "A minus B times D, old-D role, exact cancellation and premature truncation.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mmulsub.ew.x",
+    "section": "6.87",
+    "group": "R4",
+    "semantic_family": "elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "wrap-boundary",
+      "saturation-boundary"
+    ],
+    "research": {
+      "boundary_obligations": "Scalar subtrahend direction/high bits, old D and final conversion.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mor.ew",
+    "section": "6.88",
+    "group": "R6",
+    "semantic_family": "bitwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "All-zero/all-one, complement, idempotence and walking-one.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mor.ew.x",
+    "section": "6.89",
+    "group": "R6",
+    "semantic_family": "bitwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Scalar mask, high-bit truncation and raw bits.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mornot.ew",
+    "section": "6.90",
+    "group": "R6",
+    "semantic_family": "bitwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Complemented operand position, all-zero/all-one and asymmetric data.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mornot.ew.x",
+    "section": "6.91",
+    "group": "R6",
+    "semantic_family": "bitwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Scalar complement width, direction and high bits.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mpack.ew.x",
+    "section": "6.92",
+    "group": "R2",
+    "semantic_family": "movement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "All legal packed slots, conversion ties, repeated writes to same/independent slots; preserve other slots.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mprefixadd.col",
+    "section": "6.93",
+    "group": "R5",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Column direction, first/last terms, intermediate sums, boundaries and legal wider types.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mprefixadd.row",
+    "section": "6.94",
+    "group": "R5",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Row direction, every prefix result, last element and legal reduction relation.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mprefixmax.col",
+    "section": "6.95",
+    "group": "R5",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "unsigned-order"
+    ],
+    "research": {
+      "boundary_obligations": "Column propagation, repeated extrema and unsigned ordering; every prefix.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mprefixmax.row",
+    "section": "6.96",
+    "group": "R5",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "unsigned-order"
+    ],
+    "research": {
+      "boundary_obligations": "Row propagation, extrema at first/last positions and repeated values.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mrdexp.ew",
+    "section": "6.97",
+    "group": "R5",
+    "semantic_family": "special_math",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Right scaling, negative exponent contract, rounding boundaries and underflow.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mrdexpacc.ew",
+    "section": "6.98",
+    "group": "R5",
+    "semantic_family": "special_math",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Right scaling with old-D accumulation, cancellation, final conversion and state.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mrec.ew",
+    "section": "6.99",
+    "group": "R5",
+    "semantic_family": "floating",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "finite-measurement"
+    ],
+    "research": {
+      "boundary_obligations": "Signed zero, extreme finite magnitudes, signed infinities and reciprocal overflow/underflow.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mreduceadd.col",
+    "section": "6.100",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Column reduction, cancellation, legal accumulation width and result broadcast.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mreduceadd.row",
+    "section": "6.101",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Row reduction, first/last terms, out-of-range/cancellation and result layout.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mreducemax.col",
+    "section": "6.102",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "unsigned-order"
+    ],
+    "research": {
+      "boundary_obligations": "Columns, repeated maximum, unsigned boundaries and legal special values.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mreducemax.row",
+    "section": "6.103",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "unsigned-order"
+    ],
+    "research": {
+      "boundary_obligations": "Rows, first/last extrema, repeated/equal values and result broadcast.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mreducemin.col",
+    "section": "6.104",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "unsigned-order"
+    ],
+    "research": {
+      "boundary_obligations": "Columns, repeated minimum, signed interpretation and position.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mreducemin.row",
+    "section": "6.105",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "unsigned-order"
+    ],
+    "research": {
+      "boundary_obligations": "Rows, first/last minimum, extrema and result layout.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mrowbcast.ew.x",
+    "section": "6.106",
+    "group": "R2",
+    "semantic_family": "movement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "First/last row and index boundary; transpose relation and non-target preservation.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mrowgather.ew",
+    "section": "6.107",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "First/last row, repetition, high-bit truncation and asymmetric permutation.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mrowid.ew",
+    "section": "6.108",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Row index direction, old-D changes and non-target state.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mrowshift.ew.x",
+    "section": "6.109",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Legal positive/negative offsets, extreme counts, fill value and row layout.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mrowunzip.ew",
+    "section": "6.110",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Inverse row interleave, even/odd pair constraints and actual consumption of both destinations.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mrowzip.ew",
+    "section": "6.111",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Two nonrepeating inputs, row interleave, legal aliasing and group alignment.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mrsqrt.ew",
+    "section": "6.112",
+    "group": "R5",
+    "semantic_family": "floating",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "finite-measurement"
+    ],
+    "research": {
+      "boundary_obligations": "Negative inputs, signed zero, subnormals and reciprocal-square-root special cases.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mrowscatadd.ew",
+    "section": "6.113",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Multiple sources targeting one destination, signed cancellation, old D, preserve untouched positions and legal mixed types.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mcolscatadd.ew",
+    "section": "6.114",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Column conflicts, repeated updates, high index bits and conversion timing.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mrowscatmax.ew",
+    "section": "6.115",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "unsigned-order"
+    ],
+    "research": {
+      "boundary_obligations": "Conflicting maxima, participation of old D, unsigned values and untouched positions.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mcolscatmax.ew",
+    "section": "6.116",
+    "group": "R7",
+    "semantic_family": "rearrangement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "unsigned-order"
+    ],
+    "research": {
+      "boundary_obligations": "Competing column sources, repeated extrema, legal types and source snapshot.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mselge.ew",
+    "section": "6.117",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "mixed-predicate"
+    ],
+    "research": {
+      "boundary_obligations": "Zero/positive/negative predicates, select source or zero, old destination and legal mixed types.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "msellt.ew",
+    "section": "6.118",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "mixed-predicate"
+    ],
+    "research": {
+      "boundary_obligations": "Negative predicates, signed zero, NaN contract, unselected result and flags.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "msettyp",
+    "section": "6.119",
+    "group": "R1",
+    "semantic_family": "state",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "same-descriptor-clear"
+    ],
+    "research": {
+      "boundary_obligations": "Same-type reset, width/sign switch and reserved bits; descriptor, clearing and neighboring M registers.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "msin.ew",
+    "section": "6.120",
+    "group": "R5",
+    "semantic_family": "floating",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "finite-measurement"
+    ],
+    "research": {
+      "boundary_obligations": "Zeros, odd symmetry and extreme argument reduction; measure without a precision contract.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "msll.ew",
+    "section": "6.121",
+    "group": "R6",
+    "semantic_family": "bitwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "0/1/W-1/W/W+1, legal widening/saturation and premature masking.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "msll.ew.x",
+    "section": "6.122",
+    "group": "R6",
+    "semantic_family": "bitwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "shift-mask-bit4"
+    ],
+    "research": {
+      "boundary_obligations": "High XLEN scalar bits, shift boundaries and legal destination width.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "msqrt.ew",
+    "section": "6.123",
+    "group": "R5",
+    "semantic_family": "floating",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Adjacent perfect squares, negative values, negative zero, correct rounding contract and flags.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "msra.ew",
+    "section": "6.124",
+    "group": "R6",
+    "semantic_family": "bitwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Top sign bit set, arithmetic right-shift fill and width boundaries.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "msra.ew.x",
+    "section": "6.125",
+    "group": "R6",
+    "semantic_family": "bitwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "shift-mask-bit4"
+    ],
+    "research": {
+      "boundary_obligations": "Negative raw bits, extreme shift counts and legal scalar.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "msrl.ew",
+    "section": "6.126",
+    "group": "R6",
+    "semantic_family": "bitwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Top bit set, zero fill and 0/W-1/W/W+1.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "msrl.ew.x",
+    "section": "6.127",
+    "group": "R6",
+    "semantic_family": "bitwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "shift-mask-bit4"
+    ],
+    "research": {
+      "boundary_obligations": "High scalar bits, count truncation and zero fill.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mss.1r",
+    "section": "6.128",
+    "group": "R1",
+    "semantic_family": "memory",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "First/last addresses, legal span and untouched sentinels; independent byte oracle.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mss.cm",
+    "section": "6.129",
+    "group": "R1",
+    "semantic_family": "memory",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Column layout and asymmetric raw bits; memory write range and other bytes.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mss.rm",
+    "section": "6.130",
+    "group": "R1",
+    "semantic_family": "memory",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Row layout, legal narrow/wide types and boundary addresses; prevent cancellation with load errors.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mss.st",
+    "section": "6.131",
+    "group": "R1",
+    "semantic_family": "memory",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "overlap-stride",
+      "zero-stride",
+      "byte-gap-stride",
+      "byte-overlap-stride",
+      "ascending-stride-control",
+      "descending-stride"
+    ],
+    "research": {
+      "boundary_obligations": "Descending/zero/overlapping/legal byte strides; observe writes in specification-permitted order.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mss.tst",
+    "section": "6.132",
+    "group": "R1",
+    "semantic_family": "memory",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "overlap-stride",
+      "zero-stride",
+      "byte-gap-stride",
+      "byte-overlap-stride",
+      "ascending-stride-control",
+      "descending-stride"
+    ],
+    "research": {
+      "boundary_obligations": "Transpose interaction with stride/group span; independent address mapping and sentinels.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "msub.ew",
+    "section": "6.133",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "saturation-boundary"
+    ],
+    "research": {
+      "boundary_obligations": "Operand order, borrow, negative extrema, final saturation and sticky state.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "msub.ew.x",
+    "section": "6.134",
+    "group": "R3",
+    "semantic_family": "integer_elementwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "saturation-boundary"
+    ],
+    "research": {
+      "boundary_obligations": "Matrix/scalar direction, high bits and negative subtraction boundaries.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "msublog2.ew",
+    "section": "6.135",
+    "group": "R5",
+    "semantic_family": "floating",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "finite-measurement"
+    ],
+    "research": {
+      "boundary_obligations": "Legal logarithm domain, operand direction and near cancellation.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "msublog2.ew.x",
+    "section": "6.136",
+    "group": "R5",
+    "semantic_family": "floating",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "finite-measurement"
+    ],
+    "research": {
+      "boundary_obligations": "Scalar direction, special values, near cancellation and conversion.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mtanh.ew",
+    "section": "6.137",
+    "group": "R5",
+    "semantic_family": "floating",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "finite-measurement"
+    ],
+    "research": {
+      "boundary_obligations": "Signed zero, subnormals, approaching ±1 and odd symmetry; precision bounds.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "munpack.ew.x",
+    "section": "6.138",
+    "group": "R2",
+    "semantic_family": "movement",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "First/last/all slots, sign extension and extrema; independent raw layout, inverse relation alone is not independent evidence.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mxor.ew",
+    "section": "6.139",
+    "group": "R6",
+    "semantic_family": "bitwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Equal operands yield zero, complement, single bit and repeated XOR restoration.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mxor.ew.x",
+    "section": "6.140",
+    "group": "R6",
+    "semantic_family": "bitwise",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "High scalar bits, repeated XOR and width interpretation.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mzero.2d.acc",
+    "section": "6.141",
+    "group": "R1",
+    "semantic_family": "state",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation"
+    ],
+    "research": {
+      "boundary_obligations": "Nonzero initial values, first/last ACC and legal layouts; clearing range and neighboring ACC.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  },
+  {
+    "instruction": "mzero.2d.m",
+    "section": "6.142",
+    "group": "R1",
+    "semantic_family": "state",
+    "implementation_status": "CASE_READY",
+    "required_case_kinds": [
+      "base",
+      "variation",
+      "highest-m"
+    ],
+    "research": {
+      "boundary_obligations": "M31 and neighboring registers, legal groups; fixed physical assertions without fabricated Native evidence.",
+      "contract_status": "REVIEW_REQUIRED"
+    }
+  }
+]

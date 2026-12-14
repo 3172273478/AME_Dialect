@@ -1,0 +1,53 @@
+{
+  "instruction": "mhdiff.ew.x",
+  "section": "6.40",
+  "kind": "rne-ties",
+  "dtype": "0x48000020",
+  "profile": "gem5-default",
+  "layout": "row-major",
+  "initial_status": 0,
+  "operands": {
+    "B": [
+      5,
+      -5,
+      3,
+      -3,
+      1,
+      -1,
+      7,
+      -7,
+      2,
+      -2,
+      4,
+      -4,
+      6,
+      -6,
+      0,
+      8
+    ],
+    "D": [
+      101,
+      108,
+      115,
+      122,
+      129,
+      136,
+      143,
+      150,
+      157,
+      164,
+      171,
+      178,
+      185,
+      192,
+      199,
+      206
+    ],
+    "scalar": 0
+  },
+  "purpose": "RNE rounding: positive/negative ties and even/odd boundaries.",
+  "reference_note": "Ztt v0.6 §6.40, §6.1.4, §6.2.2 and applicable scalar rules.",
+  "research_hypothesis": "Destination rounding mode determines the exact half-integer result; no saturation is needed.",
+  "novelty_review": "Not established; compare with upstream issues, fixes and existing regressions before claiming novelty.",
+  "observe_state": true
+}

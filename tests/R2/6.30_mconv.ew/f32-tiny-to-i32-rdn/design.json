@@ -1,0 +1,8 @@
+{
+  "instruction": "mconv.ew",
+  "section": "6.30",
+  "kind": "f32-tiny-to-i32-rdn",
+  "profile": "gem5-default",
+  "purpose": "FP32 to i32 RDN: test tiny positive/negative nonzero values and zero separately so NX from ordinary fractions cannot mask tiny-value flags.",
+  "reference_note": "Ztt v0.6 §6.30, §6.1.4, §6.2.3: exact binary rationals rounded to integers within the destination range."
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "mss.tst",
+  "section": "6.132",
+  "kind": "ascending-stride-control",
+  "profile": "gem5-default",
+  "purpose": "Base at word 16 in the buffer, ascending stride of 16 bytes, paired control for descending addresses.",
+  "reference_note": "Ztt v0.6 §2.6, §2.6.2, §6.132: naturally aligned base, byte stride and XLEN addresses; stores staged by ascending segment number, later segments overwrite earlier ones; independently predict all 48 words and the matrix."
+}

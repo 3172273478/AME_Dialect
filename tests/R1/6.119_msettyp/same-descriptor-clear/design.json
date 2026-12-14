@@ -1,0 +1,82 @@
+{
+  "instruction": "msettyp",
+  "section": "6.119",
+  "kind": "same-descriptor-clear",
+  "profile": "gem5-default",
+  "purpose": "Reset exactly the same i32 descriptor; clear the nonzero destination and preserve other observed objects.",
+  "reference_note": "Ztt v0.6 §6.119: setting a type unconditionally clears the physical storage, even when the descriptor is unchanged.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "types"
+  ],
+  "changed_input_paths": [
+    "types.m0"
+  ],
+  "changed_output_indices": {
+    "m0": [],
+    "m1": [],
+    "m2": []
+  },
+  "unchanged_output_indices": {
+    "m0": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "m1": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "m2": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "changed_states": [],
+  "unchanged_states": [
+    "a0",
+    "a1",
+    "amestatus"
+  ]
+}

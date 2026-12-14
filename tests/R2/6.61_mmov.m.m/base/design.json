@@ -1,0 +1,8 @@
+{
+  "instruction": "mmov.m.m",
+  "section": "6.61",
+  "kind": "base",
+  "profile": "gem5-default",
+  "purpose": "Base: copy one square of the same type; preserve the source and unselected destination.",
+  "reference_note": "Ztt v0.6 §6.61: copy one square of the same type; preserve the source and unselected destination."
+}

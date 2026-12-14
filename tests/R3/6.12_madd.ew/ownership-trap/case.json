@@ -1,0 +1,10 @@
+{
+  "instruction": "madd.ew",
+  "fields": {
+    "md": 2,
+    "ms1": 0,
+    "ms2": 1
+  },
+  "acquire": false,
+  "expect_trap": 2
+}

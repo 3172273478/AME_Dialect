@@ -1,0 +1,94 @@
+{
+  "instruction": "mss.rm",
+  "section": "6.130",
+  "kind": "variation",
+  "profile": "gem5-default",
+  "purpose": "Change only the buffer starting word offset from 4 to 8.",
+  "reference_note": "Ztt v0.6 §6.130: byte stride and row/column layout determine addresses: row-major offset+i*stride+j, column-major offset+j*stride+i. Check every matrix element and all 48 memory words.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "registers"
+  ],
+  "changed_input_paths": [
+    "registers.a0.word"
+  ],
+  "changed_output_indices": {
+    "m0": [],
+    "data": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  },
+  "unchanged_output_indices": {
+    "m0": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "data": [
+      0,
+      1,
+      2,
+      3,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ]
+  },
+  "changed_states": [],
+  "unchanged_states": [
+    "amestatus"
+  ]
+}

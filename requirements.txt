@@ -1,0 +1,6 @@
+# AME_Dialect test environment: Python 3.12.16 (ame-ztt-v06).
+# Install external tools and gem5 build dependencies as described in README.md.
+# Direct dependency: read the official Ztt instruction workbook.
+openpyxl==3.1.5
+# Pin the transitive XML dependency to the recorded test version.
+et-xmlfile==2.0.0

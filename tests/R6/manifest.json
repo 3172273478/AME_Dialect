@@ -1,0 +1,805 @@
+[
+  {
+    "id": "R6/6.14_mand.ew/base",
+    "section": "6.14",
+    "instruction": "mand.ew",
+    "kind": "base",
+    "path": "tests/R6/6.14_mand.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.14_mand.ew/variation",
+    "section": "6.14",
+    "instruction": "mand.ew",
+    "kind": "variation",
+    "path": "tests/R6/6.14_mand.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.15_mand.ew.x/base",
+    "section": "6.15",
+    "instruction": "mand.ew.x",
+    "kind": "base",
+    "path": "tests/R6/6.15_mand.ew.x/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.15_mand.ew.x/variation",
+    "section": "6.15",
+    "instruction": "mand.ew.x",
+    "kind": "variation",
+    "path": "tests/R6/6.15_mand.ew.x/variation",
+    "purpose": "Change only scalar -7 to 3; check result and input preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.16_mandnot.ew/base",
+    "section": "6.16",
+    "instruction": "mandnot.ew",
+    "kind": "base",
+    "path": "tests/R6/6.16_mandnot.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.16_mandnot.ew/variation",
+    "section": "6.16",
+    "instruction": "mandnot.ew",
+    "kind": "variation",
+    "path": "tests/R6/6.16_mandnot.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.17_mandnot.ew.x/base",
+    "section": "6.17",
+    "instruction": "mandnot.ew.x",
+    "kind": "base",
+    "path": "tests/R6/6.17_mandnot.ew.x/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.17_mandnot.ew.x/variation",
+    "section": "6.17",
+    "instruction": "mandnot.ew.x",
+    "kind": "variation",
+    "path": "tests/R6/6.17_mandnot.ew.x/variation",
+    "purpose": "Change only scalar -7 to 3; check result and input preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.20_mcmpge.ew/base",
+    "section": "6.20",
+    "instruction": "mcmpge.ew",
+    "kind": "base",
+    "path": "tests/R6/6.20_mcmpge.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.20_mcmpge.ew/variation",
+    "section": "6.20",
+    "instruction": "mcmpge.ew",
+    "kind": "variation",
+    "path": "tests/R6/6.20_mcmpge.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.21_mcmpge.ew.x/base",
+    "section": "6.21",
+    "instruction": "mcmpge.ew.x",
+    "kind": "base",
+    "path": "tests/R6/6.21_mcmpge.ew.x/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.21_mcmpge.ew.x/variation",
+    "section": "6.21",
+    "instruction": "mcmpge.ew.x",
+    "kind": "variation",
+    "path": "tests/R6/6.21_mcmpge.ew.x/variation",
+    "purpose": "Change only scalar -7 to 3; check result and input preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.22_mcmplt.ew/base",
+    "section": "6.22",
+    "instruction": "mcmplt.ew",
+    "kind": "base",
+    "path": "tests/R6/6.22_mcmplt.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.22_mcmplt.ew/variation",
+    "section": "6.22",
+    "instruction": "mcmplt.ew",
+    "kind": "variation",
+    "path": "tests/R6/6.22_mcmplt.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.23_mcmplt.ew.x/base",
+    "section": "6.23",
+    "instruction": "mcmplt.ew.x",
+    "kind": "base",
+    "path": "tests/R6/6.23_mcmplt.ew.x/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.23_mcmplt.ew.x/variation",
+    "section": "6.23",
+    "instruction": "mcmplt.ew.x",
+    "kind": "variation",
+    "path": "tests/R6/6.23_mcmplt.ew.x/variation",
+    "purpose": "Change only scalar -7 to 3; check result and input preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.88_mor.ew/base",
+    "section": "6.88",
+    "instruction": "mor.ew",
+    "kind": "base",
+    "path": "tests/R6/6.88_mor.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.88_mor.ew/variation",
+    "section": "6.88",
+    "instruction": "mor.ew",
+    "kind": "variation",
+    "path": "tests/R6/6.88_mor.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.89_mor.ew.x/base",
+    "section": "6.89",
+    "instruction": "mor.ew.x",
+    "kind": "base",
+    "path": "tests/R6/6.89_mor.ew.x/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.89_mor.ew.x/variation",
+    "section": "6.89",
+    "instruction": "mor.ew.x",
+    "kind": "variation",
+    "path": "tests/R6/6.89_mor.ew.x/variation",
+    "purpose": "Change only scalar -7 to 3; check result and input preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.90_mornot.ew/base",
+    "section": "6.90",
+    "instruction": "mornot.ew",
+    "kind": "base",
+    "path": "tests/R6/6.90_mornot.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.90_mornot.ew/variation",
+    "section": "6.90",
+    "instruction": "mornot.ew",
+    "kind": "variation",
+    "path": "tests/R6/6.90_mornot.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.91_mornot.ew.x/base",
+    "section": "6.91",
+    "instruction": "mornot.ew.x",
+    "kind": "base",
+    "path": "tests/R6/6.91_mornot.ew.x/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.91_mornot.ew.x/variation",
+    "section": "6.91",
+    "instruction": "mornot.ew.x",
+    "kind": "variation",
+    "path": "tests/R6/6.91_mornot.ew.x/variation",
+    "purpose": "Change only scalar -7 to 3; check result and input preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.121_msll.ew/base",
+    "section": "6.121",
+    "instruction": "msll.ew",
+    "kind": "base",
+    "path": "tests/R6/6.121_msll.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.121_msll.ew/variation",
+    "section": "6.121",
+    "instruction": "msll.ew",
+    "kind": "variation",
+    "path": "tests/R6/6.121_msll.ew/variation",
+    "purpose": "Change only first shift count from 2 to 32; check modulo behavior and preservation of remaining elements.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.122_msll.ew.x/base",
+    "section": "6.122",
+    "instruction": "msll.ew.x",
+    "kind": "base",
+    "path": "tests/R6/6.122_msll.ew.x/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.122_msll.ew.x/variation",
+    "section": "6.122",
+    "instruction": "msll.ew.x",
+    "kind": "variation",
+    "path": "tests/R6/6.122_msll.ew.x/variation",
+    "purpose": "Change only scalar shift count from 1 to 32; check reduction modulo bit width.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.124_msra.ew/base",
+    "section": "6.124",
+    "instruction": "msra.ew",
+    "kind": "base",
+    "path": "tests/R6/6.124_msra.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.124_msra.ew/variation",
+    "section": "6.124",
+    "instruction": "msra.ew",
+    "kind": "variation",
+    "path": "tests/R6/6.124_msra.ew/variation",
+    "purpose": "Change only first shift count from 2 to 32; check modulo behavior and preservation of remaining elements.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.125_msra.ew.x/base",
+    "section": "6.125",
+    "instruction": "msra.ew.x",
+    "kind": "base",
+    "path": "tests/R6/6.125_msra.ew.x/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.125_msra.ew.x/variation",
+    "section": "6.125",
+    "instruction": "msra.ew.x",
+    "kind": "variation",
+    "path": "tests/R6/6.125_msra.ew.x/variation",
+    "purpose": "Change only scalar shift count from 1 to 32; check reduction modulo bit width.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.126_msrl.ew/base",
+    "section": "6.126",
+    "instruction": "msrl.ew",
+    "kind": "base",
+    "path": "tests/R6/6.126_msrl.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.126_msrl.ew/variation",
+    "section": "6.126",
+    "instruction": "msrl.ew",
+    "kind": "variation",
+    "path": "tests/R6/6.126_msrl.ew/variation",
+    "purpose": "Change only first shift count from 2 to 32; check modulo behavior and preservation of remaining elements.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.127_msrl.ew.x/base",
+    "section": "6.127",
+    "instruction": "msrl.ew.x",
+    "kind": "base",
+    "path": "tests/R6/6.127_msrl.ew.x/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.127_msrl.ew.x/variation",
+    "section": "6.127",
+    "instruction": "msrl.ew.x",
+    "kind": "variation",
+    "path": "tests/R6/6.127_msrl.ew.x/variation",
+    "purpose": "Change only scalar shift count from 1 to 32; check reduction modulo bit width.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.139_mxor.ew/base",
+    "section": "6.139",
+    "instruction": "mxor.ew",
+    "kind": "base",
+    "path": "tests/R6/6.139_mxor.ew/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.139_mxor.ew/variation",
+    "section": "6.139",
+    "instruction": "mxor.ew",
+    "kind": "variation",
+    "path": "tests/R6/6.139_mxor.ew/variation",
+    "purpose": "Change sign and value only at A's first element; check first result and preservation of the rest.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.140_mxor.ew.x/base",
+    "section": "6.140",
+    "instruction": "mxor.ew.x",
+    "kind": "base",
+    "path": "tests/R6/6.140_mxor.ew.x/base",
+    "purpose": "Base: mixed signs, zero, boundary bit patterns and nonzero old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.140_mxor.ew.x/variation",
+    "section": "6.140",
+    "instruction": "mxor.ew.x",
+    "kind": "variation",
+    "path": "tests/R6/6.140_mxor.ew.x/variation",
+    "purpose": "Change only scalar -7 to 3; check result and input preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.20_mcmpge.ew/unsigned-mask",
+    "section": "6.20",
+    "instruction": "mcmpge.ew",
+    "kind": "unsigned-mask",
+    "path": "tests/R6/6.20_mcmpge.ew/unsigned-mask",
+    "purpose": "Unsigned magnitude comparisons and all-one/all-zero masks.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-u32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.22_mcmplt.ew/unsigned-mask",
+    "section": "6.22",
+    "instruction": "mcmplt.ew",
+    "kind": "unsigned-mask",
+    "path": "tests/R6/6.22_mcmplt.ew/unsigned-mask",
+    "purpose": "Unsigned magnitude comparisons and all-one/all-zero masks.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-u32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.21_mcmpge.ew.x/unsigned-mask",
+    "section": "6.21",
+    "instruction": "mcmpge.ew.x",
+    "kind": "unsigned-mask",
+    "path": "tests/R6/6.21_mcmpge.ew.x/unsigned-mask",
+    "purpose": "Unsigned magnitude comparisons and all-one/all-zero masks.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-u32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.23_mcmplt.ew.x/unsigned-mask",
+    "section": "6.23",
+    "instruction": "mcmplt.ew.x",
+    "kind": "unsigned-mask",
+    "path": "tests/R6/6.23_mcmplt.ew.x/unsigned-mask",
+    "purpose": "Unsigned magnitude comparisons and all-one/all-zero masks.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32",
+      "controls/typed-memory-u32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.122_msll.ew.x/shift-mask-bit4",
+    "section": "6.122",
+    "instruction": "msll.ew.x",
+    "kind": "shift-mask-bit4",
+    "path": "tests/R6/6.122_msll.ew.x/shift-mask-bit4",
+    "purpose": "Shift by 31 distinguishes a four-bit shift-count mask from the 32-bit operand rule.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.125_msra.ew.x/shift-mask-bit4",
+    "section": "6.125",
+    "instruction": "msra.ew.x",
+    "kind": "shift-mask-bit4",
+    "path": "tests/R6/6.125_msra.ew.x/shift-mask-bit4",
+    "purpose": "Shift by 31 distinguishes a four-bit shift-count mask from the 32-bit operand rule.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  },
+  {
+    "id": "R6/6.127_msrl.ew.x/shift-mask-bit4",
+    "section": "6.127",
+    "instruction": "msrl.ew.x",
+    "kind": "shift-mask-bit4",
+    "path": "tests/R6/6.127_msrl.ew.x/shift-mask-bit4",
+    "purpose": "Shift by 31 distinguishes a four-bit shift-count mask from the 32-bit operand rule.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/type-status-i32"
+    ],
+    "reference": "integer_elementwise"
+  }
+]

@@ -1,0 +1,139 @@
+section,instruction,syntax,mask,value,fields
+6.5,ame.acquire,"ame.acquire rd, rs1",0xfff0707f,0xa490002b,rs1@15 rd@7
+6.6,ame.release,ame.release,0xffffffff,0xa4a0002b,
+6.7,agettyp,"agettyp rd, ad",0xfff0707f,0xa200002b,ad@15 rd@7
+6.8,asettyp,"asettyp ad, rs1",0xfff0707f,0xa210002b,rs1@15 ad@7
+6.9,mabs.ew,"mabs.ew md, ms1",0xfff0707f,0xa240002b,ms1@15 md@7
+6.10,mabsdiff.ew,"mabsdiff.ew md, ms1, ms2",0xfe00707f,0x0000002b,ms2@20 ms1@15 md@7
+6.11,mabsdiff.ew.x,"mabsdiff.ew.x md, rs1, ms2",0xfe00707f,0x0200002b,ms2@20 rs1@15 md@7
+6.12,madd.ew,"madd.ew md, ms1, ms2",0xfe00707f,0x0400002b,ms2@20 ms1@15 md@7
+6.13,madd.ew.x,"madd.ew.x md, rs1, ms2",0xfe00707f,0x0600002b,ms2@20 rs1@15 md@7
+6.14,mand.ew,"mand.ew md, ms1, ms2",0xfe00707f,0x3400002b,ms2@20 ms1@15 md@7
+6.15,mand.ew.x,"mand.ew.x md, rs1, ms2",0xfe00707f,0x3600002b,ms2@20 rs1@15 md@7
+6.16,mandnot.ew,"mandnot.ew md, ms1, ms2",0xfe00707f,0x3800002b,ms2@20 ms1@15 md@7
+6.17,mandnot.ew.x,"mandnot.ew.x md, rs1, ms2",0xfe00707f,0x3a00002b,ms2@20 rs1@15 md@7
+6.18,mcmovge.ew,"mcmovge.ew md, ms1, ms2",0xfe00707f,0x5400002b,ms2@20 ms1@15 md@7
+6.19,mcmovlt.ew,"mcmovlt.ew md, ms1, ms2",0xfe00707f,0x5600002b,ms2@20 ms1@15 md@7
+6.20,mcmpge.ew,"mcmpge.ew md, ms1, ms2",0xfe00707f,0x5800002b,ms2@20 ms1@15 md@7
+6.21,mcmpge.ew.x,"mcmpge.ew.x md, rs1, ms2",0xfe00707f,0x5a00002b,ms2@20 rs1@15 md@7
+6.22,mcmplt.ew,"mcmplt.ew md, ms1, ms2",0xfe00707f,0x5c00002b,ms2@20 ms1@15 md@7
+6.23,mcmplt.ew.x,"mcmplt.ew.x md, rs1, ms2",0xfe00707f,0x5e00002b,ms2@20 rs1@15 md@7
+6.24,mcolbcast.ew.x,"mcolbcast.ew.x md, rs1, ms2",0xfe00707f,0x6400002b,ms2@20 rs1@15 md@7
+6.25,mcolgather.ew,"mcolgather.ew md, ms1, ms2",0xfe00707f,0x6600002b,ms2@20 ms1@15 md@7
+6.26,mcolid.ew,mcolid.ew md,0xfffff07f,0xa601002b,md@7
+6.27,mcolshift.ew.x,"mcolshift.ew.x md, rs1, ms2",0xfe00707f,0x6800002b,ms2@20 rs1@15 md@7
+6.28,mcolunzip.ew,"mcolunzip.ew ms1, ms2",0xfe007fff,0xc200002b,ms2@20 ms1@15
+6.29,mcolzip.ew,"mcolzip.ew ms1, ms2",0xfe007fff,0xc400002b,ms2@20 ms1@15
+6.30,mconv.ew,"mconv.ew md, ms1",0xfff0707f,0xa2d0002b,ms1@15 md@7
+6.31,mbcast.m.x,"mbcast.m.x md, rs1, rs2",0xfe00707f,0xb000002b,rs2@20 rs1@15 md@7
+6.32,mcos.ew,"mcos.ew md, ms1",0xfff0707f,0xa2e0002b,ms1@15 md@7
+6.33,mexp2.ew,"mexp2.ew md, ms1",0xfff0707f,0xa2f0002b,ms1@15 md@7
+6.34,mfrintm.ew,"mfrintm.ew md, ms1",0xfff0707f,0xa250002b,ms1@15 md@7
+6.35,mfrintn.ew,"mfrintn.ew md, ms1",0xfff0707f,0xa260002b,ms1@15 md@7
+6.36,mfrintp.ew,"mfrintp.ew md, ms1",0xfff0707f,0xa270002b,ms1@15 md@7
+6.37,mfrintz.ew,"mfrintz.ew md, ms1",0xfff0707f,0xa280002b,ms1@15 md@7
+6.38,mgettyp,"mgettyp rd, ms1",0xfff0707f,0xa220002b,ms1@15 rd@7
+6.39,mhdiff.ew,"mhdiff.ew md, ms1, ms2",0xfe00707f,0x0800002b,ms2@20 ms1@15 md@7
+6.40,mhdiff.ew.x,"mhdiff.ew.x md, rs1, ms2",0xfe00707f,0x0a00002b,ms2@20 rs1@15 md@7
+6.41,mldexp.ew,"mldexp.ew md, ms1, ms2",0xfe00707f,0x7e00002b,ms2@20 ms1@15 md@7
+6.42,mldexp.ew.x,"mldexp.ew.x md, rs1, ms2",0xfe00707f,0x8000002b,ms2@20 rs1@15 md@7
+6.43,mldexpacc.ew,"mldexpacc.ew md, ms1, ms2",0xfe00707f,0x8200002b,ms2@20 ms1@15 md@7
+6.44,mldexpacc.ew.x,"mldexpacc.ew.x md, rs1, ms2",0xfe00707f,0x8400002b,ms2@20 rs1@15 md@7
+6.45,mlog2.ew,"mlog2.ew md, ms1",0xfff0707f,0xa300002b,ms1@15 md@7
+6.46,mlog2sub.ew,"mlog2sub.ew md, ms1, ms2",0xfe00707f,0x8600002b,ms2@20 ms1@15 md@7
+6.47,mlog2sub.ew.x,"mlog2sub.ew.x md, rs1, ms2",0xfe00707f,0x8800002b,ms2@20 rs1@15 md@7
+6.48,mls.1r,"mls.1r md, rs1",0xfff0707f,0xa360002b,rs1@15 md@7
+6.49,mls.cm,"mls.cm md, rs1",0xfff0707f,0xa370002b,rs1@15 md@7
+6.50,mls.rm,"mls.rm md, rs1",0xfff0707f,0xa380002b,rs1@15 md@7
+6.51,mls.st,"mls.st md, (rs1), rs2",0xfe00707f,0xa800002b,rs2@20 rs1@15 md@7
+6.52,mls.tst,"mls.tst md, (rs1), rs2",0xfe00707f,0xaa00002b,rs2@20 rs1@15 md@7
+6.53,mmax.ew,"mmax.ew md, ms1, ms2",0xfe00707f,0x0c00002b,ms2@20 ms1@15 md@7
+6.54,mmax.ew.x,"mmax.ew.x md, rs1, ms2",0xfe00707f,0x0e00002b,ms2@20 rs1@15 md@7
+6.55,mmean.ew,"mmean.ew md, ms1, ms2",0xfe00707f,0x1000002b,ms2@20 ms1@15 md@7
+6.56,mmean.ew.x,"mmean.ew.x md, rs1, ms2",0xfe00707f,0x1200002b,ms2@20 rs1@15 md@7
+6.57,mmin.ew,"mmin.ew md, ms1, ms2",0xfe00707f,0x1400002b,ms2@20 ms1@15 md@7
+6.58,mmin.ew.x,"mmin.ew.x md, rs1, ms2",0xfe00707f,0x1600002b,ms2@20 rs1@15 md@7
+6.59,mmov.m.a,"mmov.m.a md, acc",0xfff0707f,0xa3c0002b,acc@15 md@7
+6.60,mmov.a.m,"mmov.a.m acc, ms",0xfff0707f,0xa3d0002b,ms@15 acc@7
+6.61,mmov.m.m,"mmov.m.m md, ms",0xfff0707f,0xa3e0002b,ms@15 md@7
+6.62,mmove8.m.x,"mmove8.m.x md, rs2, rs1",0xfe00707f,0xb200002b,rs1@20 rs2@15 md@7
+6.63,mmove16.m.x,"mmove16.m.x md, rs2, rs1",0xfe00707f,0xb400002b,rs1@20 rs2@15 md@7
+6.64,mmove32.m.x,"mmove32.m.x md, rs2, rs1",0xfe00707f,0xb600002b,rs1@20 rs2@15 md@7
+6.65,mmove64.m.x,"mmove64.m.x md, rs2, rs1",0xfe00707f,0xb800002b,rs1@20 rs2@15 md@7
+6.66,mmove8.x.m,"mmove8.x.m rd, ms2, rs1",0xfe00707f,0xba00002b,rs1@20 ms2@15 rd@7
+6.67,mmove16.x.m,"mmove16.x.m rd, ms2, rs1",0xfe00707f,0xbc00002b,rs1@20 ms2@15 rd@7
+6.68,mmove32.x.m,"mmove32.x.m rd, ms2, rs1",0xfe00707f,0xbe00002b,rs1@20 ms2@15 rd@7
+6.69,mmove64.x.m,"mmove64.x.m rd, ms2, rs1",0xfe00707f,0xc000002b,rs1@20 ms2@15 rd@7
+6.70,mmul.ew,"mmul.ew md, ms1, ms2",0xfe00707f,0x1800002b,ms2@20 ms1@15 md@7
+6.71,mmul.ew.x,"mmul.ew.x md, rs1, ms2",0xfe00707f,0x1a00002b,ms2@20 rs1@15 md@7
+6.72,mmulacc.2d,"mmulacc.2d acc, ms1, ms2",0xfe00707f,0x9400002b,ms2@20 ms1@15 acc@7
+6.73,mmulacc.ew,"mmulacc.ew md, ms1, ms2",0xfe00707f,0x1c00002b,ms2@20 ms1@15 md@7
+6.74,mmulacc.ew.x,"mmulacc.ew.x md, rs1, ms2",0xfe00707f,0x1e00002b,ms2@20 rs1@15 md@7
+6.75,mmulaccneg.2d,"mmulaccneg.2d acc, ms1, ms2",0xfe00707f,0x9600002b,ms2@20 ms1@15 acc@7
+6.76,mmulaccneg.ew,"mmulaccneg.ew md, ms1, ms2",0xfe00707f,0x2000002b,ms2@20 ms1@15 md@7
+6.77,mmulaccneg.ew.x,"mmulaccneg.ew.x md, rs1, ms2",0xfe00707f,0x2200002b,ms2@20 rs1@15 md@7
+6.78,mmuladd.ew,"mmuladd.ew md, ms1, ms2",0xfe00707f,0x2400002b,ms2@20 ms1@15 md@7
+6.79,mmuladd.ew.x,"mmuladd.ew.x md, rs1, ms2",0xfe00707f,0x2600002b,ms2@20 rs1@15 md@7
+6.80,mmulatacc.2d,"mmulatacc.2d acc, ms1, ms2",0xfe00707f,0x9a00002b,ms2@20 ms1@15 acc@7
+6.81,mmulataccneg.2d,"mmulataccneg.2d acc, ms1, ms2",0xfe00707f,0x9c00002b,ms2@20 ms1@15 acc@7
+6.82,mmulbtacc.2d,"mmulbtacc.2d acc, ms1, ms2",0xfe00707f,0x9e00002b,ms2@20 ms1@15 acc@7
+6.83,mmulbtaccneg.2d,"mmulbtaccneg.2d acc, ms1, ms2",0xfe00707f,0xa000002b,ms2@20 ms1@15 acc@7
+6.84,mmulneg.ew,"mmulneg.ew md, ms1, ms2",0xfe00707f,0x2800002b,ms2@20 ms1@15 md@7
+6.85,mmulneg.ew.x,"mmulneg.ew.x md, rs1, ms2",0xfe00707f,0x2a00002b,ms2@20 rs1@15 md@7
+6.86,mmulsub.ew,"mmulsub.ew md, ms1, ms2",0xfe00707f,0x2c00002b,ms2@20 ms1@15 md@7
+6.87,mmulsub.ew.x,"mmulsub.ew.x md, rs1, ms2",0xfe00707f,0x2e00002b,ms2@20 rs1@15 md@7
+6.88,mor.ew,"mor.ew md, ms1, ms2",0xfe00707f,0x3c00002b,ms2@20 ms1@15 md@7
+6.89,mor.ew.x,"mor.ew.x md, rs1, ms2",0xfe00707f,0x3e00002b,ms2@20 rs1@15 md@7
+6.90,mornot.ew,"mornot.ew md, ms1, ms2",0xfe00707f,0x4000002b,ms2@20 ms1@15 md@7
+6.91,mornot.ew.x,"mornot.ew.x md, rs1, ms2",0xfe00707f,0x4200002b,ms2@20 rs1@15 md@7
+6.92,mpack.ew.x,"mpack.ew.x md, rs1, ms2",0xfe00707f,0x7a00002b,ms2@20 rs1@15 md@7
+6.93,mprefixadd.col,"mprefixadd.col md, ms1",0xfff0707f,0xa3f0002b,ms1@15 md@7
+6.94,mprefixadd.row,"mprefixadd.row md, ms1",0xfff0707f,0xa400002b,ms1@15 md@7
+6.95,mprefixmax.col,"mprefixmax.col md, ms1",0xfff0707f,0xa410002b,ms1@15 md@7
+6.96,mprefixmax.row,"mprefixmax.row md, ms1",0xfff0707f,0xa420002b,ms1@15 md@7
+6.97,mrdexp.ew,"mrdexp.ew md, ms1, ms2",0xfe00707f,0x8a00002b,ms2@20 ms1@15 md@7
+6.98,mrdexpacc.ew,"mrdexpacc.ew md, ms1, ms2",0xfe00707f,0x8c00002b,ms2@20 ms1@15 md@7
+6.99,mrec.ew,"mrec.ew md, ms1",0xfff0707f,0xa310002b,ms1@15 md@7
+6.100,mreduceadd.col,"mreduceadd.col md, ms1",0xfff0707f,0xa430002b,ms1@15 md@7
+6.101,mreduceadd.row,"mreduceadd.row md, ms1",0xfff0707f,0xa440002b,ms1@15 md@7
+6.102,mreducemax.col,"mreducemax.col md, ms1",0xfff0707f,0xa450002b,ms1@15 md@7
+6.103,mreducemax.row,"mreducemax.row md, ms1",0xfff0707f,0xa460002b,ms1@15 md@7
+6.104,mreducemin.col,"mreducemin.col md, ms1",0xfff0707f,0xa470002b,ms1@15 md@7
+6.105,mreducemin.row,"mreducemin.row md, ms1",0xfff0707f,0xa480002b,ms1@15 md@7
+6.106,mrowbcast.ew.x,"mrowbcast.ew.x md, rs1, ms2",0xfe00707f,0x6a00002b,ms2@20 rs1@15 md@7
+6.107,mrowgather.ew,"mrowgather.ew md, ms1, ms2",0xfe00707f,0x6c00002b,ms2@20 ms1@15 md@7
+6.108,mrowid.ew,mrowid.ew md,0xfffff07f,0xa601802b,md@7
+6.109,mrowshift.ew.x,"mrowshift.ew.x md, rs1, ms2",0xfe00707f,0x6e00002b,ms2@20 rs1@15 md@7
+6.110,mrowunzip.ew,"mrowunzip.ew ms1, ms2",0xfe007fff,0xc600002b,ms2@20 ms1@15
+6.111,mrowzip.ew,"mrowzip.ew ms1, ms2",0xfe007fff,0x7000002b,ms2@20 ms1@15
+6.112,mrsqrt.ew,"mrsqrt.ew md, ms1",0xfff0707f,0xa320002b,ms1@15 md@7
+6.113,mrowscatadd.ew,"mrowscatadd.ew md, ms1, ms2",0xfe00707f,0x7200002b,ms2@20 ms1@15 md@7
+6.114,mcolscatadd.ew,"mcolscatadd.ew md, ms1, ms2",0xfe00707f,0x7400002b,ms2@20 ms1@15 md@7
+6.115,mrowscatmax.ew,"mrowscatmax.ew md, ms1, ms2",0xfe00707f,0x7600002b,ms2@20 ms1@15 md@7
+6.116,mcolscatmax.ew,"mcolscatmax.ew md, ms1, ms2",0xfe00707f,0x7800002b,ms2@20 ms1@15 md@7
+6.117,mselge.ew,"mselge.ew md, ms1, ms2",0xfe00707f,0x6000002b,ms2@20 ms1@15 md@7
+6.118,msellt.ew,"msellt.ew md, ms1, ms2",0xfe00707f,0x6200002b,ms2@20 ms1@15 md@7
+6.119,msettyp,"msettyp md, rs1",0xfff0707f,0xa230002b,rs1@15 md@7
+6.120,msin.ew,"msin.ew md, ms1",0xfff0707f,0xa330002b,ms1@15 md@7
+6.121,msll.ew,"msll.ew md, ms1, ms2",0xfe00707f,0x4400002b,ms2@20 ms1@15 md@7
+6.122,msll.ew.x,"msll.ew.x md, rs1, ms2",0xfe00707f,0x4600002b,ms2@20 rs1@15 md@7
+6.123,msqrt.ew,"msqrt.ew md, ms1",0xfff0707f,0xa340002b,ms1@15 md@7
+6.124,msra.ew,"msra.ew md, ms1, ms2",0xfe00707f,0x4800002b,ms2@20 ms1@15 md@7
+6.125,msra.ew.x,"msra.ew.x md, rs1, ms2",0xfe00707f,0x4a00002b,ms2@20 rs1@15 md@7
+6.126,msrl.ew,"msrl.ew md, ms1, ms2",0xfe00707f,0x4c00002b,ms2@20 ms1@15 md@7
+6.127,msrl.ew.x,"msrl.ew.x md, rs1, ms2",0xfe00707f,0x4e00002b,ms2@20 rs1@15 md@7
+6.128,mss.1r,"mss.1r ms1, rs1",0xfff0707f,0xa390002b,rs1@15 ms1@7
+6.129,mss.cm,"mss.cm ms1, rs1",0xfff0707f,0xa3a0002b,rs1@15 ms1@7
+6.130,mss.rm,"mss.rm ms1, rs1",0xfff0707f,0xa3b0002b,rs1@15 ms1@7
+6.131,mss.st,"mss.st ms1, (rs1), rs2",0xfe00707f,0xac00002b,rs2@20 rs1@15 ms1@7
+6.132,mss.tst,"mss.tst ms1, (rs1), rs2",0xfe00707f,0xae00002b,rs2@20 rs1@15 ms1@7
+6.133,msub.ew,"msub.ew md, ms1, ms2",0xfe00707f,0x3000002b,ms2@20 ms1@15 md@7
+6.134,msub.ew.x,"msub.ew.x md, rs1, ms2",0xfe00707f,0x3200002b,ms2@20 rs1@15 md@7
+6.135,msublog2.ew,"msublog2.ew md, ms1, ms2",0xfe00707f,0x8e00002b,ms2@20 ms1@15 md@7
+6.136,msublog2.ew.x,"msublog2.ew.x md, rs1, ms2",0xfe00707f,0x9000002b,ms2@20 rs1@15 md@7
+6.137,mtanh.ew,"mtanh.ew md, ms1",0xfff0707f,0xa350002b,ms1@15 md@7
+6.138,munpack.ew.x,"munpack.ew.x md, rs1, ms2",0xfe00707f,0x7c00002b,ms2@20 rs1@15 md@7
+6.139,mxor.ew,"mxor.ew md, ms1, ms2",0xfe00707f,0x5000002b,ms2@20 ms1@15 md@7
+6.140,mxor.ew.x,"mxor.ew.x md, rs1, ms2",0xfe00707f,0x5200002b,ms2@20 rs1@15 md@7
+6.141,mzero.2d.acc,mzero.2d.acc acc,0xfffff07f,0xa600002b,acc@7
+6.142,mzero.2d.m,mzero.2d.m md,0xfffff07f,0xa600802b,md@7

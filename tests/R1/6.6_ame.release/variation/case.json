@@ -1,0 +1,14 @@
+{
+  "instruction": "ame.release",
+  "fields": {},
+  "expect": {
+    "ameown": 0,
+    "ms_before": 3,
+    "ms_after": 3,
+    "ameown_before": 0
+  },
+  "acquire": false,
+  "state_probe": {
+    "ms": 3
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "instruction": "mss.rm",
+  "purpose": "Cross-check memory and matrix elements.",
+  "scope": "Shared control",
+  "reference_note": "Expected memory is the original 24-word sentinel array with words 4..19 replaced by the source tile; both four-word guards stay 999."
+}

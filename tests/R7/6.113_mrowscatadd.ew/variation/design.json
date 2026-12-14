@@ -1,0 +1,96 @@
+{
+  "instruction": "mrowscatadd.ew",
+  "section": "6.113",
+  "kind": "variation",
+  "dtype": "i32",
+  "profile": "gem5-default",
+  "layout": "row-major",
+  "initial_status": 0,
+  "operands": {
+    "A": [
+      20,
+      -7,
+      2,
+      3,
+      -4,
+      8,
+      -2,
+      0,
+      11,
+      1,
+      -5,
+      9,
+      -6,
+      4,
+      7,
+      -3
+    ],
+    "B": [
+      2,
+      1,
+      1,
+      7,
+      0,
+      0,
+      2,
+      -1,
+      2,
+      2,
+      2,
+      6,
+      0,
+      4,
+      3,
+      3
+    ],
+    "D": [
+      -10,
+      -9,
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "purpose": "Change only first effective index from 1 to 2; check index truncation and read/write positions.",
+  "reference_note": "Ztt v0.6 §6.113 and applicable common semantics.",
+  "variation_of": "base",
+  "changed_inputs": [
+    "B"
+  ],
+  "changed_output_indices": [
+    4,
+    8
+  ],
+  "unchanged_output_indices": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "changed_states": [],
+  "unchanged_states": [
+    "amestatus",
+    "amexsat"
+  ]
+}

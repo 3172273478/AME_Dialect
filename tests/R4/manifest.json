@@ -1,0 +1,1996 @@
+[
+  {
+    "id": "R4/6.43_mldexpacc.ew/base",
+    "section": "6.43",
+    "instruction": "mldexpacc.ew",
+    "kind": "base",
+    "path": "tests/R4/6.43_mldexpacc.ew/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.43_mldexpacc.ew/variation",
+    "section": "6.43",
+    "instruction": "mldexpacc.ew",
+    "kind": "variation",
+    "path": "tests/R4/6.43_mldexpacc.ew/variation",
+    "purpose": "Change only first exponent from 0 to 1.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.43_mldexpacc.ew/extra",
+    "section": "6.43",
+    "instruction": "mldexpacc.ew",
+    "kind": "extra",
+    "path": "tests/R4/6.43_mldexpacc.ew/extra",
+    "purpose": "Mixed per-element exponents 0/1/2/3.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.44_mldexpacc.ew.x/base",
+    "section": "6.44",
+    "instruction": "mldexpacc.ew.x",
+    "kind": "base",
+    "path": "tests/R4/6.44_mldexpacc.ew.x/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.44_mldexpacc.ew.x/variation",
+    "section": "6.44",
+    "instruction": "mldexpacc.ew.x",
+    "kind": "variation",
+    "path": "tests/R4/6.44_mldexpacc.ew.x/variation",
+    "purpose": "Change scalar exponent from 0 to 1.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.44_mldexpacc.ew.x/extra",
+    "section": "6.44",
+    "instruction": "mldexpacc.ew.x",
+    "kind": "extra",
+    "path": "tests/R4/6.44_mldexpacc.ew.x/extra",
+    "purpose": "Scalar exponent 2.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.70_mmul.ew/base",
+    "section": "6.70",
+    "instruction": "mmul.ew",
+    "kind": "base",
+    "path": "tests/R4/6.70_mmul.ew/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.70_mmul.ew/variation",
+    "section": "6.70",
+    "instruction": "mmul.ew",
+    "kind": "variation",
+    "path": "tests/R4/6.70_mmul.ew/variation",
+    "purpose": "Flip only the first multiplicand's sign.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.70_mmul.ew/extra",
+    "section": "6.70",
+    "instruction": "mmul.ew",
+    "kind": "extra",
+    "path": "tests/R4/6.70_mmul.ew/extra",
+    "purpose": "First multiplicand is zero.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.71_mmul.ew.x/base",
+    "section": "6.71",
+    "instruction": "mmul.ew.x",
+    "kind": "base",
+    "path": "tests/R4/6.71_mmul.ew.x/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.71_mmul.ew.x/variation",
+    "section": "6.71",
+    "instruction": "mmul.ew.x",
+    "kind": "variation",
+    "path": "tests/R4/6.71_mmul.ew.x/variation",
+    "purpose": "Flip scalar sign.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.71_mmul.ew.x/extra",
+    "section": "6.71",
+    "instruction": "mmul.ew.x",
+    "kind": "extra",
+    "path": "tests/R4/6.71_mmul.ew.x/extra",
+    "purpose": "Scalar is zero.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.72_mmulacc.2d/base",
+    "section": "6.72",
+    "instruction": "mmulacc.2d",
+    "kind": "base",
+    "path": "tests/R4/6.72_mmulacc.2d/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.72_mmulacc.2d/variation",
+    "section": "6.72",
+    "instruction": "mmulacc.2d",
+    "kind": "variation",
+    "path": "tests/R4/6.72_mmulacc.2d/variation",
+    "purpose": "A[0,1] +1: distinguish transpose and layout",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.72_mmulacc.2d/extra",
+    "section": "6.72",
+    "instruction": "mmulacc.2d",
+    "kind": "extra",
+    "path": "tests/R4/6.72_mmulacc.2d/extra",
+    "purpose": "A=0: preserve the accumulator",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.72_mmulacc.2d/swap",
+    "section": "6.72",
+    "instruction": "mmulacc.2d",
+    "kind": "swap",
+    "path": "tests/R4/6.72_mmulacc.2d/swap",
+    "purpose": "Official guide's AB-to-BA comparison, preserving C.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.73_mmulacc.ew/base",
+    "section": "6.73",
+    "instruction": "mmulacc.ew",
+    "kind": "base",
+    "path": "tests/R4/6.73_mmulacc.ew/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.73_mmulacc.ew/variation",
+    "section": "6.73",
+    "instruction": "mmulacc.ew",
+    "kind": "variation",
+    "path": "tests/R4/6.73_mmulacc.ew/variation",
+    "purpose": "First multiplicand becomes zero; verify old value or addend/minuend.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.73_mmulacc.ew/extra",
+    "section": "6.73",
+    "instruction": "mmulacc.ew",
+    "kind": "extra",
+    "path": "tests/R4/6.73_mmulacc.ew/extra",
+    "purpose": "Entire multiplicand matrix is zero.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.74_mmulacc.ew.x/base",
+    "section": "6.74",
+    "instruction": "mmulacc.ew.x",
+    "kind": "base",
+    "path": "tests/R4/6.74_mmulacc.ew.x/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.74_mmulacc.ew.x/variation",
+    "section": "6.74",
+    "instruction": "mmulacc.ew.x",
+    "kind": "variation",
+    "path": "tests/R4/6.74_mmulacc.ew.x/variation",
+    "purpose": "First multiplicand becomes zero; verify old value or addend/minuend.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.74_mmulacc.ew.x/extra",
+    "section": "6.74",
+    "instruction": "mmulacc.ew.x",
+    "kind": "extra",
+    "path": "tests/R4/6.74_mmulacc.ew.x/extra",
+    "purpose": "Flip scalar sign.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.75_mmulaccneg.2d/base",
+    "section": "6.75",
+    "instruction": "mmulaccneg.2d",
+    "kind": "base",
+    "path": "tests/R4/6.75_mmulaccneg.2d/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.75_mmulaccneg.2d/variation",
+    "section": "6.75",
+    "instruction": "mmulaccneg.2d",
+    "kind": "variation",
+    "path": "tests/R4/6.75_mmulaccneg.2d/variation",
+    "purpose": "A[0,1] +1: distinguish transpose and layout",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.75_mmulaccneg.2d/extra",
+    "section": "6.75",
+    "instruction": "mmulaccneg.2d",
+    "kind": "extra",
+    "path": "tests/R4/6.75_mmulaccneg.2d/extra",
+    "purpose": "A=0: preserve the accumulator",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.76_mmulaccneg.ew/base",
+    "section": "6.76",
+    "instruction": "mmulaccneg.ew",
+    "kind": "base",
+    "path": "tests/R4/6.76_mmulaccneg.ew/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.76_mmulaccneg.ew/variation",
+    "section": "6.76",
+    "instruction": "mmulaccneg.ew",
+    "kind": "variation",
+    "path": "tests/R4/6.76_mmulaccneg.ew/variation",
+    "purpose": "First multiplicand becomes zero; verify old value or addend/minuend.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.76_mmulaccneg.ew/extra",
+    "section": "6.76",
+    "instruction": "mmulaccneg.ew",
+    "kind": "extra",
+    "path": "tests/R4/6.76_mmulaccneg.ew/extra",
+    "purpose": "Entire multiplicand matrix is zero.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.77_mmulaccneg.ew.x/base",
+    "section": "6.77",
+    "instruction": "mmulaccneg.ew.x",
+    "kind": "base",
+    "path": "tests/R4/6.77_mmulaccneg.ew.x/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.77_mmulaccneg.ew.x/variation",
+    "section": "6.77",
+    "instruction": "mmulaccneg.ew.x",
+    "kind": "variation",
+    "path": "tests/R4/6.77_mmulaccneg.ew.x/variation",
+    "purpose": "First multiplicand becomes zero; verify old value or addend/minuend.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.77_mmulaccneg.ew.x/extra",
+    "section": "6.77",
+    "instruction": "mmulaccneg.ew.x",
+    "kind": "extra",
+    "path": "tests/R4/6.77_mmulaccneg.ew.x/extra",
+    "purpose": "Flip scalar sign.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.78_mmuladd.ew/base",
+    "section": "6.78",
+    "instruction": "mmuladd.ew",
+    "kind": "base",
+    "path": "tests/R4/6.78_mmuladd.ew/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.78_mmuladd.ew/variation",
+    "section": "6.78",
+    "instruction": "mmuladd.ew",
+    "kind": "variation",
+    "path": "tests/R4/6.78_mmuladd.ew/variation",
+    "purpose": "First multiplicand becomes zero; verify old value or addend/minuend.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.78_mmuladd.ew/extra",
+    "section": "6.78",
+    "instruction": "mmuladd.ew",
+    "kind": "extra",
+    "path": "tests/R4/6.78_mmuladd.ew/extra",
+    "purpose": "Entire multiplicand matrix is zero.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.79_mmuladd.ew.x/base",
+    "section": "6.79",
+    "instruction": "mmuladd.ew.x",
+    "kind": "base",
+    "path": "tests/R4/6.79_mmuladd.ew.x/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.79_mmuladd.ew.x/variation",
+    "section": "6.79",
+    "instruction": "mmuladd.ew.x",
+    "kind": "variation",
+    "path": "tests/R4/6.79_mmuladd.ew.x/variation",
+    "purpose": "First multiplicand becomes zero; verify old value or addend/minuend.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.79_mmuladd.ew.x/extra",
+    "section": "6.79",
+    "instruction": "mmuladd.ew.x",
+    "kind": "extra",
+    "path": "tests/R4/6.79_mmuladd.ew.x/extra",
+    "purpose": "Flip scalar sign.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.80_mmulatacc.2d/base",
+    "section": "6.80",
+    "instruction": "mmulatacc.2d",
+    "kind": "base",
+    "path": "tests/R4/6.80_mmulatacc.2d/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.80_mmulatacc.2d/variation",
+    "section": "6.80",
+    "instruction": "mmulatacc.2d",
+    "kind": "variation",
+    "path": "tests/R4/6.80_mmulatacc.2d/variation",
+    "purpose": "A[0,1] +1: distinguish transpose and layout",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.80_mmulatacc.2d/extra",
+    "section": "6.80",
+    "instruction": "mmulatacc.2d",
+    "kind": "extra",
+    "path": "tests/R4/6.80_mmulatacc.2d/extra",
+    "purpose": "A=0: preserve the accumulator",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.81_mmulataccneg.2d/base",
+    "section": "6.81",
+    "instruction": "mmulataccneg.2d",
+    "kind": "base",
+    "path": "tests/R4/6.81_mmulataccneg.2d/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.81_mmulataccneg.2d/variation",
+    "section": "6.81",
+    "instruction": "mmulataccneg.2d",
+    "kind": "variation",
+    "path": "tests/R4/6.81_mmulataccneg.2d/variation",
+    "purpose": "A[0,1] +1: distinguish transpose and layout",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.81_mmulataccneg.2d/extra",
+    "section": "6.81",
+    "instruction": "mmulataccneg.2d",
+    "kind": "extra",
+    "path": "tests/R4/6.81_mmulataccneg.2d/extra",
+    "purpose": "A=0: preserve the accumulator",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.82_mmulbtacc.2d/base",
+    "section": "6.82",
+    "instruction": "mmulbtacc.2d",
+    "kind": "base",
+    "path": "tests/R4/6.82_mmulbtacc.2d/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.82_mmulbtacc.2d/variation",
+    "section": "6.82",
+    "instruction": "mmulbtacc.2d",
+    "kind": "variation",
+    "path": "tests/R4/6.82_mmulbtacc.2d/variation",
+    "purpose": "B[0,1] +1: distinguish transpose and layout",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.82_mmulbtacc.2d/extra",
+    "section": "6.82",
+    "instruction": "mmulbtacc.2d",
+    "kind": "extra",
+    "path": "tests/R4/6.82_mmulbtacc.2d/extra",
+    "purpose": "B=0: preserve the accumulator",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.83_mmulbtaccneg.2d/base",
+    "section": "6.83",
+    "instruction": "mmulbtaccneg.2d",
+    "kind": "base",
+    "path": "tests/R4/6.83_mmulbtaccneg.2d/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.83_mmulbtaccneg.2d/variation",
+    "section": "6.83",
+    "instruction": "mmulbtaccneg.2d",
+    "kind": "variation",
+    "path": "tests/R4/6.83_mmulbtaccneg.2d/variation",
+    "purpose": "B[0,1] +1: distinguish transpose and layout",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.83_mmulbtaccneg.2d/extra",
+    "section": "6.83",
+    "instruction": "mmulbtaccneg.2d",
+    "kind": "extra",
+    "path": "tests/R4/6.83_mmulbtaccneg.2d/extra",
+    "purpose": "B=0: preserve the accumulator",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.84_mmulneg.ew/base",
+    "section": "6.84",
+    "instruction": "mmulneg.ew",
+    "kind": "base",
+    "path": "tests/R4/6.84_mmulneg.ew/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.84_mmulneg.ew/variation",
+    "section": "6.84",
+    "instruction": "mmulneg.ew",
+    "kind": "variation",
+    "path": "tests/R4/6.84_mmulneg.ew/variation",
+    "purpose": "Flip only the first multiplicand's sign.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.84_mmulneg.ew/extra",
+    "section": "6.84",
+    "instruction": "mmulneg.ew",
+    "kind": "extra",
+    "path": "tests/R4/6.84_mmulneg.ew/extra",
+    "purpose": "First multiplicand is zero.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.85_mmulneg.ew.x/base",
+    "section": "6.85",
+    "instruction": "mmulneg.ew.x",
+    "kind": "base",
+    "path": "tests/R4/6.85_mmulneg.ew.x/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.85_mmulneg.ew.x/variation",
+    "section": "6.85",
+    "instruction": "mmulneg.ew.x",
+    "kind": "variation",
+    "path": "tests/R4/6.85_mmulneg.ew.x/variation",
+    "purpose": "Flip scalar sign.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.85_mmulneg.ew.x/extra",
+    "section": "6.85",
+    "instruction": "mmulneg.ew.x",
+    "kind": "extra",
+    "path": "tests/R4/6.85_mmulneg.ew.x/extra",
+    "purpose": "Scalar is zero.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.86_mmulsub.ew/base",
+    "section": "6.86",
+    "instruction": "mmulsub.ew",
+    "kind": "base",
+    "path": "tests/R4/6.86_mmulsub.ew/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.86_mmulsub.ew/variation",
+    "section": "6.86",
+    "instruction": "mmulsub.ew",
+    "kind": "variation",
+    "path": "tests/R4/6.86_mmulsub.ew/variation",
+    "purpose": "First multiplicand becomes zero; verify old value or addend/minuend.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.86_mmulsub.ew/extra",
+    "section": "6.86",
+    "instruction": "mmulsub.ew",
+    "kind": "extra",
+    "path": "tests/R4/6.86_mmulsub.ew/extra",
+    "purpose": "Entire multiplicand matrix is zero.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.87_mmulsub.ew.x/base",
+    "section": "6.87",
+    "instruction": "mmulsub.ew.x",
+    "kind": "base",
+    "path": "tests/R4/6.87_mmulsub.ew.x/base",
+    "purpose": "Base: nondegenerate inputs and independent old destination.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.87_mmulsub.ew.x/variation",
+    "section": "6.87",
+    "instruction": "mmulsub.ew.x",
+    "kind": "variation",
+    "path": "tests/R4/6.87_mmulsub.ew.x/variation",
+    "purpose": "First multiplicand becomes zero; verify old value or addend/minuend.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.87_mmulsub.ew.x/extra",
+    "section": "6.87",
+    "instruction": "mmulsub.ew.x",
+    "kind": "extra",
+    "path": "tests/R4/6.87_mmulsub.ew.x/extra",
+    "purpose": "Flip scalar sign.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.70_mmul.ew/wrap-boundary",
+    "section": "6.70",
+    "instruction": "mmul.ew",
+    "kind": "wrap-boundary",
+    "path": "tests/R4/6.70_mmul.ew/wrap-boundary",
+    "purpose": "32-bit nonsaturating complete expression and signed boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.84_mmulneg.ew/wrap-boundary",
+    "section": "6.84",
+    "instruction": "mmulneg.ew",
+    "kind": "wrap-boundary",
+    "path": "tests/R4/6.84_mmulneg.ew/wrap-boundary",
+    "purpose": "32-bit nonsaturating complete expression and signed boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.73_mmulacc.ew/wrap-boundary",
+    "section": "6.73",
+    "instruction": "mmulacc.ew",
+    "kind": "wrap-boundary",
+    "path": "tests/R4/6.73_mmulacc.ew/wrap-boundary",
+    "purpose": "32-bit nonsaturating complete expression and signed boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.76_mmulaccneg.ew/wrap-boundary",
+    "section": "6.76",
+    "instruction": "mmulaccneg.ew",
+    "kind": "wrap-boundary",
+    "path": "tests/R4/6.76_mmulaccneg.ew/wrap-boundary",
+    "purpose": "32-bit nonsaturating complete expression and signed boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.78_mmuladd.ew/wrap-boundary",
+    "section": "6.78",
+    "instruction": "mmuladd.ew",
+    "kind": "wrap-boundary",
+    "path": "tests/R4/6.78_mmuladd.ew/wrap-boundary",
+    "purpose": "32-bit nonsaturating complete expression and signed boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.86_mmulsub.ew/wrap-boundary",
+    "section": "6.86",
+    "instruction": "mmulsub.ew",
+    "kind": "wrap-boundary",
+    "path": "tests/R4/6.86_mmulsub.ew/wrap-boundary",
+    "purpose": "32-bit nonsaturating complete expression and signed boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.71_mmul.ew.x/wrap-boundary",
+    "section": "6.71",
+    "instruction": "mmul.ew.x",
+    "kind": "wrap-boundary",
+    "path": "tests/R4/6.71_mmul.ew.x/wrap-boundary",
+    "purpose": "32-bit nonsaturating complete expression and signed boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.85_mmulneg.ew.x/wrap-boundary",
+    "section": "6.85",
+    "instruction": "mmulneg.ew.x",
+    "kind": "wrap-boundary",
+    "path": "tests/R4/6.85_mmulneg.ew.x/wrap-boundary",
+    "purpose": "32-bit nonsaturating complete expression and signed boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.74_mmulacc.ew.x/wrap-boundary",
+    "section": "6.74",
+    "instruction": "mmulacc.ew.x",
+    "kind": "wrap-boundary",
+    "path": "tests/R4/6.74_mmulacc.ew.x/wrap-boundary",
+    "purpose": "32-bit nonsaturating complete expression and signed boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.77_mmulaccneg.ew.x/wrap-boundary",
+    "section": "6.77",
+    "instruction": "mmulaccneg.ew.x",
+    "kind": "wrap-boundary",
+    "path": "tests/R4/6.77_mmulaccneg.ew.x/wrap-boundary",
+    "purpose": "32-bit nonsaturating complete expression and signed boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.79_mmuladd.ew.x/wrap-boundary",
+    "section": "6.79",
+    "instruction": "mmuladd.ew.x",
+    "kind": "wrap-boundary",
+    "path": "tests/R4/6.79_mmuladd.ew.x/wrap-boundary",
+    "purpose": "32-bit nonsaturating complete expression and signed boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.87_mmulsub.ew.x/wrap-boundary",
+    "section": "6.87",
+    "instruction": "mmulsub.ew.x",
+    "kind": "wrap-boundary",
+    "path": "tests/R4/6.87_mmulsub.ew.x/wrap-boundary",
+    "purpose": "32-bit nonsaturating complete expression and signed boundaries.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.73_mmulacc.ew/saturation-boundary",
+    "section": "6.73",
+    "instruction": "mmulacc.ew",
+    "kind": "saturation-boundary",
+    "path": "tests/R4/6.73_mmulacc.ew/saturation-boundary",
+    "purpose": "Saturating descriptor: complete expression, upper/lower bounds and SAT.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.76_mmulaccneg.ew/saturation-boundary",
+    "section": "6.76",
+    "instruction": "mmulaccneg.ew",
+    "kind": "saturation-boundary",
+    "path": "tests/R4/6.76_mmulaccneg.ew/saturation-boundary",
+    "purpose": "Saturating descriptor: complete expression, upper/lower bounds and SAT.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.78_mmuladd.ew/saturation-boundary",
+    "section": "6.78",
+    "instruction": "mmuladd.ew",
+    "kind": "saturation-boundary",
+    "path": "tests/R4/6.78_mmuladd.ew/saturation-boundary",
+    "purpose": "Saturating descriptor: complete expression, upper/lower bounds and SAT.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.86_mmulsub.ew/saturation-boundary",
+    "section": "6.86",
+    "instruction": "mmulsub.ew",
+    "kind": "saturation-boundary",
+    "path": "tests/R4/6.86_mmulsub.ew/saturation-boundary",
+    "purpose": "Saturating descriptor: complete expression, upper/lower bounds and SAT.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.70_mmul.ew/saturation-boundary",
+    "section": "6.70",
+    "instruction": "mmul.ew",
+    "kind": "saturation-boundary",
+    "path": "tests/R4/6.70_mmul.ew/saturation-boundary",
+    "purpose": "Saturating descriptor: complete expression, upper/lower bounds and SAT.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.70_mmul.ew/negative-wrap",
+    "section": "6.70",
+    "instruction": "mmul.ew",
+    "kind": "negative-wrap",
+    "path": "tests/R4/6.70_mmul.ew/negative-wrap",
+    "purpose": "True negative overflow, converted once to the low 32 bits.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "standard_i32_product",
+    "group": "R4"
+  },
+  {
+    "id": "R4/6.70_mmul.ew/negative-wrap-nonzero",
+    "section": "6.70",
+    "instruction": "mmul.ew",
+    "kind": "negative-wrap-nonzero",
+    "path": "tests/R4/6.70_mmul.ew/negative-wrap-nonzero",
+    "purpose": "Negative overflow with a nonzero low word distinguishes wrapping from clearing.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "standard_i32_product",
+    "group": "R4"
+  },
+  {
+    "id": "R4/6.70_mmul.ew/negative-saturation",
+    "section": "6.70",
+    "instruction": "mmul.ew",
+    "kind": "negative-saturation",
+    "path": "tests/R4/6.70_mmul.ew/negative-saturation",
+    "purpose": "True negative overflow, clamped once to INT32_MIN.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "standard_i32_product",
+    "group": "R4"
+  },
+  {
+    "id": "R4/6.70_mmul.ew/sticky-sat",
+    "section": "6.70",
+    "instruction": "mmul.ew",
+    "kind": "sticky-sat",
+    "path": "tests/R4/6.70_mmul.ew/sticky-sat",
+    "purpose": "Accrued SAT remains set after entirely in-range products.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "standard_i32_product",
+    "group": "R4"
+  },
+  {
+    "id": "R4/6.84_mmulneg.ew/saturation-boundary",
+    "section": "6.84",
+    "instruction": "mmulneg.ew",
+    "kind": "saturation-boundary",
+    "path": "tests/R4/6.84_mmulneg.ew/saturation-boundary",
+    "purpose": "Saturating descriptor: complete expression, upper/lower bounds and SAT.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.74_mmulacc.ew.x/saturation-boundary",
+    "section": "6.74",
+    "instruction": "mmulacc.ew.x",
+    "kind": "saturation-boundary",
+    "path": "tests/R4/6.74_mmulacc.ew.x/saturation-boundary",
+    "purpose": "Saturating descriptor: complete expression, upper/lower bounds and SAT.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.87_mmulsub.ew.x/saturation-boundary",
+    "section": "6.87",
+    "instruction": "mmulsub.ew.x",
+    "kind": "saturation-boundary",
+    "path": "tests/R4/6.87_mmulsub.ew.x/saturation-boundary",
+    "purpose": "Saturating descriptor: complete expression, upper/lower bounds and SAT.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.73_mmulacc.ew/single-conversion",
+    "section": "6.73",
+    "instruction": "mmulacc.ew",
+    "kind": "single-conversion",
+    "path": "tests/R4/6.73_mmulacc.ew/single-conversion",
+    "purpose": "Intermediate product exceeds range but final result is exactly representable; SAT must remain zero.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.73_mmulacc.ew/sticky-sat",
+    "section": "6.73",
+    "instruction": "mmulacc.ew",
+    "kind": "sticky-sat",
+    "path": "tests/R4/6.73_mmulacc.ew/sticky-sat",
+    "purpose": "Exact operation preserves previously set SAT.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.73_mmulacc.ew/unsigned-boundary",
+    "section": "6.73",
+    "instruction": "mmulacc.ew",
+    "kind": "unsigned-boundary",
+    "path": "tests/R4/6.73_mmulacc.ew/unsigned-boundary",
+    "purpose": "Unsigned 32-bit multiply-accumulate and low-bit result.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-u32"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.43_mldexpacc.ew/scale-boundary",
+    "section": "6.43",
+    "instruction": "mldexpacc.ew",
+    "kind": "scale-boundary",
+    "path": "tests/R4/6.43_mldexpacc.ew/scale-boundary",
+    "purpose": "Positive exponent scaling followed by accumulation and low-bit result.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.43_mldexpacc.ew/scale-single-conversion",
+    "section": "6.43",
+    "instruction": "mldexpacc.ew",
+    "kind": "scale-single-conversion",
+    "path": "tests/R4/6.43_mldexpacc.ew/scale-single-conversion",
+    "purpose": "Positive exponent scaling with out-of-range intermediate but representable final result.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-i32-sat"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.44_mldexpacc.ew.x/scale-boundary",
+    "section": "6.44",
+    "instruction": "mldexpacc.ew.x",
+    "kind": "scale-boundary",
+    "path": "tests/R4/6.44_mldexpacc.ew.x/scale-boundary",
+    "purpose": "Positive control for exponent scaling and accumulation boundary.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar"
+    ],
+    "reference": "standard_i32_product"
+  },
+  {
+    "id": "R4/6.73_mmulacc.ew/fused-rounding",
+    "section": "6.73",
+    "instruction": "mmulacc.ew",
+    "kind": "fused-rounding",
+    "path": "tests/R4/6.73_mmulacc.ew/fused-rounding",
+    "purpose": "FP32 fused multiply-accumulate: single rounding and ordinary fflags preservation.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "standard_f32_product"
+  },
+  {
+    "id": "R4/6.73_mmulacc.ew/fused-inexact",
+    "section": "6.73",
+    "instruction": "mmulacc.ew",
+    "kind": "fused-inexact",
+    "path": "tests/R4/6.73_mmulacc.ew/fused-inexact",
+    "purpose": "FP32 fused result with inexact rounding and sticky floating state.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "standard_f32_product"
+  },
+  {
+    "id": "R4/6.76_mmulaccneg.ew/fused-rounding",
+    "section": "6.76",
+    "instruction": "mmulaccneg.ew",
+    "kind": "fused-rounding",
+    "path": "tests/R4/6.76_mmulaccneg.ew/fused-rounding",
+    "purpose": "FP32 fused negative-product accumulation: single rounding.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "standard_f32_product"
+  },
+  {
+    "id": "R4/6.78_mmuladd.ew/fused-rounding",
+    "section": "6.78",
+    "instruction": "mmuladd.ew",
+    "kind": "fused-rounding",
+    "path": "tests/R4/6.78_mmuladd.ew/fused-rounding",
+    "purpose": "FP32 old destination is a multiplicand in fused multiply-add.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "standard_f32_product"
+  },
+  {
+    "id": "R4/6.86_mmulsub.ew/fused-rounding",
+    "section": "6.86",
+    "instruction": "mmulsub.ew",
+    "kind": "fused-rounding",
+    "path": "tests/R4/6.86_mmulsub.ew/fused-rounding",
+    "purpose": "FP32 old destination is a multiplicand in fused multiply-subtract.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "standard_f32_product"
+  },
+  {
+    "id": "R4/6.72_mmulacc.2d/exact-cancellation",
+    "section": "6.72",
+    "instruction": "mmulacc.2d",
+    "kind": "exact-cancellation",
+    "path": "tests/R4/6.72_mmulacc.2d/exact-cancellation",
+    "purpose": "Asymmetric large matrices, positive/negative cancellation and nonzero accumulator.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.75_mmulaccneg.2d/exact-cancellation",
+    "section": "6.75",
+    "instruction": "mmulaccneg.2d",
+    "kind": "exact-cancellation",
+    "path": "tests/R4/6.75_mmulaccneg.2d/exact-cancellation",
+    "purpose": "Asymmetric large matrices, positive/negative cancellation and nonzero accumulator.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.80_mmulatacc.2d/exact-cancellation",
+    "section": "6.80",
+    "instruction": "mmulatacc.2d",
+    "kind": "exact-cancellation",
+    "path": "tests/R4/6.80_mmulatacc.2d/exact-cancellation",
+    "purpose": "Asymmetric large matrices, positive/negative cancellation and nonzero accumulator.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.81_mmulataccneg.2d/exact-cancellation",
+    "section": "6.81",
+    "instruction": "mmulataccneg.2d",
+    "kind": "exact-cancellation",
+    "path": "tests/R4/6.81_mmulataccneg.2d/exact-cancellation",
+    "purpose": "Asymmetric large matrices, positive/negative cancellation and nonzero accumulator.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.82_mmulbtacc.2d/exact-cancellation",
+    "section": "6.82",
+    "instruction": "mmulbtacc.2d",
+    "kind": "exact-cancellation",
+    "path": "tests/R4/6.82_mmulbtacc.2d/exact-cancellation",
+    "purpose": "Asymmetric large matrices, positive/negative cancellation and nonzero accumulator.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.83_mmulbtaccneg.2d/exact-cancellation",
+    "section": "6.83",
+    "instruction": "mmulbtaccneg.2d",
+    "kind": "exact-cancellation",
+    "path": "tests/R4/6.83_mmulbtaccneg.2d/exact-cancellation",
+    "purpose": "Asymmetric large matrices, positive/negative cancellation and nonzero accumulator.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross"
+    ],
+    "reference": "exact_i32_product"
+  },
+  {
+    "id": "R4/6.73_mmulacc.ew/qnan-alone",
+    "section": "6.73",
+    "instruction": "mmulacc.ew",
+    "kind": "qnan-alone",
+    "path": "tests/R4/6.73_mmulacc.ew/qnan-alone",
+    "purpose": "Quiet NaN propagation without NV.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "standard_f32_product"
+  },
+  {
+    "id": "R4/6.73_mmulacc.ew/qnan-invalid-product",
+    "section": "6.73",
+    "instruction": "mmulacc.ew",
+    "kind": "qnan-invalid-product",
+    "path": "tests/R4/6.73_mmulacc.ew/qnan-invalid-product",
+    "purpose": "Quiet NaN addend with zero times infinity; the independent invalid operation still raises NV.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "standard_f32_product"
+  },
+  {
+    "id": "R4/6.73_mmulacc.ew/subnormal-exact",
+    "section": "6.73",
+    "instruction": "mmulacc.ew",
+    "kind": "subnormal-exact",
+    "path": "tests/R4/6.73_mmulacc.ew/subnormal-exact",
+    "purpose": "Minimum normal times 2^-23; exact subnormal result without UF or NX.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "standard_f32_product"
+  },
+  {
+    "id": "R4/6.73_mmulacc.ew/subnormal-tie",
+    "section": "6.73",
+    "instruction": "mmulacc.ew",
+    "kind": "subnormal-tie",
+    "path": "tests/R4/6.73_mmulacc.ew/subnormal-tie",
+    "purpose": "Minimum subnormal times 0.5; RNE gives zero with UF and NX.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "standard_f32_product"
+  },
+  {
+    "id": "R4/6.44_mldexpacc.ew.x/extreme-exponent-qnan",
+    "section": "6.44",
+    "instruction": "mldexpacc.ew.x",
+    "kind": "extreme-exponent-qnan",
+    "path": "tests/R4/6.44_mldexpacc.ew.x/extreme-exponent-qnan",
+    "purpose": "Fixed exponent 2^31; quiet NaN must not become infinity.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "standard_f32_product"
+  },
+  {
+    "id": "R4/6.44_mldexpacc.ew.x/scale-intmax-qnan",
+    "section": "6.44",
+    "instruction": "mldexpacc.ew.x",
+    "kind": "scale-intmax-qnan",
+    "path": "tests/R4/6.44_mldexpacc.ew.x/scale-intmax-qnan",
+    "purpose": "Boundary control: quiet NaN at INT32_MAX exponent must remain NaN without new flags.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "standard_f32_product"
+  },
+  {
+    "id": "R4/6.44_mldexpacc.ew.x/scale-intmax-plus-one-snan",
+    "section": "6.44",
+    "instruction": "mldexpacc.ew.x",
+    "kind": "scale-intmax-plus-one-snan",
+    "path": "tests/R4/6.44_mldexpacc.ew.x/scale-intmax-plus-one-snan",
+    "purpose": "Signaling NaN at INT32_MAX plus one must be quieted and raise NV before exponent handling.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "standard_f32_product"
+  },
+  {
+    "id": "R4/6.44_mldexpacc.ew.x/scale-infinite-addend",
+    "section": "6.44",
+    "instruction": "mldexpacc.ew.x",
+    "kind": "scale-infinite-addend",
+    "path": "tests/R4/6.44_mldexpacc.ew.x/scale-infinite-addend",
+    "purpose": "Exponent 20000; finite scaled term accumulated with negative infinity; no intermediate overflow.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "standard_f32_product"
+  },
+  {
+    "id": "R4/6.44_mldexpacc.ew.x/scale-finite-cancellation",
+    "section": "6.44",
+    "instruction": "mldexpacc.ew.x",
+    "kind": "scale-finite-cancellation",
+    "path": "tests/R4/6.44_mldexpacc.ew.x/scale-finite-cancellation",
+    "purpose": "Scale by 2^277: an out-of-range intermediate cancels to an exact finite result.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "standard_f32_product"
+  },
+  {
+    "id": "R4/6.44_mldexpacc.ew.x/scale-ties-sticky",
+    "section": "6.44",
+    "instruction": "mldexpacc.ew.x",
+    "kind": "scale-ties-sticky",
+    "path": "tests/R4/6.44_mldexpacc.ew.x/scale-ties-sticky",
+    "purpose": "Exponent zero: positive/negative halfway sums, exact cancellation and sticky NV.",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/typed-memory-f32"
+    ],
+    "reference": "standard_f32_product"
+  },
+  {
+    "id": "R4/6.72_mmulacc.2d/f32-exact-2d",
+    "section": "6.72",
+    "instruction": "mmulacc.2d",
+    "kind": "f32-exact-2d",
+    "path": "tests/R4/6.72_mmulacc.2d/f32-exact-2d",
+    "purpose": "FP32 exact finite 2D product, transpose/negation and nonzero old Acc",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross",
+      "controls/typed-memory-f32",
+      "controls/acc-memory-cross-f32"
+    ],
+    "reference": "exact_f32_matmul"
+  },
+  {
+    "id": "R4/6.75_mmulaccneg.2d/f32-exact-2d",
+    "section": "6.75",
+    "instruction": "mmulaccneg.2d",
+    "kind": "f32-exact-2d",
+    "path": "tests/R4/6.75_mmulaccneg.2d/f32-exact-2d",
+    "purpose": "FP32 exact finite 2D product, transpose/negation and nonzero old Acc",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross",
+      "controls/typed-memory-f32",
+      "controls/acc-memory-cross-f32"
+    ],
+    "reference": "exact_f32_matmul"
+  },
+  {
+    "id": "R4/6.80_mmulatacc.2d/f32-exact-2d",
+    "section": "6.80",
+    "instruction": "mmulatacc.2d",
+    "kind": "f32-exact-2d",
+    "path": "tests/R4/6.80_mmulatacc.2d/f32-exact-2d",
+    "purpose": "FP32 exact finite 2D product, transpose/negation and nonzero old Acc",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross",
+      "controls/typed-memory-f32",
+      "controls/acc-memory-cross-f32"
+    ],
+    "reference": "exact_f32_matmul"
+  },
+  {
+    "id": "R4/6.81_mmulataccneg.2d/f32-exact-2d",
+    "section": "6.81",
+    "instruction": "mmulataccneg.2d",
+    "kind": "f32-exact-2d",
+    "path": "tests/R4/6.81_mmulataccneg.2d/f32-exact-2d",
+    "purpose": "FP32 exact finite 2D product, transpose/negation and nonzero old Acc",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross",
+      "controls/typed-memory-f32",
+      "controls/acc-memory-cross-f32"
+    ],
+    "reference": "exact_f32_matmul"
+  },
+  {
+    "id": "R4/6.82_mmulbtacc.2d/f32-exact-2d",
+    "section": "6.82",
+    "instruction": "mmulbtacc.2d",
+    "kind": "f32-exact-2d",
+    "path": "tests/R4/6.82_mmulbtacc.2d/f32-exact-2d",
+    "purpose": "FP32 exact finite 2D product, transpose/negation and nonzero old Acc",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross",
+      "controls/typed-memory-f32",
+      "controls/acc-memory-cross-f32"
+    ],
+    "reference": "exact_f32_matmul"
+  },
+  {
+    "id": "R4/6.83_mmulbtaccneg.2d/f32-exact-2d",
+    "section": "6.83",
+    "instruction": "mmulbtaccneg.2d",
+    "kind": "f32-exact-2d",
+    "path": "tests/R4/6.83_mmulbtaccneg.2d/f32-exact-2d",
+    "purpose": "FP32 exact finite 2D product, transpose/negation and nonzero old Acc",
+    "ame": "native",
+    "controls": [
+      "controls/mls.rm",
+      "controls/mss.rm",
+      "controls/move32-write-memory",
+      "controls/move32-read-scalar",
+      "controls/acc-roundtrip",
+      "controls/acc-memory-cross",
+      "controls/typed-memory-f32",
+      "controls/acc-memory-cross-f32"
+    ],
+    "reference": "exact_f32_matmul"
+  }
+]
